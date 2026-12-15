@@ -112,3 +112,27 @@ spaced 2013-file names (`Ara + 3`) against unspaced filename pops
 hits and estimands are unchanged (verified identical on rerun).
 New script SHA-256 `5a4848f5…3bb` @ `aaf6080`, superseding
 `f728798e…` for the rerun reported in results.
+
+## H5 amendment (frozen, 2026-12-16): AllHands 40–60k extension
+
+Script `eoir-data/scripts/ltee_allhands_extension.py` SHA-256
+`eeac0cc2e5fc9bce59d42d24a2d6fb97ca1497231534a2f2143f7c3d70f16eeb`
+(commit `05dbe1c`), frozen before the run; workflow records script
+and data hashes and gates on a synthetic self-test.
+Data: 2013 concatenated fitness file as in H1
+(SHA-256 `d9a4802f…2115b`) + Dryad gd3dq
+`All.Hands.Concatenated.Data.csv` (67,983 B; SHA-256
+`9646dea0…5182f`), committed as `data/ltee_allhands.csv`.
+Estimator (authors’ R script): drop zero/missing-count rows;
+generations \(\log_2((X_3\cdot2\times10^9)/(X_0\cdot2\times10^3))\)
+per type; fitness vs the 40,000-generation common competitor
+(REL10948 lineage) = evolved generations / competitor generations,
+by Arabinose marker arm as in the script; median per
+population-generation (42 assays per cell).
+Frozen test: per-population power/exp/linear fits on 2013
+generations ≤20,000 (H1 functions); PRIMARY metric = RMSE over
+9 populations × {50,000, 60,000} of predicted vs observed growth
+ratios \(W(t)/W(40{,}000)\) (competitor constant cancels);
+criterion power RMSE < exp RMSE. SECONDARY: chained absolute
+fitness (× 2013 Ara−5 mean fitness at 40,000) RMSE at 40/50/60k,
+and Ara−5-vs-competitor sanity at 40,000 (expected ≈1).
