@@ -386,7 +386,10 @@ Supersedes the “next” items above where they conflict. Full records:
   `EMPIRICAL_RESULTS_LTEE_CONVERGENCE.md`. H4 mutator dynamics:
   repair-gene hits in 6/6 Mutator.Ever populations, pooled
   accumulation ratio post/pre onset 5.73× —
-  `EMPIRICAL_RESULTS_LTEE_MUTATOR.md`.
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR.md`. H5 AllHands extension
+  (2016 common-competitor assays): power-law ratio RMSE 0.027 vs
+  saturation 0.039 for 40→60k growth (fit ≤20k) —
+  `EMPIRICAL_RESULTS_LTEE_ALLHANDS.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
