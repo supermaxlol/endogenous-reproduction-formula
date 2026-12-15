@@ -1,0 +1,28 @@
+{
+  "gate": "EOIR contestability Family 1 (REAL_MEASUREMENT_GATE1_EOIR.md)",
+  "date": "2026-12-16",
+  "decision_maker": "Shehzad Ahmed",
+  "route": "hybrid_a_plus_b",
+  "gate_pass": true,
+  "criteria_1_to_4": "satisfied as recorded below",
+  "accepted_primary_route_a": "Primary archive obtained by a route the primary host accepts (fileshare.eoir.justice.gov, US GitHub runner, host served complete file) and reconciled at member/count level against the September bridge (evidence: GATE1_PRIMARY_RECONCILIATION.md, run 49611635214).",
+  "accepted_archived_original_b": "September archived-original reconciliation accepted as supporting exactness for the bridge extract actually analysed (member hashes/CRC, exact bridge counts/IDs, NUL-normalised field agreement = 0 mismatches, per REAL_MEASUREMENT_GATE1_EOIR.md).",
+  "holdout_dataset": "september_bridge_extract_unchanged",
+  "primary_october_file_role": "gate_evidence_only_not_analysis_sample",
+  "deviations_recorded": [
+    "Route was non-browser curl from US egress, not a live browser session (gate text example); public FOIA-listed URL used, host accepted, no access control bypassed.",
+    "Edition drift vs September archive: proceedings bridge +36 (all RMV), appeals filed-range +146 (only +2 with proceeding ID); judged month-step retroactive corrections on closed cohorts, bridge extract itself unchanged.",
+    "A_TblCase Python-csv shortfall -377,766 vs Count.txt (quoted-field carryover); cases table is cross-check only, not the representation-timing measure; representatives count exact.",
+    "ID-level field agreement vs mirror extract not rechecked on the October edition (done exactly on the September archived original)."
+  ],
+  "reason": "Decision-maker, 2026-12-16: the strongest defensible record is a hybrid — (a) supplies the preregistered host-accepted primary re-pull for the matching October edition, (b) supplies exact reconciliation of the September bridge extract that the holdout actually uses; combined, the gate is satisfied without changing the analysis sample or mixing editions.",
+  "outcome_blind": true,
+  "outcome_seen": false,
+  "outcome_run": false,
+  "evidence": [
+    "supermaxlol/eoir-data GATE1_PRIMARY_RECONCILIATION.md + evidence/gate1_reconciliation_primary.json (run 49611635214)",
+    "supermaxlol/endogenous-reproduction-formula REAL_MEASUREMENT_GATE1_EOIR.md (September archived-original reconciliation)",
+    "FOIA Library page (updated 2026-12-08): generic zip labelled October 2026; dated 2026-1201.zip labelled November 2026"
+  ],
+  "next_step": "Reconstruct gate1_holdout.py from the fixed specification, hash before running, evaluate holdout once on the September bridge extract. No outcome before that hash is recorded."
+}
