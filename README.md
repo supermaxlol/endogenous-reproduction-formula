@@ -1,34 +1,99 @@
 # The Formula: Endogenous Reproduction
 
-**S(t+1) = T(S(t), Γ(S(t)))** — viability: **S(0) ∈ V∞ = ⋂ₙ Vₙ**, where **Vₙ₊₁ = Vₙ ∩ Pre(Vₙ)**.
+**S(t+1) = T(S(t), Γ(S(t)))**
 
-A general theory of how systems — cells, minds, households, economies, civilisations — reproduce themselves or hollow out.
+Viability: **S(0) ∈ V∞ = ⋂ₙ Vₙ**, where **Vₙ₊₁ = Vₙ ∩ Pre(Vₙ)**.
 
-## The terms
-
-- **S(t), state.** Everything now that matters for the future. Economy: (K, Z, Ω, C, E, R, M) — capital, technology, ownership, claims, recognised events, rules, financial stocks. Cell: membrane, chemistry, reserves. Person: body, memory, habits, buffer, relationships. State grows components when negative results prove the future depends on something unrecorded.
-- **Γ(S(t)), derived actions.** Decision architecture inside the system: prices, contracts, voting, habits, deliberation, chemotaxis. Not a supplied allocation. Deriving Γ means proving actors best-responding inside S(t) choose jointly feasible actions. A supplied interface is an unproved coordination assumption.
-- **T, transition.** Production, recognition, finance, allocation, transfer, enforcement, rule revision. Event → evidence → recognition → rights → contracts → settlement. Power is control of these conversion layers, plus contestability as the appeal route outside each.
-- **V∞, viability kernel.** States from which an infinite viable path exists. Strictly smaller than the feasible domain; the gap is where crises incubate.
-- **Buffer.** Distance to the kernel boundary: reserves, redundancy, slack, contestability.
-- **Upstream agency.** Choosing T and tomorrow's S rather than fighting today's action. Personal: environment design. Institutional: constitutional design.
-
-## Emergence
-
-T iterated generates structure no rule mentions: glider, flock, internal board in a move-predicting model, understanding in a brain. Simple rules + iteration + scale. Prediction builds internal models because forecasting requires representing the generator. Intelligence is decision-relevant predictive compression.
-
-## Meaning is relational
-
-Meaning = information × receiver state × valuation, constrained by reality. A chemical gradient is significant through viability consequences; a sentence means differently to different receivers. Emotion is valuation assigning significance. Agency is Γ using models; reflexivity is Γ redesigning Γ; ego is the self-model inside S.
-
-## Failure and remedy
-
-Failure everywhere: representation detaching from reality — false memory, vacuous theorem, green ledger over a dying shelf, local success destroying long-term viability. Remedy everywhere: forced reconciliation with slack — externalised records, witnesses, negative results preserved, ablation, audit, contestability, buffer.
-
-## Status and open pieces
-
-Architecture mapped; derivation and evidence incomplete. Open: endogenous rules R, ownership Ω as rights bundles, joint Γ on one shared state, kernel non-emptiness for the joint system, five-organ ablation, empirical contact.
-
-Formal programme: Lean-verified equilibrium existence for interest-free ownership economies; OpenWorldRecursiveViabilityLib.
+A general theory of how systems — cells, minds, households, economies,
+civilisations — reproduce themselves or hollow out while appearing
+healthy.
 
 Author: Shehzad Ahmed, Dhaka.
+
+## The one equation
+
+Tomorrow's system is a function of today's complete state and today's
+actions — and the actions themselves are generated inside the system,
+not handed to it from outside.
+
+- **S(t) — state.** Everything about the system now that matters for
+  its future. For an economy: productive capacity, technology,
+  ownership, claims, recognised events, rules, financial stocks. For a
+  cell: membrane, chemistry, reserves. For a person: body, memory,
+  habits, buffer, relationships. The state grows a component whenever
+  a negative result proves the future depends on something the state
+  did not record.
+- **Γ(S(t)) — derived actions.** The decision architecture inside the
+  system: prices, contracts, voting, habits, deliberation, chemotaxis.
+  The crucial word is *derived*. A supplied allocation assumes the
+  coordination the theory is supposed to prove.
+- **T — transition.** What happens to actions: production, recognition,
+  finance, allocation, transfer, enforcement, rule revision. Power is
+  control of these conversion layers. Contestability — an appeal route
+  outside each layer — is the safeguard.
+- **V∞ — viability kernel.** The set of starting states from which an
+  infinite viable path exists. It is strictly smaller than the set of
+  states that merely look feasible today. The gap is where crises
+  incubate.
+- **Buffer.** Distance to the kernel boundary: reserves, redundancy,
+  slack, contestability. Buffer decides whether a shock is a lesson
+  or a liquidation.
+- **Upstream agency.** Choosing T and tomorrow's S rather than fighting
+  today's action. Personal scale: environment design. Institutional
+  scale: constitutional design. It compounds because T applies every
+  period, while willpower must be re-spent every period.
+
+## Three faces, one recursion
+
+1. **Biological.** Autopoiesis, relational meaning, predictive
+   compression, affective valuation, agency, reflexivity, self-model,
+   and a proposed five-capacity architecture: Skin, Two Memories,
+   Spotlight, Brake, Watcher. See [FIVE_ORGANS.md](FIVE_ORGANS.md)
+   and [MEANING.md](MEANING.md).
+2. **Economic.** The Theory of Endogenous Economic Reproduction
+   (TEER): an economy must reproduce productive capacity, ownership,
+   claims, coordination, and institutions through its own processes.
+   Interest-free finance and post-wage income are regimes inside the
+   theory, not destinations. See [ECONOMY.md](ECONOMY.md).
+3. **Personal.** Upstream agency, buffer, externalised records, forced
+   reconciliation with reality. See [AGENCY.md](AGENCY.md).
+
+## Documents
+
+| File | Contents |
+|---|---|
+| [FORMULA.md](FORMULA.md) | Full derivation of each term |
+| [EMERGENCE.md](EMERGENCE.md) | How iteration creates complexity |
+| [MEANING.md](MEANING.md) | Relational meaning, intelligence, emotion |
+| [AGENCY.md](AGENCY.md) | Upstream agency, free will, reflexivity |
+| [FIVE_ORGANS.md](FIVE_ORGANS.md) | Five capacities, hypotheses, ablation |
+| [ECONOMY.md](ECONOMY.md) | TEER, ESC, propositions P1–P9, kernel |
+| [FAILURE_AND_REMEDY.md](FAILURE_AND_REMEDY.md) | Ledger detaching from shelf; checkability |
+| [CONSCIOUSNESS.md](CONSCIOUSNESS.md) | Self-model, ego, open hypotheses |
+| [STATUS.md](STATUS.md) | Honest status: proved, partial, open |
+| [ROADMAP.md](ROADMAP.md) | Closure, two-sector model, TEER gates |
+| [GLOSSARY.md](GLOSSARY.md) | Terms defined once |
+
+## Honest status in one paragraph
+
+The architecture is mapped. The derivation is incomplete and the
+evidence is thin. Formal work: 1,136 Lean modules pushed in the main
+programme (stages to 1290), labelled 505 PROVED / 153 PARTIAL /
+22 NEGATIVE across 680 labelled stages; a companion library with
+2,039 audited theorems; drafts for stages 1291–1366 held separate and
+not integrated. Continuous integration is not yet green on the main
+branch and nothing new has been published as a release. Open pieces:
+endogenous rules, ownership as rights bundles, a joint derived action
+map on one shared state, ablation evidence, and empirical contact.
+See [STATUS.md](STATUS.md). Nothing in this repository should be read
+as claiming more than that.
+
+## Method
+
+Derive, do not supply. Label honestly: PROVED only where proved,
+PARTIAL where a key object is supplied or restricted, OPEN where not
+established, NEGATIVE where a counterexample is the result. Every main
+result ships with a non-vacuity witness: an explicit instance where
+all hypotheses hold. Simulations are not proofs. Proofs are not
+evidence that assumptions describe the world. Trust systems that catch
+errors, not assurances.
