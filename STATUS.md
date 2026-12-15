@@ -40,10 +40,10 @@ anything else in the repository.
   with 31 formal error lines across 4 files —
   MarkovGovernance (23), EndogenousIncomeExpenditureSaving (5),
   FiniteHorizonComputeEquilibriumExistence (2),
-  ConstitutionalSafeguards (1). Fixes for 30 of the 31 are
-  prepared and audit-clean (audit system pass, 0 hard
-  failures); one MarkovGovernance application mismatch remains
-  to fix before that round is pushed. Rotation is not
+  ConstitutionalSafeguards (1). All four files were then fixed,
+  including the MarkovGovernance application mismatch, audit
+  passed with 0 hard failures, and the round was pushed as head
+  `179a140` with 14 test lanes resynced. Rotation is not
   regression: each round's blockers are downstream modules the
   previous failures were hiding. Statements found false as
   stated during these rounds were restated and recorded for
@@ -54,6 +54,27 @@ anything else in the repository.
   to the unit interval. Visible errors are a floor, not a
   total: modules downstream of failing files cannot be counted
   until those files compile.
+  The integration verdict on `179a140` is pending; it is not
+  counted as green here, and modules downstream of the four
+  fixed files remain unmeasured until they compile.
+- **Stage compile snapshot** (STAGE_COMPILE_STATUS.md, all 270
+  stages 1147-1416, evidence from fetched lane logs 15 December
+  with lane, head and time named per row): **139 verified
+  clean, 14 failing with own-module errors, 62 blocked behind
+  a failing dependency, 2 blocked by an import duplicate
+  (1325, 1371), 51 with no lane verdict, 1 whose current file
+  changed after its clean verdict (1369), 1 documentation-only
+  (1315).** By range: 1147-1290 integrated = 108 clean,
+  4 failing (1244, 1249, 1269, 1287 — the four fixed in
+  `179a140`, verdict pending), 32 blocked; 1291-1316 = 25
+  unknown plus 1 documentation-only, audited on paper, no
+  dedicated lane yet; 1317-1366 closure drafts = 15 clean,
+  4 failing, 31 blocked; 1367-1416 = 17 clean, 6 failing,
+  1 blocked, 26 unknown (1391-1416 have no lane yet).
+  Blocked means a dependency failed first and the stage's own
+  code was never reached: it is evidence neither for nor
+  against that stage. No stage is called clean without an
+  explicit clean verdict at a named head.
 - **Draft-CI lanes a–h are catching draft errors before
   integration.** Round 1 fixed 413 of the drafts' own errors.
   In the latest fetched lane logs, 60 draft modules were
@@ -193,32 +214,88 @@ prominence as confirmations.
   computations have been rerun and verified value-by-value:
   Keio selective impairment passes replicate (median r 0.940)
   and Time0-control checks; SEC filing lag is measurable
-  form-conditioned (median 42 days), but the in-quarter
-  correction flag fails (1 of 7,009) and correction is being
-  linked across quarters, with no correction result yet.
-  Two further real-data studies are reported. Study 102
-  (nested reporting geometry on real mortgage records) is
-  partial: the registered crossover contrast passed
-  (+0.0326 AUC, Holm-adjusted p = 0.0023), while the global
-  nested advantage and the shuffled-grouping contrast did not
-  pass their registered terms, one because the permutation
-  count set a p-value floor above the family threshold — a
-  registration design error, owned in the report. Study 103
-  pinned unit-level datasets for two organ quantities
-  (Spotlight allocation, memory priming) and found no
-  downloadable dataset meeting the registered standard for
-  Skin influx, Brake gain and delay, or Watcher latency; its
-  stress-specificity holdout passed above the registered
-  size (+0.303 correlation improvement) and its source-switch
-  holdout failed the registered term (+0.034 against a 0.05
-  floor). Payment contingency now has a bridge-level dataset
-  with fixed-rent, share and own-cultivation arms and
-  realised output (one region passes the bridge, another
-  fails it; no pooling), observational only.
-  Contestability has a unit-level proceedings source, but the
-  capture contrast is not yet identified and no result is
-  claimed. Organ bridges remain untested; no fitness variable
-  has been renamed as an organ.
+  form-conditioned (median 42 days); the in-quarter correction
+  flag fails (1 of 7,009), so correction was linked across
+  quarters in Study 101.
+- **Study 101, SEC cross-quarter correction linkage**
+  (EMPIRICAL_RESULTS_101.md): 12,391 original filings,
+  amendments linked by registrant and period over 730 days.
+  Linkage bridge passes (2.82 percent amended against 1.662
+  percent shuffled; correction latency median 97 days).
+  Primary narrow pass: audit lag improves held-out correction
+  prediction by +0.0221 AUC, clearing the registered 0.02
+  failure term, though the lag coefficient itself does not
+  survive multiplicity correction. Defects headline: 46.3
+  percent of amendments change no matched numeric value, so
+  amendment is not numeric correction at short latency; the
+  share-changed operationalisation is the registered next
+  step on fresh quarters. Watcher latency is measurable;
+  gap size is not yet measured by the registered measure.
+- **Study 102, nested reporting geometry on real mortgage
+  records** (EMPIRICAL_RESULTS_102.md): partial. The
+  registered crossover contrast passed (+0.0326 AUC,
+  Holm-adjusted p = 0.0023): nested reporting wins where
+  signal is global, flat wins where local — first real-data
+  support for the geometry signature, ranking only. The
+  global nested advantage and the shuffled-grouping contrast
+  did not pass their registered terms, one because the
+  permutation count set a p-value floor above the family
+  threshold — a registration design error, owned in the
+  report; nested calibration was worse. Retest needs a fresh
+  year or states, at least 1,000 permutations, and a
+  registered calibration term.
+- **Study 103, organ quantities and selective-impairment
+  holdout** (EMPIRICAL_RESULTS_103.md): unit-level datasets
+  pinned for Spotlight allocation and memory priming; no
+  downloadable dataset met the registered standard for Skin
+  influx, Brake gain and delay, or Watcher latency at that
+  point (better-data round below later found direct Skin,
+  Spotlight, Watcher and Memory assays; Brake remains
+  pinned but unmeasured). Stress selective impairment passed
+  above the registered size (+0.303 correlation improvement);
+  source-switch selective impairment failed its term (+0.034
+  against a 0.05 floor). No fitness variable has been
+  renamed as an organ, and nothing in Studies 101-103
+  rescues the withdrawn memory or reflexive benefit claims
+  or the falsified dwell-by-memory result.
+  Payment contingency has a bridge-level dataset with
+  fixed-rent, share and own-cultivation arms and realised
+  output (one region passes the bridge, another fails it; no
+  pooling), observational only. Contestability has a
+  unit-level proceedings source with a by-rule no-appeal
+  control, but capture is a proxy contrast, not observed,
+  and no prediction result is claimed.
+- **Better-data gates, 15 December evening.** Bridge results
+  and the prediction-stage preregistration are in
+  REAL_MEASUREMENT_BETTER_DATA.md and
+  REAL_MEASUREMENT_BETTER_DATA_PREREGISTRATION.md (Holm
+  correction within family at alpha 0.01, holdout evaluated
+  once, no outcome run before its family gate passes).
+  Contestability: the primary EOIR archive route returned
+  HTTP 401/403 from the working machine on re-attempt, so
+  primary re-pull and row-count reconciliation against the
+  mirror extract are not yet done and that family does not
+  run; representation is present in the mirror schema
+  (representatives table, case-level join, attorney type and
+  level, E-27/E-28 dates) and is to be extracted with
+  charges and applications once reconciliation passes.
+  Payment contingency: the cultivation input module merges
+  onto 99.9 percent of semi-arid-tropics units and 100
+  percent of leased-in units (2,057 of 2,057); village is
+  known for 95.6 percent of units, the unmatched share
+  concentrated in 2009; same-subplot switching is thin
+  (64 household-plots ever under both fixed-rent and share,
+  60 fixed-to-share or share-to-fixed transitions), so plot
+  fixed effects are not the identification route. East India
+  remains excluded in advance. Brake: Edinburgh DataShare
+  bitstream and REST routes still close without response or
+  return 404, and the Dryad chemotaxis archive (CC0) returns
+  403 on its public file-stream route and requires a bearer
+  token on its API download route, so Brake gain and delay
+  remain pinned but unmeasured; no number is claimed and no
+  access control was bypassed. Skin, Spotlight, Watcher and
+  Memory bridges stand as reported. No holdout outcome in
+  any family is reported in this status.
 
 ## Shehzad Equation completion plan: honest status
 
@@ -269,13 +346,16 @@ Step by step, as of 15 December 2026. No step is closed.
    (dwell-by-memory) was falsified as registered. Real
    measurement validation is designed in
    REAL_MEASUREMENT_VALIDATION.md; bridge round verified,
-   Study 102 partial, Study 103 mixed, correction linkage and
-   contestability identification still open. This remains the
+   Study 101 narrow pass with defects, Study 102 partial,
+   Study 103 mixed, better-data bridges in place with gates
+   before any holdout outcome (primary-source reconciliation
+   for contestability, Brake download). This remains the
    longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
-   `closure-1060` is not yet green (head `d754b78`, 31 formal
-   error lines across 4 downstream files; fixes for 30
-   prepared, one remaining).
+   `closure-1060` is not yet green (head `179a140` fixing the
+   four downstream files 1244, 1249, 1269, 1287; verdict
+   pending; 139 of 270 stages verified clean in the stage
+   compile snapshot).
    Stages 1291–1316 are drafted, audited, and ready but not
    integrated. Stages 1317–1416 are all drafted full-depth,
    separate, PARTIAL, none integrated. Draft-CI lanes a–h are
@@ -285,6 +365,23 @@ Step by step, as of 15 December 2026. No step is closed.
    the published main line remains v2.30. Citation metadata
    (CITATION DOI choice) remains pending the author's
    confirmation; none is invented here.
+
+## Coordination: single-owner working
+
+A supervisor check on 15 December 2026 found the main risk was
+duplication, not looping: several full-programme work lanes were
+running at once, risking concurrent edits, duplicate pushes and
+status documents overwriting each other. The correction, now in
+force: one owner for the formal programme (integration verdict,
+fix only the exposed layer, audit before push, resync lanes,
+then unknown stages), one owner for real-measurement gates and
+holdouts, no new studies from superseded lanes, and one status
+writer at a time with the remote version checked before any
+documentation push. The earlier local loop at stage 1242 is
+cleared; recent error movement is rotation downstream as each
+layer unblocks the next. Detailed status is reported at each
+verdict with clean, failing, blocked and unknown counts, and
+rotation is distinguished from looping on evidence, not asserted.
 
 ## Distance to goal, plainly
 
