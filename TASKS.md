@@ -153,6 +153,22 @@ controls beside primaries; bridges are not benefits.
   F5 (field data), F6/F7 (next EOIR edition), F8 (fresh HMDA),
   F9 (proteome pin).
 
+## T10 — Mechanism expansion + Omni archive — DONE (design stage)
+
+- **Status:** complete 2026-12-15. `MECHANISM_EXPANSION.md`:
+  EOIR direction older-data tiers (Tier B 2023 cohort runnable after
+  counts bridge; Tier A 2020–22 exploratory only; next-edition
+  confirmatory path unchanged), non-EMA memory menu (Bayesian HMM
+  filter first, then hazard-adaptive α; no EMA tuning descent),
+  expanded Brake/Skin/Watcher qualifying-dataset checklists.
+  Data search: F9 FOUND (PRIDE PXD000498, Schmidt 2016; bridge on
+  PMC supplements next), F8 HMDA bucket `cfpb-hmda-public`
+  identified (portal keys pending), F5 no new VDSA panel located.
+- **Omni archive:** 18 transcripts saved to
+  `five-organ-theory/sources/omni/` (+ `INDEX.md` with
+  reread-at-every-compaction instruction, also wired into
+  `~/CLAUDE.md` and the five-organ README).
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**

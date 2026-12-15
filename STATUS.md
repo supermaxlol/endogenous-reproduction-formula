@@ -446,6 +446,14 @@ Supersedes the “next” items above where they conflict. Full records:
   F11 PASS (sweep timing p=0.0001); F2/F3/F4/F12 registered fails with
   refined root causes; F5/F6/F7/F8/F9 designs frozen, runs deferred
   pending data triggers. Registration `PREREGISTRATION_BATCH12.md`.
+- **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
+  can use older data in tiers (2023 cohort Tier B confirmatory-
+  eligible after counts bridge; 2020–22 Tier A exploratory only);
+  non-EMA memory menu (Bayesian filter first); blocked-gate dataset
+  checklists expanded. Data search: F9 proteome FOUND (PRIDE
+  PXD000498), F8 HMDA bucket located (keys pending), F5 no new
+  panel. Omni transcripts archived (18) in
+  `five-organ-theory/sources/omni/` with reread-at-compaction index.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.
