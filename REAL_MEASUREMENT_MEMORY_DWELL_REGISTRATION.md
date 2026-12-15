@@ -65,6 +65,20 @@ short (<50 min) share of notNA (Inf counts as not-short).
 - Data-quality flag per experiment: notNA fraction of present cells
   (reported; <50% would flag failure of the bridge in that experiment).
 
+## Amendment 1 (pre-results engineering fix, 2026-12-16)
+
+Run 49629148809 crashed inside `run()` at the final aggregation
+(`statistics.mean` over a list containing `None` — at least one primed
+experiment had zero notNA lags at its final switch, so its short share
+is undefined) **before any results were printed or written**; no dwell
+outcome was seen by anyone. Fix (engineering only, estimand unchanged):
+short-share means exclude experiments with undefined share and count
+them (`n_experiments_excluded_none_short_share`); per-experiment
+progress lines added to the log. New frozen script: `eoir-data`
+commit `61b0886`, SHA-256
+`ea523e4586178e3105151edbc6833fd14ca862e9ff897390a5090ae9cce66b10`,
+superseding `6bb8a91`/`9505c475…` above for the rerun.
+
 Interpretation bounds: this is a *bridge/replication* measurement on
 deposited data. It does not revive the withdrawn integrated-context
 memory-benefit claim (Studies 27/28–100: 0/6) or the falsified
