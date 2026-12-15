@@ -23,9 +23,23 @@ system starves for information and resources.
 
 ### 2. Two Memories — continuity
 Fast memory (what just changed) and slow memory (accumulated pattern).
-Without memory the system restarts from zero; with rigid memory it
-cannot revise. Objective: preserve relevant experience while allowing
-correction.
+Without history-dependence the system restarts from zero; with rigid
+memory it cannot revise. Objective: preserve relevant experience while
+allowing correction.
+
+**Empirical revision, 15 December 2026.** The benefit claim for a
+separately maintained memory capacity is withdrawn in the integrated
+context. In simulation Studies 1-100, memory was harmful except in
+constant or regime-identity form, did not pay once nested reporting
+carried the signal (Study 27), and confirmed in 0 of 6 integrated
+memory variations (Studies 28-100). History-dependence of state —
+the recursion remembering through S itself — is not the same claim
+as a maintained memory organ paying for itself, and only the second
+claim is withdrawn. One fair retest remains specified: regime-identity
+memory with forgetting, under forced mapping on real data
+(REAL_MEASUREMENT_VALIDATION.md). H4 below is therefore downgraded
+from programme expectation to a regime hypothesis that has failed
+in the integrated regime.
 
 ### 3. Spotlight — relevance
 Attention and salience: what gets processed, learned from, acted on.
@@ -77,7 +91,9 @@ capable of functioning and adapting through disturbance.
   learning, and action.
 - **H4.** Fast plus slow memory outperforms either alone in
   environments with both short disturbances and persistent change,
-  at appropriate timescales.
+  at appropriate timescales. Status: falsified in the integrated
+  simulation regime (Studies 27-100); retained only as a regime
+  hypothesis for the forced-mapping retest named above.
 - **H5.** Removing the Brake increases runaway and overshoot under
   delayed feedback; excessive braking reduces responsiveness.
 - **H6.** A Watcher reduces sacrifice of long-term viability for
@@ -90,7 +106,19 @@ capable of functioning and adapting through disturbance.
 - **H10.** Behavioural intelligence alone does not prove
   consciousness.
 
-These are hypotheses, not findings.
+These are hypotheses, not findings. H4 carries the falsification
+status stated in its entry; the same discipline applies to every
+entry as results arrive.
+
+A related withdrawal, recorded here because the integrated model
+tested it alongside the capacities: positive reflexive price
+feedback as a benefit is falsified in the integrated model
+(0 of 6 variations, harm growing with feedback strength). Feedback
+existing is not feedback helping. No benefit claim for reflexive
+positive feedback is carried forward; the surviving prediction is
+a sign test in REAL_MEASUREMENT_VALIDATION.md. Brake is likewise
+conditional: it paid only at higher mismatch cost (3 of 6), so
+regulation is a regime claim, not a universal benefit.
 
 ## The ablation experiment
 
