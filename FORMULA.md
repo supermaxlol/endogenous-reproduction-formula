@@ -1,4 +1,8 @@
-# The Formula, Term by Term
+# The Shehzad Equation, Term by Term
+
+The Shehzad Equation is the recursion
+S(t+1) = T(S(t), Γ(S(t))), with derived actions and viability
+judged by membership in the kernel V∞.
 
 ```
 S(t+1) = T(S(t), Γ(S(t)))
