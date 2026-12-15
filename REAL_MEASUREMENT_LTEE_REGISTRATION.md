@@ -136,3 +136,22 @@ ratios \(W(t)/W(40{,}000)\) (competitor constant cancels);
 criterion power RMSE < exp RMSE. SECONDARY: chained absolute
 fitness (× 2013 Ara−5 mean fitness at 40,000) RMSE at 40/50/60k,
 and Ara−5-vs-competitor sanity at 40,000 (expected ≈1).
+
+## H6 amendment (frozen, 2026-12-16): mutator accumulation slopes
+
+Script `eoir-data/scripts/ltee_mutator_slopes.py` SHA-256
+`132122ca9b2df364256654ae168f4bbb470cfc6288d504a81dbf529540dca58a`
+(commit `12e605b`), frozen before the run; workflow records script,
+code, genomes and reference hashes and gates on a synthetic
+self-test. Data: same pinned `barricklab/LTEE-Ecoli@2307710381…`
+clone archive as H3/H4. Frozen analysis: common timepoints only
+(500–50,000 as listed in script; equal effort, Ara−3 extras excluded);
+per-population mean mutation count per timepoint (2 clones);
+epoch slopes E1 500→5,000, E2 5,000→20,000, E3 20,000→40,000,
+E4 40,000→50,000 (endpoint differences); group means for the six
+Mutator.Ever populations vs the other six; first mutator-gene hit
+recomputed within common timepoints (H4 gene set). **Descriptive
+only** — no significance claim registered for H6 (n=6/group,
+sparse clone sampling); compensation read as E4 slope vs each
+population’s peak epoch slope. H4’s cumulative-rate ratios are not
+recomputed or altered by H6.
