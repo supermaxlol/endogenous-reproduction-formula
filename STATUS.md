@@ -28,9 +28,8 @@ anything else in the repository.
 - Drafts held separate, **not integrated**: stages 1291–1316
   (ownership versus debt, lock-in, calibration), audited and ready
   to integrate once the base is green; stages 1317–1366 (closure
-  programme), drafted with deepening in progress, roughly half at
-  full depth at last accounting. Drafted is not verified, and
-  verified is not integrated.
+  programme), all drafted at full depth and held separate.
+  Drafted is not verified, and verified is not integrated.
 - **Continuous integration on the main development branch is not
   yet green.** Fix rounds rotate through files as earlier errors
   unblock downstream modules. A parallel test lane covering an
@@ -83,6 +82,51 @@ anything else in the repository.
   simpler models. Barely begun; this is the longest pole.
 - Citation metadata for the formal programme awaits a confirmed
   identifier from the author; none is invented here.
+
+## Shehzad Equation completion plan: honest status
+
+Step by step, as of 15 December 2026. No step is closed.
+
+1. **State, rights-bundle, endogenous rules — PARTIAL / OPEN.**
+   Canonical state assembled in draft (stage 1317). Ownership is
+   still scalar shares, not a rights-bundle of use, control,
+   income, transfer, and liability. Rules R still enter largely as
+   parameters; their transition is not derived.
+2. **Joint Γ — OPEN.** Household, firm, supplier, and governance
+   actions are derived in pieces, not jointly on one shared
+   canonical state.
+3. **Transition T, assembled ESC — PARTIAL.** ESC recognition,
+   claims, and settlement machinery exist in parts, with interface
+   hypotheses between parts. T is not yet one assembled map on
+   the joint state.
+4. **Kernel non-empty, boundary characterised (1331) — PARTIAL.**
+   Kernel construction in draft: kernel equals union of good sets
+   equals greatest fixed point; whole-domain successor closure is
+   false and the kernel is a strict subset of the domain, with an
+   explicit counterexample (stage 1324). Non-emptiness for the
+   joint system, with boundary characterised in full, is open.
+   Stage 1331 is drafted separate, not integrated, not released.
+5. **Regime kernel comparison — OPEN.** No kernel comparison
+   across interest-free, debt-based, and wage-based regimes has
+   been proved. Existing negatives stand: ownership does not
+   insure wage risk by itself, and there is no general ranking of
+   ownership versus debt.
+6. **OWRV instantiation and ablation — OPEN.** The companion
+   library is not yet instantiated on the joint economy, and the
+   five-organ ablation (32 configurations plus alternative
+   architectures) has not been run. Exactly five is not
+   established; universal necessity is formally refuted in the
+   companion library.
+7. **Empirical — BARELY BEGUN.** Calibration, identification, and
+   one discriminating prediction tested against real data and
+   beating simpler models are still ahead. This is the longest
+   pole.
+8. **Publication gates — NOT PASSED.** Continuous integration on
+   the main development branch is not yet green. Stages
+   1291–1316 are drafted and audited but not integrated. The
+   closure programme is drafted separate, not integrated. Nothing
+   new has been published as a release; the published main line
+   remains v2.30.
 
 ## Distance to goal, plainly
 
