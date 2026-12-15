@@ -402,7 +402,11 @@ Supersedes the “next” items above where they conflict. Full records:
   crossings (*mutS* Ara+3 by 3,000; *dnaQ* Ara+6 at 21,000;
   *mutS* Ara−3 at 35,000), Ara−1 stays polymorphic, Ara−2 row
   collapses after ~41k (encoding-discordant with clones, flagged)
-  — `EMPIRICAL_RESULTS_LTEE_MUTATOR_TRAJECTORIES.md`.
+  — `EMPIRICAL_RESULTS_LTEE_MUTATOR_TRAJECTORIES.md`. H9
+  population-level convergence (Good et al. trajectories, ≥50%
+  gene sets): S=13,817 vs length-weighted null p95=12,752,
+  p=0/10,000; *pykF/nadR/iclR* again in 12/12 —
+  `EMPIRICAL_RESULTS_LTEE_POP_CONVERGENCE.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
