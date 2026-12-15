@@ -397,7 +397,12 @@ Supersedes the “next” items above where they conflict. Full records:
   first-hit mutator alleles fixed in Ara+3/Ara−2/Ara−4 despite slope
   declines (within-lineage compensation signature), lost/replaced
   in Ara+6/Ara−1, late *mutS* sweep in Ara−3 —
-  `EMPIRICAL_RESULTS_LTEE_MUTATOR_ALLELES.md`.
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR_ALLELES.md`. H8 population
+  trajectories (Good et al. 2017): drivers sweep/fix with dated
+  crossings (*mutS* Ara+3 by 3,000; *dnaQ* Ara+6 at 21,000;
+  *mutS* Ara−3 at 35,000), Ara−1 stays polymorphic, Ara−2 row
+  collapses after ~41k (encoding-discordant with clones, flagged)
+  — `EMPIRICAL_RESULTS_LTEE_MUTATOR_TRAJECTORIES.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
