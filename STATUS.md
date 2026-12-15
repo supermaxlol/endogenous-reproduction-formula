@@ -33,12 +33,16 @@ anything else in the repository.
   integrated**. Drafted is not verified, and verified is not
   integrated.
 - **Continuous integration on the main development branch
-  (`closure-1060`) is not yet green.** Head `49b4c97` failed with
-  21 errors across 2 files — ComputeMarketClearingMap (6) and
-  VotingRulesOnMenu (14); Governance has cleared. That is down
-  from 43 errors at `efcbcaf`. A fix is in progress in another
-  lane. Fix rounds rotate through files as earlier errors
-  unblock downstream modules.
+  (`closure-1060`) is not yet green.** Head `c3b171c` failed with
+  53 errors across 4 files — AmendmentCycles (27),
+  EndogenousAccess (15), ComputeBudgetWalrasConsistency (10),
+  and a duplicate-import clash in MarkovGovernance (1).
+  ComputeMarketClearingMap and VotingRulesOnMenu, the previous
+  blockers, have cleared; the new surface is downstream modules
+  they were hiding, which is rotation, not regression. A fix
+  round for the four files is in progress. Visible errors are a
+  floor, not a total: modules downstream of failing files cannot
+  be counted until those files compile.
 - **Draft-CI lanes a–h are catching draft errors before
   integration.** Round 1 fixed 413 of the drafts' own errors;
   the residual round-2 errors are also fixed. The lanes have
@@ -213,8 +217,9 @@ Step by step, as of 15 December 2026. No step is closed.
    measurement validation is next, designed in
    REAL_MEASUREMENT_VALIDATION.md. This remains the longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
-   `closure-1060` is not yet green (head `49b4c97`, 21 errors
-   across 2 files, down from 43 at `efcbcaf`; fix in progress).
+   `closure-1060` is not yet green (head `c3b171c`, 53 errors
+   across 4 downstream files after the previous two blockers
+   cleared; fix round in progress).
    Stages 1291–1316 are drafted, audited, and ready but not
    integrated. Stages 1317–1416 are all drafted full-depth,
    separate, PARTIAL, none integrated. Draft-CI lanes a–h are
