@@ -1,6 +1,14 @@
 # Empirical Programme: Testing Without Hand-Mapping
 
-Status: design, not results. Nothing in this document is evidence
+Status: design, not results. Simulation Studies 1-100 have since
+been run under this discipline and are reported in the
+EMPIRICAL_RESULTS files and STUDIES_28_100_SUMMARY.md; the first
+real-data test was falsified as registered
+(REAL_DATA_RESULTS.md). The current design for the next step —
+real measurement validation, with the integrated memory-benefit
+and reflexive-benefit claims withdrawn — is
+REAL_MEASUREMENT_VALIDATION.md, which supersedes the sequence
+at the end of this document where they differ. Nothing in this document is evidence
 yet. It exists because the first round of real-system tests in the
 companion viability library mostly failed, and the failures were
 instructive: capacities were hand-mapped onto genes, envelope
