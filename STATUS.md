@@ -393,7 +393,11 @@ Supersedes the “next” items above where they conflict. Full records:
   pooled mutator accumulation peaks E2 (0.036/gen) then declines
   (E4 0.027) vs non-mutator ~0.0015–0.0025; Ara−2 collapses to
   baseline by 40–50k, late-onset Ara−1/Ara−3 still rising —
-  `EMPIRICAL_RESULTS_LTEE_MUTATOR_SLOPES.md`.
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR_SLOPES.md`. H7 allele tracking:
+  first-hit mutator alleles fixed in Ara+3/Ara−2/Ara−4 despite slope
+  declines (within-lineage compensation signature), lost/replaced
+  in Ara+6/Ara−1, late *mutS* sweep in Ara−3 —
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR_ALLELES.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
