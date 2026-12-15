@@ -1,6 +1,6 @@
 # Status: Proved, Partial, Open
 
-Honest accounting as of 15 December 2026, 14:26 Dhaka. Architecture mapped;
+Honest accounting as of 15 December 2026, 16:30 Dhaka. Architecture mapped;
 derivation incomplete; evidence thin. Read this before citing
 anything else in the repository.
 
@@ -27,21 +27,26 @@ anything else in the repository.
   integration checks.
 - Drafts held separate, **not integrated**: stages 1291–1316
   (ownership versus debt, lock-in, calibration), audited and ready
-  to integrate once the base is green; stages 1317–1366 (closure
-  programme), all drafted at full depth and held separate; stages
-  1367–1378 drafted ahead in parallel, with 1379–1382 in progress.
-  Drafted is not verified, and verified is not integrated. Draft
-  modules are being run through separate test-lane integration
-  batches to catch errors before any integration.
-- **Continuous integration on the main development branch is not
-  yet green.** Latest checked head `ba46845` failed; a fix round
-  is running. Fix rounds rotate through files as earlier errors
-  unblock downstream modules. Eleven or more parallel lanes are
-  in use: the main lane, four branches of the first test
-  repository, the second test repository (green repeatedly on
-  its batch; that verdict covers only its batch), and two
-  further test repositories with smaller twenty-module batches
-  for faster verdicts.
+  to integrate once the base is green. Stages **1317–1416 are now
+  all drafted at full depth**, held separate and labelled PARTIAL
+  (1391–1416 completed 15 December); **none of 1317 onwards is
+  integrated**. Drafted is not verified, and verified is not
+  integrated.
+- **Continuous integration on the main development branch
+  (`closure-1060`) is not yet green.** Head `49b4c97` failed with
+  21 errors across 2 files — ComputeMarketClearingMap (6) and
+  VotingRulesOnMenu (14); Governance has cleared. That is down
+  from 43 errors at `efcbcaf`. A fix is in progress in another
+  lane. Fix rounds rotate through files as earlier errors
+  unblock downstream modules.
+- **Draft-CI lanes a–h are catching draft errors before
+  integration.** Round 1 fixed 413 of the drafts' own errors;
+  the residual round-2 errors are also fixed. The lanes have
+  been resynced across 19 heads. Several lanes are still failing
+  or base-blocked: a SetValuedGND duplicate deduplication is
+  prepared at `9325a70` but **not pushed**, and it also carries
+  the KnifeGeneral fix. The batch-d / test-4 main lane has been
+  green at times; that verdict covers only its batch.
 - **Nothing new has been published as a release.** Publication gate:
   green full build, axiom audit, release check, manifest and
   documentation synchronisation — then publish. Milestones are not
@@ -80,13 +85,13 @@ anything else in the repository.
   derived in pieces, not yet jointly on one shared canonical state.
 - **Kernel non-emptiness** for that joint system, with boundary
   characterised (P8 in full).
-- **Five-organ ablation**: two pre-registered simulation studies
-  have been run (EMPIRICAL_RESULTS.md, EMPIRICAL_RESULTS_2.md).
-  Necessity of five separate capacities was falsified in both
-  regimes tested; switchable upkeep was supported. Exactly five
-  is not established; universal necessity is formally refuted in
-  the companion library. Real-system ablation with directly
-  measured capacities has not been run.
+- **Five-organ ablation**: simulation studies 1–16 have been run
+  (below). Necessity of five separate capacities was falsified;
+  a merged/sparse architecture beats five separate organs.
+  Exactly five is not established; universal necessity is
+  formally refuted in the companion library. Real-system
+  ablation with directly measured capacities has not been run;
+  measurement validation on real systems is next.
 - **Consciousness**: hypothesis only (CONSCIOUSNESS.md).
 - **Empirical contact**: simulation studies run (below);
   calibration, identification, and one discriminating prediction
@@ -120,8 +125,17 @@ data refuted.
   was Skin plus Brake only. Switchable upkeep strongly
   supported. Necessity of five separate capacities falsified
   again; necessity is regime-relative, universality not claimed.
-- Simulation only. No real-system results are claimed from
-  either study.
+- **Studies 3–16**: run since, simulation only, completing the
+  first sixteen studies. Verdicts across studies 1–16: Brake
+  and Skin are load-bearing; Memory is harmful except in
+  constant/identity form; a merged/sparse architecture beats
+  five separate organs; switchable upkeep is supported;
+  forced-mapping tests pass 4/5 against hand-mapped 0/5;
+  capture shrinks the viability kernel; upstream redesign
+  beats downstream willpower; audit repairs detachment.
+- Simulation only. No real-system results are claimed from any
+  of studies 1–16. Next: measurement validation on real
+  systems, with directly measured capacities.
 
 ## Shehzad Equation completion plan: honest status
 
@@ -161,23 +175,28 @@ Step by step, as of 15 December 2026. No step is closed.
    and proves conditional ablation kernel shrinkage across all
    32 configurations, with the unconditional claim refuted. The
    companion library is not yet instantiated on the joint
-   economy. Simulation ablation studies 1–2 are run (above) and
-   falsified five-separate necessity in both regimes. Exactly
-   five is not established; universal necessity is formally
-   refuted in the companion library.
-7. **Empirical — SIMULATION RUN, REAL DATA AHEAD.** Studies 1–2
-   run and reported with falsifications. Calibration,
+   economy. Simulation studies 1–16 are run (above) and
+   falsified five-separate necessity; merged/sparse beats five
+   separate. Exactly five is not established; universal
+   necessity is formally refuted in the companion library.
+7. **Empirical — SIMULATION RUN, REAL DATA AHEAD.** Studies 1–16
+   run and reported with falsifications, simulation only.
+   Measurement validation on real systems is next; calibration,
    identification, and one discriminating prediction tested
    against real data and beating simpler models are still ahead.
    This is the longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
-   the main development branch is not yet green (head `ba46845`
-   failed, fix round running, eleven or more parallel lanes).
+   `closure-1060` is not yet green (head `49b4c97`, 21 errors
+   across 2 files, down from 43 at `efcbcaf`; fix in progress).
    Stages 1291–1316 are drafted, audited, and ready but not
-   integrated. The closure programme 1317–1366 is full-depth
-   separate, not integrated; drafting ahead has reached 1378.
-   Nothing new has been published as a release; the published
-   main line remains v2.30.
+   integrated. Stages 1317–1416 are all drafted full-depth,
+   separate, PARTIAL, none integrated. Draft-CI lanes a–h are
+   still catching errors (413 own errors fixed in round 1,
+   residual round 2 fixed, several lanes still failing or
+   base-blocked). Nothing new has been published as a release;
+   the published main line remains v2.30. Citation metadata
+   (CITATION DOI choice) remains pending the author's
+   confirmation; none is invented here.
 
 ## Distance to goal, plainly
 
