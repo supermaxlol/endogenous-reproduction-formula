@@ -436,6 +436,11 @@ Supersedes the “next” items above where they conflict. Full records:
   single/fixeddual even in mixed fast/slow episodes (block wins/losses
   cancel); dual-EMA line closed after 109–111 —
   `EMPIRICAL_RESULTS_MEMORY_MIXED.md`.
+- **Failure investigation:** `DIAGNOSTIC_ALL_FAILURES.md` — all
+  twelve registered failures root-caused (wrong-level attribution,
+  redundancy/timescale mismatch, uncounted costs, power floors,
+  one registration-arithmetic error), with `DIAGNOSTIC_DUAL_FAILURE.md`
+  for the Studies 109–111 decomposition. Exploratory; no verdicts changed.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.
