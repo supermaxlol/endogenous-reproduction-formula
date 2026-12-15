@@ -90,3 +90,11 @@ Architecture roughly seventy percent mapped. Formal core roughly
 half closed. Empirical validation in single digits. The formula is
 visible; proving it jointly and testing it against reality is most
 of what remains.
+
+## Formula in Lean
+
+[Formula.lean](Formula.lean) in this repository formalises the whole
+formula together as one standalone core-Lean file: kernel theory,
+counterexample, NEGATIVE and witness included, compiled and
+axiom-audited. It is the abstract formula, PARTIAL as labelled in its
+header; it does not close the joint economic model listed above.
