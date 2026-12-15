@@ -65,3 +65,22 @@ canonical proof copy, `papers/full_formula_unified_theory.md` in the
 five-organ working folder). It does not test convergence statistics
 (H3, genome data in `barricklab/LTEE-Ecoli`) or mutator dynamics;
 those are listed as future amendments, not silently added.
+
+## H3 amendment (frozen, 2026-12-16): convergence statistics
+
+Script `eoir-data/scripts/ltee_convergence.py` SHA-256
+`78aeff6220eb1a3238ac9419dc60a82ab8a283f3ed452e7a53fe3178ee7fdb3f`
+(commit `f1b36a4`), frozen before the run; workflow records the hash
+and gates on a synthetic self-test. Data: `barricklab/LTEE-Ecoli`
+pinned at `2307710381e66f9ee9b651bb850fdb15b2002a53` (checked out by
+SHA in-workflow; genome-diff `.gd` positions + `reference/REL606.csv`
+CDS annotation, 4,328 CDS features parsed at bridge).
+Frozen analysis: PRIMARY sets = clones at each population’s maximum
+sampled generation (50,000; 2 clones × 12 populations, equal effort);
+gene hit = CDS overlap of ≥1 mutation position in those clones.
+Statistic \(S=\sum_g \binom{k_g}{2}\). PRIMARY null: per-population
+length-weighted sampling without replacement from the CDS universe
+(10,000 Monte Carlo, seed 20261215), p = fraction \(S_{null}\ge S_{obs}\).
+SENSITIVITY (no verdict): uniform-weight null; union over clones with
+TIME ≥20,000 (Ara−3 has 44 such clones vs 8/population — imbalance
+disclosed). Top parallel genes (k≥3) listed descriptively.
