@@ -375,7 +375,11 @@ Supersedes the “next” items above where they conflict. Full records:
   all mutants from ≥20,000-generation clones, zero before breakpoints)
   — directionally consistent with potentiation, not decisive under
   penalisation (`EMPIRICAL_RESULTS_LTEE_CITRATE.md`). H1 fitness
-  trajectory deferred pending dataset pin (Dryad token-gated).
+  trajectory (Dryad pin obtained via API token, file committed to
+  execution repo): power-law out-of-sample RMSE 0.0475 vs exponential
+  saturation 0.1418 on grand mean (fit ≤20k generations, validated
+  >20k) — primary criterion met; per-population split 6 power / 5 exp
+  (`EMPIRICAL_RESULTS_LTEE_FITNESS.md`).
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
