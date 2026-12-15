@@ -97,3 +97,17 @@ result ships with a non-vacuity witness: an explicit instance where
 all hypotheses hold. Simulations are not proofs. Proofs are not
 evidence that assumptions describe the world. Trust systems that catch
 errors, not assurances.
+
+## Lean code
+
+[Formula.lean](Formula.lean) states the whole formula together in one
+standalone Lean 4 file, core Lean only, no imports: state components,
+derived actions Gamma, transition T, step and path, the four viability
+legs and their intersection, the predecessor operator, the kernel as
+intersection of iterates with invariance and greatest-fixed-point
+characterisation, buffer, upstream agency, relational meaning, the
+two-economies counterexample (K = 100 maintained against decay
+100 * (9/10)^t), a NEGATIVE showing whole-domain closure is false, and
+a non-vacuity witness. It compiles with `lean Formula.lean` and its
+axiom audit uses only standard axioms. Status PARTIAL: Gamma and T are
+parameters there, not yet derived jointly on one shared economic state.
