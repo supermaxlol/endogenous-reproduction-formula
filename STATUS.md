@@ -325,6 +325,16 @@ Supersedes the “next” items above where they conflict. Full records:
   custody/presence/representation here; claim bounded to simulation.
   Next step per registration: new registration on new data, not
   re-analysis of this holdout. No rescue by secondary.
+  Successor update (16 Dec): proposal v0.2 drafted
+  (`REAL_MEASUREMENT_GATE1_SUCCESSOR_PROPOSAL.md`, D1–D5 defaults
+  proposed, not yet frozen) and November-archive bridge run
+  (`REAL_MEASUREMENT_GATE1_SUCCESSOR_BRIDGE.md`): Nov 2026 file
+  hashed (`e584ba1f…`), 103 members; respondent decided shares
+  for 2020–2024 completions are only 32–57% at snapshot (vs ~100%
+  for Gate 1’s 2015–17 cohorts), triggering the proposal’s D3
+  censoring flag — successor freeze awaits a recorded choice among
+  decided-only + censoring sensitivities / later mature snapshot /
+  uniform follow-up window. No successor outcome computed.
 - **Memory: calibration closed, bridge measured (dwell replication).**
   Calibration from the article’s own code (Kaiser-2018:
   `gfp = (fluo − 422.8·length_um)·0.1444`; scale verified on deposited
