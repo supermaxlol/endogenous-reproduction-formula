@@ -10,11 +10,17 @@ Drafting ahead is allowed; integration and publication are gated.
    fetch verdict, fix per file in parallel, audit before every push,
    resync parallel test lanes, repeat. Verify lane verdicts are real
    code errors, not infrastructure, before trusting them. As of
-   15 December 2026, 14:26 Dhaka: latest checked head `ba46845`
-   failed and a fix round is running. Eleven or more lanes are in
-   use, including two further test repositories running smaller
-   twenty-module batches for faster verdicts, and separate draft
-   batches catching errors in stages 1317–1378 before integration.
+   15 December 2026, 16:30 Dhaka: `closure-1060` head `49b4c97`
+   failed with 21 errors across 2 files (ComputeMarketClearingMap
+   6, VotingRulesOnMenu 14; Governance cleared), down from 43 at
+   `efcbcaf`; a fix is in progress in another lane. Draft-CI lanes
+   a–h are catching draft errors before integration: 413 own
+   errors fixed in round 1, residual round-2 errors fixed, lanes
+   resynced across 19 heads, several lanes still failing or
+   base-blocked (SetValuedGND duplicate deduplication prepared at
+   `9325a70`, not pushed, carrying the KnifeGeneral fix). The
+   batch-d / test-4 main lane has been green at times; that
+   verdict covers only its batch.
 2. Integrate stages 1291–1316 in order once the base is green
    (one stage is documentation only), compile, fix to error-free.
 3. Publish: manifest and axiom-log synchronisation from a full build
@@ -129,25 +135,34 @@ macro and crises, public and ecological, international, empirical,
 implementation (1367–1416); post-wage branch with primary stopping
 point at its transition milestone (1417–1466) — are planning
 baseline in the same sense. Drafting ahead of the sequence was
-authorised on 15 December 2026: stages 1367–1378 are drafted
-separate, 1379–1382 in progress, run through draft test-lane
-batches to catch errors. Drafting ahead changes nothing about
-integration or publication gates.
+authorised on 15 December 2026, and as of 16:30 Dhaka that day
+stages **1317–1416 are all drafted at full depth**, held separate
+and labelled PARTIAL (1391–1416 completed that day), run through
+draft-CI lanes a–h to catch errors; **none of 1317 onwards is
+integrated**, and stages 1291–1316 remain audited, ready, and
+separate until the base is green. Nothing new has been published;
+the CITATION DOI choice remains pending. Drafting ahead changes
+nothing about integration or publication gates.
 
 ## Empirical track, in parallel
 
 - Design: EMPIRICAL.md — theorem, bridge, and prediction separated;
   capacities measured directly, not hand-mapped; switchable upkeep;
   forced-mapping tests; simpler models first.
-- Done, simulation only: study 1 (32 configurations, 8
-  environments) and study 2 (hostile composites, tighter budget),
-  both pre-registered, both falsifying necessity of five separate
-  capacities in their regimes, switchable upkeep supported
-  (EMPIRICAL_RESULTS.md, EMPIRICAL_RESULTS_2.md).
-- Next: measurement validation, then real-system tests with
-  directly measured capacities; one discriminating institutional
-  prediction, stated before looking at the data, tested against
-  real arrangements, compared with simpler models.
+- Done, simulation only: studies 1–16. Study 1 (32
+  configurations, 8 environments) and study 2 (hostile composites,
+  tighter budget) were pre-registered and both falsified necessity
+  of five separate capacities in their regimes. Verdicts across
+  studies 1–16: Brake and Skin load-bearing; Memory harmful
+  except constant/identity; merged/sparse beats five separate;
+  switchable upkeep supported; forced-mapping 4/5 against
+  hand-mapped 0/5; capture shrinks the kernel; upstream redesign
+  beats willpower; audit repairs detachment. No real-system
+  results are claimed.
+- Next: measurement validation on real systems, then real-system
+  tests with directly measured capacities; one discriminating
+  institutional prediction, stated before looking at the data,
+  tested against real arrangements, compared with simpler models.
 - Calibration and identification limits stated as results, not
   footnotes: what the data cannot distinguish is part of the theory.
 
