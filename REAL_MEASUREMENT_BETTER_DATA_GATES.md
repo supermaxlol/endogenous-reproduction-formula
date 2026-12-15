@@ -138,8 +138,8 @@ peak gain 0.776 (bootstrap 95 percent CI [0.725, 0.823]) at
 Controls flat: rich-to-rich gain 0.011 (133 cells),
 non-cognate glucose 0.005, oxidative 0.008, each under
 2 percent of the cognate gain. Dose response in fig3 is
-monotone: peak gain 0.136 at 0.1 M, 0.548 at 0.2 M, 0.678
-at 0.3 M, 0.777 at 0.4 M NaCl (183-210 cells per level).
+monotone: peak gain 0.138 at 0.1 M, 0.545 at 0.2 M, 0.677
+at 0.3 M, 0.776 at 0.4 M NaCl (183-210 cells per level).
 Bridge verdict: PASS. No Brake prediction was run; a passed
 bridge enables registering one, it does not retroactively
 register it.
