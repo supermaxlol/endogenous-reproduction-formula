@@ -155,3 +155,25 @@ only** — no significance claim registered for H6 (n=6/group,
 sparse clone sampling); compensation read as E4 slope vs each
 population’s peak epoch slope. H4’s cumulative-rate ratios are not
 recomputed or altered by H6.
+
+## H7 amendment (frozen, 2026-12-16): mutator allele fate tracking
+
+Script `eoir-data/scripts/ltee_mutator_alleles.py` SHA-256
+`b359db67a1ab091c51b3b19deedc15dfad4452d04f47165765bd1b72e41f31da`
+(commit `9559530`), frozen before the run; workflow records script,
+code, genomes and reference hashes and gates on a synthetic
+self-test. Data: same pinned genomes commit as H3/H4/H6.
+Frozen analysis: common timepoints only (equal effort; Ara−3 extra
+intermediate clones excluded from primary tracks); allele key =
+(gene, type, position, signature fields) for mutations inside the
+H4 frozen gene set {mutS, mutL, mutH, mutY, mutM, uvrD, dnaQ}.
+Per Mutator.Ever population: first-hit allele(s) tracked across
+common timepoints; classification from ≥40,000-generation clones
+(fixed-in-sampled / lost-in-sampled / polymorphic); gene-level
+persistence = fraction of ≥40,000 clones with any mutator-gene hit;
+additional distinct mutator alleles after first-hit generation
+counted descriptively. Mechanism reading registered in advance:
+allele/gene lost late ⇒ lineage replacement; allele fixed while
+H6 epoch slope declines ⇒ within-lineage compensation candidates.
+Clone sampling is 2 clones/timepoint — classifications are coarse
+and no significance claim is registered for H7.
