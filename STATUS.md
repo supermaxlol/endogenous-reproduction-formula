@@ -2,7 +2,11 @@
 
 Honest accounting as of 15 December 2026, evening Dhaka. Architecture mapped;
 derivation incomplete; evidence thin. Read this before citing
-anything else in the repository.
+anything else in the repository. Empirical section updated
+16 December 2026 (Gate 1 holdout, Memory, completions — see
+“Empirical update: 16 December 2026” below; the formal-programme
+CI snapshot in this file is the 15 December evening state and the
+`closure-1060` branch has continued to move since).
 
 ## Formal programme
 
@@ -297,6 +301,61 @@ prominence as confirmations.
   Memory bridges stand as reported. No holdout outcome in
   any family is reported in this status.
 
+## Empirical update: 16 December 2026 (Gate 1, Memory, completions)
+
+Supersedes the “next” items above where they conflict. Full records:
+`EMPIRICAL_RESULTS_GATE1_HOLDOUT.md`, `EMPIRICAL_RESULTS_MEMORY_DWELL.md`,
+`EMPIRICAL_RESULTS_COMPLETIONS.md` (this repo); evidence and scripts in
+`supermaxlol/eoir-data`.
+
+- **Gate 1 contestability: tested once, falsified in domain.**
+  Hybrid (a)+(b) gate decision recorded outcome-blind
+  (`REAL_MEASUREMENT_GATE1_DECISION.json`): primary October archive
+  obtained via host-accepted US-runner route (whole hash
+  `e43dd93f…`, bridge drift vs September +36 proceedings / +146 appeals)
+  plus September archived-original exact reconciliation.
+  Holdout reconstructed from the fixed specification, frozen and
+  hashed pre-outcome (`REAL_MEASUREMENT_GATE1_HOLDOUT_RECONSTRUCTION.md`
+  incl. Amendment 1), run once (49622340979): respondent improvement
+  +0.000248 log-loss (Holm p = 0.107, fails 0.01; exceeds its
+  permutation 95th percentile 0.000134), government specificity arm
+  +0.002864 (larger, same direction). Support requires all terms;
+  Holm and specificity fail ⇒ falsified in domain.
+  Contestability-as-registered does not predict correction beyond
+  custody/presence/representation here; claim bounded to simulation.
+  Next step per registration: new registration on new data, not
+  re-analysis of this holdout. No rescue by secondary.
+- **Memory: calibration closed, bridge measured (dwell replication).**
+  Calibration from the article’s own code (Kaiser-2018:
+  `gfp = (fluo − 422.8·length_um)·0.1444`; scale verified on deposited
+  amplitudes) — `REAL_MEASUREMENT_MEMORY_CALIBRATION.md`.
+  Ported lag_200 pipeline validated against the published
+  first-exposure distribution (core port n=1,725 vs 1,633,
+  short share 0.270 vs ≈0.30, bimodal; touch-exit semantics
+  unresolved on deposited coordinates, documented) —
+  `REAL_MEASUREMENT_MEMORY_VALIDATION.md`. Successor dwell run
+  (frozen + structural Amendment 2 for 20180206 prefix protocol):
+  primed short-lag share 0.97 (6h) → 0.98 (8h) → 0.93–0.95 (12h) →
+  0.756 (16h) → 0.39 (20h) / 0.42 (24h) vs never-primed control
+  0.267; Spearman dwell-vs-median-lag ρ = 0.963, exact permutation
+  p = 0.0048 (7 experiments; frozen 6-experiment run ρ = 0.939,
+  p = 0.0167); primed–control short-share difference +0.504
+  (descriptive, single control experiment). Bridge measured;
+  withdrawn memory-benefit claim unchanged.
+- **Completions (Study 106 §6(3)):** Mori EV2/EV3 labels applied —
+  EV9 named classes strongly structured (within-L1 median 0.177 vs
+  between 0.418; label-permutation p = 0/2000; EQ353 replicates
+  tightest at 0.114); EV8 replicated-class pairs among the closest
+  distances in file. Granados replicates file obtained
+  (ds/2214 `fig2_stress_type_replicates.json`): publisher
+  nucLocNorm median peaks rep1 14.68 / rep2 15.08 (consistent;
+  n = 2 replicates, descriptive), and Study 106’s derived peak
+  reproduced exactly (1.6122 vs 1.612). `EMPIRICAL_RESULTS_COMPLETIONS.md`.
+- **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
+  dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
+  Watcher unit-level (needs lineage-structured deposit; archive
+  obtained, structure fails). Payment remains closed-failed in-domain.
+
 ## Shehzad Equation completion plan: honest status
 
 Step by step, as of 15 December 2026. No step is closed.
@@ -350,7 +409,10 @@ Step by step, as of 15 December 2026. No step is closed.
    Study 103 mixed, better-data bridges in place with gates
    before any holdout outcome (primary-source reconciliation
    for contestability, Brake download). This remains the
-   longest pole.
+   longest pole. *(16 Dec update above supersedes the gate
+   status: Gate 1 holdout run once and falsified in domain;
+   Memory bridge measured incl. dwell; Brake/Skin/Watcher
+   prediction gates remain blocked as recorded there.)*
 8. **Publication gates — NOT PASSED.** Continuous integration on
    `closure-1060` is not yet green (head `179a140` fixing the
    four downstream files 1244, 1249, 1269, 1287; verdict
