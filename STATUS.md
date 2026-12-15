@@ -39,8 +39,12 @@ anything else in the repository.
   and a duplicate-import clash in MarkovGovernance (1).
   ComputeMarketClearingMap and VotingRulesOnMenu, the previous
   blockers, have cleared; the new surface is downstream modules
-  they were hiding, which is rotation, not regression. A fix
-  round for the four files is in progress. Visible errors are a
+  they were hiding, which is rotation, not regression. A fix round for the four files was pushed as head `16e3b1e`
+  (audit pass, author and committer Shehzad Ahmed); its CI
+  verdict is pending and the test lanes have been resynced.
+  One leg was false as stated and restated: an iff-precedence
+  error in ComputeBudgetWalrasConsistency, parenthesised to the
+  intended Stage 1174 form; recorded for the release notes. Visible errors are a
   floor, not a total: modules downstream of failing files cannot
   be counted until those files compile.
 - **Draft-CI lanes a–h are catching draft errors before
