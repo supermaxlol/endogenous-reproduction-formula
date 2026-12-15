@@ -1,0 +1,32 @@
+# Empirical Results 51: Integrated Model Variation — sparse_five
+
+Author: Shehzad Ahmed, Dhaka, 15 December 2026.
+Pre-registered before any run in Studies 28-100 batch
+(SHA-256 `e5af9bac...`, PREREGISTRATION_28_100.json).
+Simulation only, radCAD 0.14.0. No real-economy, market,
+life, or consciousness claim. No tuning after the run.
+
+## Design
+Integrated nested model (64 firms, 8 sectors, 2 regions, 1 market;
+240 paired replicates, horizon 120, fresh seed 20272051).
+Variation: extra_upkeep = 0.01. Arms: full, five_separate,
+shuffled control, paired streams. Outcome: mean clipped buffer dead=0 steps 30-120 net costs.
+Registered prediction: sparse beats five separate.
+Multiplicity: Bonferroni across 3 contrasts per study; BH FDR across batch secondaries.
+
+## Result: confirmed
+Scores: full 3.4089, five_separate 3.3902, shuffled 3.3953.
+Survival: full 0.9939, five_separate 0.9930, shuffled 0.9939.
+Primary full minus five_separate: +0.0187,
+95% CI [+0.0156, +0.0219],
+Bonferroni adjusted p = 1.26e-24;
+batch BH q = 7.19e-25 (secondary view).
+Shuffled control full minus shuffled: +0.0136,
+95% CI [+0.0111, +0.0161],
+adjusted p = 5.01e-21.
+
+## Interpretation
+Registered direction supported in this integrated variation.
+Effect magnitude is a property of this calibration, including
+ceiling/floor saturation where present; ordering/sign under the
+registered contrast is the supported content. Simulation only.
