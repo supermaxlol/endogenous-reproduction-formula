@@ -122,3 +122,20 @@ Deliverables per runnable study: results JSON from its one-shot run
 `EMPIRICAL_RESULTS_BATCH12.md` (this batch's results document,
 written after all runnable studies complete). Deferred studies
 produce no results until their triggers fire.
+
+## Amendment A1 (2026-12-15, pre-results for F3/F4/F12/F1)
+
+F2 completed under the original script hash (`88b43857…`, run
+49674727569) and stands. The first F3 dispatch (run 49674787387)
+**failed with no results written**: at feedback δ=0.6 the loop state
+diverges by design (gain 1−k+δ = 1.35 > 1) and float scores overflowed
+in the summary statistics. No outcome/verdict was produced or seen.
+Fix (commit `48a1652`, new script SHA-256
+`928f973acced941edd549f0ea8c6965ed15908e2d7fa16857446ba9f2a55bcc3`):
+loop state saturates at ±100 after each update (clipped-buffer
+convention of the earlier sims), and the self-test now includes a
+δ=0.6 finiteness case. The clip binds only in the unstable regime
+(F3 δ=0.6 audit-off arm; rarely F4 k=0 arm) and is part of the frozen
+design for F3/F4 reruns. F12/F1 do not use `loop_score` and are
+unaffected by the clip; their runs proceed under the new script hash.
+F10/F11 scripts/hashes unchanged.
