@@ -425,6 +425,10 @@ Supersedes the “next” items above where they conflict. Full records:
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
+- Study 109 (T6) two-timescale memory extension: **verdict FAIL as
+  registered** — frozen dual-rate EMA loses to single EMA at D=50/100
+  (net and gross); stale-tail/redundancy controls pass —
+  `EMPIRICAL_RESULTS_MEMORY_TWORATE.md`.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.

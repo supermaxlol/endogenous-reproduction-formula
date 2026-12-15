@@ -105,6 +105,17 @@ controls beside primaries; bridges are not benefits.
   `five-organ-theory/sources/` only on user confirmation with
   source text; transcripts remain intuition sources, never evidence.
 
+## T6 — Two-timescale memory extension (Study 109) — DONE (FAIL as registered)
+
+- **Status:** complete 2026-12-15. Dual-rate (fast 0.3 + slow 0.02,
+  equal weights) **loses** to single EMA at D=50/100 net and gross
+  (C1 fail); stale-tail and redundancy controls pass. Falsifies the
+  frozen instantiation only. Registration
+  `PREREGISTRATION_MEMORY_TWORATE.md`; results
+  `EMPIRICAL_RESULTS_MEMORY_TWORATE.md`; evidence `eoir-data@c53544e`,
+  run 49672437927. (Added to queue after T5 while T4 remained gated
+  on Lean-lane idle.)
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**
