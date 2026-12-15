@@ -149,20 +149,27 @@ nothing about integration or publication gates.
 - Design: EMPIRICAL.md — theorem, bridge, and prediction separated;
   capacities measured directly, not hand-mapped; switchable upkeep;
   forced-mapping tests; simpler models first.
-- Done, simulation only: studies 1–16. Study 1 (32
-  configurations, 8 environments) and study 2 (hostile composites,
-  tighter budget) were pre-registered and both falsified necessity
-  of five separate capacities in their regimes. Verdicts across
-  studies 1–16: Brake and Skin load-bearing; Memory harmful
-  except constant/identity; merged/sparse beats five separate;
-  switchable upkeep supported; forced-mapping 4/5 against
-  hand-mapped 0/5; capture shrinks the kernel; upstream redesign
-  beats willpower; audit repairs detachment. No real-system
-  results are claimed.
-- Next: measurement validation on real systems, then real-system
-  tests with directly measured capacities; one discriminating
-  institutional prediction, stated before looking at the data,
-  tested against real arrangements, compared with simpler models.
+- Done, simulation only: Studies 1-100. Mechanism isolation,
+  nested-layer geometry with a measured flat-to-nested crossover
+  in the tested task family, ownership-versus-debt slope under
+  common shocks, and 73 integrated variations (58 confirmed).
+  Retained: audit, boundary, spotlight, switchable upkeep, sparse
+  architecture, upstream redesign, contestability, payment
+  contingency interaction, nested reporting for global signals.
+  Conditional: Brake, paying only at higher mismatch cost.
+- Withdrawn in the integrated context: memory benefit (0/6) and
+  reflexive positive price feedback benefit (0/6). Neither is
+  carried forward. The first registered real-data prediction,
+  dwell-by-memory on public fund prices, was falsified as
+  registered and stands.
+- Next: real measurement validation per
+  REAL_MEASUREMENT_VALIDATION.md — two tracks, controlled
+  biological bridges and institutional records; direct
+  measurement in stated units; forced-mapping predictions with
+  negative and shuffled controls; simpler models registered
+  first; holdout evaluated once per primary family; falsification
+  and programme-level withdrawal terms stated before data.
+  Further simulation tuning is not the next step.
 - Calibration and identification limits stated as results, not
   footnotes: what the data cannot distinguish is part of the theory.
 
