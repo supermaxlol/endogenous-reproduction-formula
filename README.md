@@ -66,6 +66,7 @@ not handed to it from outside.
 |---|---|
 | [FORMULA.md](FORMULA.md) | Full derivation of each term |
 | [EMERGENCE.md](EMERGENCE.md) | How iteration creates complexity |
+| [GRADIENT.md](GRADIENT.md) | Gradient as low-entropy loan; five organs as budget office |
 | [MEANING.md](MEANING.md) | Relational meaning, intelligence, emotion |
 | [AGENCY.md](AGENCY.md) | Upstream agency, free will, reflexivity |
 | [FIVE_ORGANS.md](FIVE_ORGANS.md) | Five capacities, hypotheses, ablation |
