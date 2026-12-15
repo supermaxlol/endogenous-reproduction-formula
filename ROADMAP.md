@@ -10,10 +10,17 @@ Drafting ahead is allowed; integration and publication are gated.
    fetch verdict, fix per file in parallel, audit before every push,
    resync parallel test lanes, repeat. Verify lane verdicts are real
    code errors, not infrastructure, before trusting them. As of
-   15 December 2026, 16:30 Dhaka: `closure-1060` head `49b4c97`
-   failed with 21 errors across 2 files (ComputeMarketClearingMap
-   6, VotingRulesOnMenu 14; Governance cleared), down from 43 at
-   `efcbcaf`; a fix is in progress in another lane. Draft-CI lanes
+   15 December 2026, evening Dhaka: `closure-1060` head
+   `179a140` fixes the four failing integrated stages 1244,
+   1249, 1269 and 1287 (31 error lines at the previous head
+   `d754b78`); its verdict is pending and it is not counted as
+   green. Stage compile snapshot (STAGE_COMPILE_STATUS.md, 270
+   stages 1147-1416): 139 verified clean, 14 failing with
+   own-module errors, 62 blocked behind a dependency, 2 blocked
+   by an import duplicate, 51 with no lane verdict, 1 changed
+   after its clean verdict, 1 documentation-only. Fixing the
+   four integrated stages is the highest-leverage step: it
+   unblocks 32 integrated stages behind them. Draft-CI lanes
    a–h are catching draft errors before integration: 413 own
    errors fixed in round 1, residual round-2 errors fixed, lanes
    resynced across 19 heads, several lanes still failing or
@@ -162,14 +169,35 @@ nothing about integration or publication gates.
   carried forward. The first registered real-data prediction,
   dwell-by-memory on public fund prices, was falsified as
   registered and stands.
-- Next: real measurement validation per
-  REAL_MEASUREMENT_VALIDATION.md — two tracks, controlled
-  biological bridges and institutional records; direct
-  measurement in stated units; forced-mapping predictions with
-  negative and shuffled controls; simpler models registered
-  first; holdout evaluated once per primary family; falsification
-  and programme-level withdrawal terms stated before data.
-  Further simulation tuning is not the next step.
+- Real measurement validation per
+  REAL_MEASUREMENT_VALIDATION.md is under way — two tracks,
+  controlled biological bridges and institutional records;
+  direct measurement in stated units; forced-mapping
+  predictions with negative and shuffled controls; simpler
+  models registered first; holdout evaluated once per primary
+  family; falsification and programme-level withdrawal terms
+  stated before data. Further simulation tuning is not the
+  next step.
+- Studies 101-103 (real records, pre-registered, multiplicity
+  controlled): Study 101 audit lag predicts later correction,
+  narrow pass with defects (amendment is mostly non-numeric at
+  short latency; share-changed gap measure registered next on
+  fresh quarters). Study 102 nested-versus-flat reporting
+  crossover on mortgage records, partial (crossover passed,
+  global and shuffled terms did not; retest on fresh data with
+  at least 1,000 permutations and a calibration term). Study
+  103 stress selective impairment passed, source-switch failed
+  its term, Spotlight and memory-priming datasets pinned.
+- Better-data bridges (REAL_MEASUREMENT_BETTER_DATA.md):
+  contestability unit proceedings with a by-rule no-appeal
+  control, payment contingency with fixed-rent, share and own
+  arms plus realised output, direct Skin, Spotlight, Watcher
+  and Memory assays; Brake pinned but unmeasured. Gates before
+  any holdout outcome: primary-source re-pull and reconciliation
+  plus representation extraction for contestability, input
+  merge and matched-mean estimand for payment contingency,
+  Brake download and bridge pass. No family runs before its
+  gate passes, and no outcome is reported before it is run.
 - Calibration and identification limits stated as results, not
   footnotes: what the data cannot distinguish is part of the theory.
 
@@ -178,4 +206,8 @@ nothing about integration or publication gates.
 Honest labels. Non-vacuity witness for every main result. Negative
 result in every stage. Audit system run before every push. Publish
 only after green build, axiom audit, and release check. Milestones
-closed only after review and release.
+closed only after review and release. Single-owner coordination:
+one owner per workstream, one status writer at a time, remote
+version checked before documentation pushes, superseded lanes
+stood down rather than left running — duplication, not looping,
+was the supervisor finding of 15 December 2026.
