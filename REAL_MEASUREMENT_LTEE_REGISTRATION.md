@@ -104,3 +104,11 @@ generation (descriptive control). Latest-window (≥40,000) rates
 reported descriptively for compensation. No significance claim is
 registered for H4 beyond the descriptive rate ratios and concordance
 counts — clone sampling is sparse (2 clones/timepoint/population).
+
+*Amendment (label fix, 2026-12-16):* first run 49664273711 completed
+rates correctly but its Mutator.Ever concordance field compared
+spaced 2013-file names (`Ara + 3`) against unspaced filename pops
+(`Ara+3`), reading all False. Fix normalizes spaces only; rates,
+hits and estimands are unchanged (verified identical on rerun).
+New script SHA-256 `5a4848f5…3bb` @ `aaf6080`, superseding
+`f728798e…` for the rerun reported in results.
