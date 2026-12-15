@@ -177,3 +177,11 @@ allele/gene lost late ⇒ lineage replacement; allele fixed while
 H6 epoch slope declines ⇒ within-lineage compensation candidates.
 Clone sampling is 2 clones/timepoint — classifications are coarse
 and no significance claim is registered for H7.
+
+*Amendment (print-key fix, 2026-12-16):* first run 49666049104
+wrote complete results JSON, then crashed printing
+(`first_mutator_hit_gen_common` vs actual `first_hit_gen_common`)
+in both the script footer and workflow summary. Fix corrects the
+key name only; analysis code path producing results is unchanged.
+New script SHA-256 `02ec9048…ac414` @ `d19b550`; rerun results
+verified identical to the first run’s JSON before reporting.
