@@ -1,6 +1,6 @@
 # Status: Proved, Partial, Open
 
-Honest accounting as of 15 December 2026, 16:30 Dhaka. Architecture mapped;
+Honest accounting as of 15 December 2026, evening Dhaka. Architecture mapped;
 derivation incomplete; evidence thin. Read this before citing
 anything else in the repository.
 
@@ -85,9 +85,11 @@ anything else in the repository.
   derived in pieces, not yet jointly on one shared canonical state.
 - **Kernel non-emptiness** for that joint system, with boundary
   characterised (P8 in full).
-- **Five-organ ablation**: simulation studies 1–16 have been run
+- **Five-organ ablation**: simulation studies 1-100 have been run
   (below). Necessity of five separate capacities was falsified;
-  a merged/sparse architecture beats five separate organs.
+  a merged/sparse architecture beats five separate organs;
+  memory benefit and reflexive positive-feedback benefit are
+  withdrawn in the integrated context; Brake is conditional.
   Exactly five is not established; universal necessity is
   formally refuted in the companion library. Real-system
   ablation with directly measured capacities has not been run;
@@ -103,39 +105,63 @@ anything else in the repository.
 ## Empirical studies run
 
 Design first (EMPIRICAL.md): theorem, bridge, and prediction
-claims separated; capacities to be measured directly rather than
+claims separated; capacities measured directly rather than
 hand-mapped; switchable upkeep; forced-mapping tests; simpler
 models stated first. The earlier real-system tests failed largely
 through hand-mapped capacities and a fixed-upkeep assumption the
-data refuted.
+data refuted. Simulation Studies 1-100 have now been run under
+that discipline, each pre-registered and hashed before running,
+with multiplicity correction and falsifications kept at the same
+prominence as confirmations.
 
-- **Study 1** (EMPIRICAL_RESULTS.md): pre-registered
-  32-configuration ablation, 8 environments, 400 paired seeds,
-  alternative architectures, switchable versus fixed upkeep.
-  Full five survival 0.983. Leave-one-out: Brake, Skin, and
-  Spotlight positive; Watcher carried regret, not survival;
-  removing Memory helped under delay. A merged memory-watcher
-  beat the full five. Necessity of five separate capacities
-  falsified at simulation level; ceiling effects reported, no
-  retuning after the run.
-- **Study 2** (EMPIRICAL_RESULTS_2.md): harder hostile
-  composites, tighter budget, 600 paired seeds. Full five
-  survival 0.152, with the budget overshot into the floor in
-  five of six composites, reported as a design defect. Best cell
-  was Skin plus Brake only. Switchable upkeep strongly
-  supported. Necessity of five separate capacities falsified
-  again; necessity is regime-relative, universality not claimed.
-- **Studies 3–16**: run since, simulation only, completing the
-  first sixteen studies. Verdicts across studies 1–16: Brake
-  and Skin are load-bearing; Memory is harmful except in
-  constant/identity form; a merged/sparse architecture beats
-  five separate organs; switchable upkeep is supported;
-  forced-mapping tests pass 4/5 against hand-mapped 0/5;
-  capture shrinks the viability kernel; upstream redesign
-  beats downstream willpower; audit repairs detachment.
-- Simulation only. No real-system results are claimed from any
-  of studies 1–16. Next: measurement validation on real
-  systems, with directly measured capacities.
+- **Studies 1-16**: 32-configuration ablation and mechanism
+  isolation. Brake and Skin load-bearing; Memory harmful except
+  in constant or regime-identity form; merged/sparse beats five
+  separate; switchable upkeep supported; forced-mapping battery
+  4/5 against hand-mapped 0/5 in simulation; capture shrinks the
+  kernel; upstream redesign beats downstream willpower; audit
+  repairs representation detachment. Necessity of five separate
+  capacities falsified at simulation level.
+- **Studies 17-26**: functional-thinking operationalisation,
+  nested recursive layers, and the information-geometry
+  signature — flat reporting wins local signals, nested wins
+  global, sparse, or divided signals, crossover measured in the
+  tested task family. Ownership-versus-debt slope widening under
+  common shocks supported; crossover falsified three times for
+  diagnosed measurement reasons, no general ranking claimed.
+- **Real-data test**: the registered dwell-by-memory prediction
+  on public fund prices was falsified as registered, with the
+  shuffled control exceeding the true assignment. The memory
+  claim in that domain is withdrawn to simulation-only. The
+  audit-lag secondary prediction was not tested and cannot
+  rescue it; it is registered as primary in its own family in
+  REAL_MEASUREMENT_VALIDATION.md.
+- **Study 27, integrated model**: all retained mechanisms
+  assembled in one nested radCAD system; 6 of 6 primaries
+  confirmed. Memory again did not pay once nested reporting
+  carried the signal.
+- **Studies 28-100**: 73 integrated variations, 58 confirmed.
+  Audit 7/7, contestability 6/6, ownership form 6/6, nested
+  global 6/6, switchable upkeep 6/6, Skin 6/6, Spotlight 6/6,
+  upstream 6/6, sparse architecture 6/6. Brake conditional,
+  3/6, paying only at higher mismatch cost.
+- **Withdrawn in the integrated context**: memory benefit
+  (0/6 integrated variations) and reflexive positive price
+  feedback benefit (0/6, harm growing with feedback strength).
+  Neither is carried forward as a programme benefit. See
+  INTEGRATED_MODEL.md and FIVE_ORGANS.md for the exact scope of
+  each withdrawal; history-dependence of state and the existence
+  of price feedback are different claims and are not withdrawn.
+- Simulation only throughout, except the one falsified real-data
+  test. Magnitudes are calibration properties where ceiling or
+  floor saturation applies; ordering and sign are the supported
+  content. No real-economy, life, or consciousness result is
+  claimed.
+- **Next**: real measurement validation, not further tuning.
+  Design in REAL_MEASUREMENT_VALIDATION.md — direct bridges,
+  forced-mapping predictions, simpler models registered first,
+  holdout evaluated once per family, programme-level withdrawal
+  term if forced mapping fails at the hand-mapped rate.
 
 ## Shehzad Equation completion plan: honest status
 
@@ -179,12 +205,13 @@ Step by step, as of 15 December 2026. No step is closed.
    falsified five-separate necessity; merged/sparse beats five
    separate. Exactly five is not established; universal
    necessity is formally refuted in the companion library.
-7. **Empirical — SIMULATION RUN, REAL DATA AHEAD.** Studies 1–16
-   run and reported with falsifications, simulation only.
-   Measurement validation on real systems is next; calibration,
-   identification, and one discriminating prediction tested
-   against real data and beating simpler models are still ahead.
-   This is the longest pole.
+7. **Empirical — SIMULATION RUN, FIRST REAL TEST FALSIFIED.**
+   Studies 1-100 run and reported with falsifications; integrated
+   memory-benefit and reflexive-benefit claims withdrawn; Brake
+   conditional. The first registered real-data prediction
+   (dwell-by-memory) was falsified as registered. Real
+   measurement validation is next, designed in
+   REAL_MEASUREMENT_VALIDATION.md. This remains the longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
    `closure-1060` is not yet green (head `49b4c97`, 21 errors
    across 2 files, down from 43 at `efcbcaf`; fix in progress).
