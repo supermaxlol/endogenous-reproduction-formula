@@ -9,7 +9,12 @@ Drafting ahead is allowed; integration and publication are gated.
 1. Continuous integration to green on the development branch:
    fetch verdict, fix per file in parallel, audit before every push,
    resync parallel test lanes, repeat. Verify lane verdicts are real
-   code errors, not infrastructure, before trusting them.
+   code errors, not infrastructure, before trusting them. As of
+   15 December 2026, 14:26 Dhaka: latest checked head `ba46845`
+   failed and a fix round is running. Eleven or more lanes are in
+   use, including two further test repositories running smaller
+   twenty-module batches for faster verdicts, and separate draft
+   batches catching errors in stages 1317–1378 before integration.
 2. Integrate stages 1291–1316 in order once the base is green
    (one stage is documentation only), compile, fix to error-free.
 3. Publish: manifest and axiom-log synchronisation from a full build
@@ -123,16 +128,26 @@ monetary system, ownership finance, decentralised coordination,
 macro and crises, public and ecological, international, empirical,
 implementation (1367–1416); post-wage branch with primary stopping
 point at its transition milestone (1417–1466) — are planning
-baseline in the same sense: recorded, sequenced after the closure
-core is stable, not commitments and not started.
+baseline in the same sense. Drafting ahead of the sequence was
+authorised on 15 December 2026: stages 1367–1378 are drafted
+separate, 1379–1382 in progress, run through draft test-lane
+batches to catch errors. Drafting ahead changes nothing about
+integration or publication gates.
 
 ## Empirical track, in parallel
 
-- Five-organ ablation: 32 configurations plus alternative
-  architectures (FIVE_ORGANS.md).
-- One discriminating institutional prediction, stated before looking
-  at the data, tested against real arrangements, compared with
-  simpler models.
+- Design: EMPIRICAL.md — theorem, bridge, and prediction separated;
+  capacities measured directly, not hand-mapped; switchable upkeep;
+  forced-mapping tests; simpler models first.
+- Done, simulation only: study 1 (32 configurations, 8
+  environments) and study 2 (hostile composites, tighter budget),
+  both pre-registered, both falsifying necessity of five separate
+  capacities in their regimes, switchable upkeep supported
+  (EMPIRICAL_RESULTS.md, EMPIRICAL_RESULTS_2.md).
+- Next: measurement validation, then real-system tests with
+  directly measured capacities; one discriminating institutional
+  prediction, stated before looking at the data, tested against
+  real arrangements, compared with simpler models.
 - Calibration and identification limits stated as results, not
   footnotes: what the data cannot distinguish is part of the theory.
 
