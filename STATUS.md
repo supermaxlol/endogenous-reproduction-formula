@@ -428,7 +428,10 @@ Supersedes the “next” items above where they conflict. Full records:
 - Study 109 (T6) two-timescale memory extension: **verdict FAIL as
   registered** — frozen dual-rate EMA loses to single EMA at D=50/100
   (net and gross); stale-tail/redundancy controls pass —
-  `EMPIRICAL_RESULTS_MEMORY_TWORATE.md`.
+  `EMPIRICAL_RESULTS_MEMORY_TWORATE.md`. Study 110 (T7) adaptive-weight
+  dual: **verdict FAIL** — expert weighting loses to single at
+  D=100/250 (and to fixeddual there); fixed-environment dual-rate line
+  closed after 109–110 — `EMPIRICAL_RESULTS_MEMORY_ADAPTIVE.md`.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.

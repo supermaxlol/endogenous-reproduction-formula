@@ -116,6 +116,18 @@ controls beside primaries; bridges are not benefits.
   run 49672437927. (Added to queue after T5 while T4 remained gated
   on Lean-lane idle.)
 
+## T7 — Adaptive dual memory (Study 110) — DONE (FAIL; line closed)
+
+- **Status:** complete 2026-12-15. Expert-weighted dual **loses** to
+  single at D=100/250 (C1 fail; also trails fixeddual there) despite
+  \(w_{slow}\) rising with persistence (0.11→0.79). Fixed-environment
+  dual-rate line **closed** after Studies 109–110; only a
+  mixed-timescale-environment study (fresh registration/seeds) could
+  reopen it — not started. Registration
+  `PREREGISTRATION_MEMORY_ADAPTIVE.md`; results
+  `EMPIRICAL_RESULTS_MEMORY_ADAPTIVE.md`; evidence `eoir-data@f4a31bc`,
+  run 49672952224.
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**
