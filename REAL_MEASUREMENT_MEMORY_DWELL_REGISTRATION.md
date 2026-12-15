@@ -79,6 +79,25 @@ commit `61b0886`, SHA-256
 `ea523e4586178e3105151edbc6833fd14ca862e9ff897390a5090ae9cce66b10`,
 superseding `6bb8a91`/`9505c475…` above for the rerun.
 
+## Amendment 2 (structural correction, frozen run reported as-is)
+
+Frozen run 49630034436 (script `ea523e45…`) completed with the 08h
+experiment contributing zero cells: its deposited files end at frame
+439, before the frozen final-switch frame 600 taken from the article’s
+full condition durations. Structural diagnosis (frame ranges are
+protocol metadata, not lag outcomes): 20180206 files end at exactly
+440 frames = the prefix protocol [360,240,480,240] min, and median
+calibrated GFP across present cells jumps at frame 360
+(5 molecules at frame 359 → 313 at 370 → 2,658 at 390), confirming
+the final lactose switch there with dwell 480 min = 8 h.
+Amendment 2 therefore changes only that experiment’s durations to
+the prefix list; every other frozen choice is unchanged. The frozen
+run remains the primary record (08h excluded, Spearman over 6 primed
+experiments); the Amendment-2 rerun is a labelled sensitivity run
+including 08h (7 experiments), reported beside it — not a replacement.
+New frozen script: `eoir-data` commit `b228a2c`, SHA-256
+`0a19ca3e044c65cf90b6011fabc2eb9a4ff37c1252a5f4bc873349385c210f25`.
+
 Interpretation bounds: this is a *bridge/replication* measurement on
 deposited data. It does not revive the withdrawn integrated-context
 memory-benefit claim (Studies 27/28–100: 0/6) or the falsified
