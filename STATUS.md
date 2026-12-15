@@ -370,6 +370,12 @@ Supersedes the “next” items above where they conflict. Full records:
   nucLocNorm median peaks rep1 14.68 / rep2 15.08 (consistent;
   n = 2 replicates, descriptive), and Study 106’s derived peak
   reproduced exactly (1.6122 vs 1.612). `EMPIRICAL_RESULTS_COMPLETIONS.md`.
+- **Study 107 LTEE calibration (H2 citrate, run once):** step-vs-constant
+  BIC mixed at 17 total mutants (Exp1 +1.2, Exp2 −5.7, Exp3 +10.5;
+  all mutants from ≥20,000-generation clones, zero before breakpoints)
+  — directionally consistent with potentiation, not decisive under
+  penalisation (`EMPIRICAL_RESULTS_LTEE_CITRATE.md`). H1 fitness
+  trajectory deferred pending dataset pin (Dryad token-gated).
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
