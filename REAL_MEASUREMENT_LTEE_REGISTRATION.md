@@ -32,16 +32,30 @@ archive of past states enabling replay counterfactuals.
   BIC ≤ step model BIC combined, or best breakpoint at the earliest
   generation with no pre/post separation.
 
-## H1 (deferred): fitness-trajectory shape — data pin pending
+## H1 (frozen by amendment, 2026-12-16): fitness-trajectory shape
 
 Design ready (fit power-law vs exponential-saturation on
 generations ≤20,000, predict 40,000–60,000 means out-of-sample),
 but the trajectory dataset is not yet pinned under programme rules:
 Dryad `gd3dq`/`0hc2m` file downloads now require a bearer token
 (401 in-session), Science supplement returns 403, and the legacy
-Lenski lab site is bot-blocked. H1 will be frozen by amendment once
-the file is obtained and hash-pinned (candidate: Dryad gd3dq
-`All.Hands.Concatenated.Data.csv`, 67,983 B). No H1 fit is run here.
+Lenski lab site is bot-blocked. **Amendment (data pin obtained via
+Dryad API account token, 2026-12-16):** `Concatenated.LTEE.data.all.csv`
+(Dryad 0hc2m file 21092; 68,275 B; SHA-256 `d9a4802f…2115b`), committed
+as `eoir-data/data/ltee_fitness_2013.csv` @ `b2ad1a4` (928 assay rows,
+generations 0–50,000, 12 populations, 9 Complete=Yes). Script
+`scripts/ltee_fitness_shape.py` SHA-256
+`4b0ef6b478b7ec21e5f4d7ac6421d92a3d3e166e92e166f42e5ef19302460d54`,
+frozen before the H1 run; workflow records both hashes and gates on
+a synthetic self-test. Frozen analysis: per-population-generation
+mean fitness (replicates averaged); grand mean over Complete=Yes
+populations (equal weights). Fit generations ≤20,000; validation
+>20,000 (no parameter tuned on validation). Models: power
+\(w=1+a t^b\) (k=2), exponential saturation \(w=A+B e^{-t/\tau}\)
+(k=3, tau grid), linear comparator. **Primary criterion:** grand-mean
+validation RMSE, power < exp. Secondary: per-population winner counts
+and in-sample BIC. AllHands 40–60k data (different reference
+competitor) are not used in H1 v1.0.
 
 ## Scope note
 
