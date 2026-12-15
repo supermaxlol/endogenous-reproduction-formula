@@ -128,6 +128,17 @@ controls beside primaries; bridges are not benefits.
   `EMPIRICAL_RESULTS_MEMORY_ADAPTIVE.md`; evidence `eoir-data@f4a31bc`,
   run 49672952224.
 
+## T8 — Mixed-timescale environments (Study 111) — DONE (FAIL; dual-EMA line closed)
+
+- **Status:** complete 2026-12-15. In mixed fast/slow episodes,
+  adaptdual (+0.0346) trails single (+0.0414) and fixeddual (+0.0410)
+  (C1/C2 fail; C3 pass). Block decomposition: duals win fast blocks,
+  lose slow blocks. Dual-EMA line closed after Studies 109–111 (three
+  registered failures, no retuning descent). Registration
+  `PREREGISTRATION_MEMORY_MIXED.md`; results
+  `EMPIRICAL_RESULTS_MEMORY_MIXED.md`; evidence `eoir-data@2ea0723`,
+  run 49673450188.
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**

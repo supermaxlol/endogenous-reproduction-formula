@@ -432,6 +432,10 @@ Supersedes the “next” items above where they conflict. Full records:
   dual: **verdict FAIL** — expert weighting loses to single at
   D=100/250 (and to fixeddual there); fixed-environment dual-rate line
   closed after 109–110 — `EMPIRICAL_RESULTS_MEMORY_ADAPTIVE.md`.
+  Study 111 (T8) mixed-timescale: **verdict FAIL** — adaptdual trails
+  single/fixeddual even in mixed fast/slow episodes (block wins/losses
+  cancel); dual-EMA line closed after 109–111 —
+  `EMPIRICAL_RESULTS_MEMORY_MIXED.md`.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.
