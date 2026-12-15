@@ -8,8 +8,19 @@ post-hoc coding changes (engineering-only fixes allowed pre-results,
 with amendment + new hash); report negative/shuffled/specificity
 controls beside primaries; bridges are not benefits.
 
-## T1 — Memory payoff vs environmental timescale (simulation) — NEXT
+## T1 — Memory payoff vs environmental timescale (simulation) — DONE
 
+- **Status:** complete 2026-12-15. **Inverted-U verdict PASS**
+  (C1 ∧ C2 ∧ C3, plus C4): hidden-arm fixed-memory benefit rises
+  −0.180 (D=2) → +0.213 (D=1000), zero-crossing between D=10–25;
+  observable arm ≤ 0 everywhere. Registration
+  `PREREGISTRATION_MEMORY_TIMESCALE.md`; results
+  `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md` (full Q1-style methods,
+  controls, limitations, reproducibility); evidence
+  `eoir-data@fbcfd08`, run 49670128122. Harness note: the Studies
+  28–100 radCAD code is not in any repo and the coupled harness has
+  no observation channel, so a purpose-built minimal cue-task sim
+  was registered instead (justification in the registration).
 - **Decision:** on user “continue”.
 - **Question:** is memory benefit an inverted-U in regime duration
   relative to retention time — zero when switching is much faster

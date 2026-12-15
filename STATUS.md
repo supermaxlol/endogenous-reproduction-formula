@@ -406,13 +406,19 @@ Supersedes the “next” items above where they conflict. Full records:
   population-level convergence (Good et al. trajectories, ≥50%
   gene sets): S=13,817 vs length-weighted null p95=12,752,
   p=0/10,000; *pykF/nadR/iclR* again in 12/12 —
-  `EMPIRICAL_RESULTS_LTEE_POP_CONVERGENCE.md`.
+  `EMPIRICAL_RESULTS_LTEE_POP_CONVERGENCE.md`. Study 108 (T1)
+  memory-timescale sweep (simulation): registered inverted-U
+  **passes** — hidden-arm memory benefit −0.180 (D=2) rising to
+  +0.213 (D=1000), zero between D=10–25; observable arm ≤0
+  throughout — `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md`
+  (preregistration `PREREGISTRATION_MEMORY_TIMESCALE.md`).
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
 - **Task queue set up:** `TASKS.md` — T1 memory-timescale simulation
-  (next, on “continue”), T2 LTEE antimutator candidates, T3 dwell-kink
+  DONE (inverted-U pass, see above), T2 LTEE antimutator candidates
+  (next), T3 dwell-kink
   derivation, T4 Lean recount/README fix (gated on lane idle), T5
   synthesis manuscript; blocked items carry their reopen conditions.
 
