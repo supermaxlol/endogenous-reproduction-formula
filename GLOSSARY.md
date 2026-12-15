@@ -81,6 +81,14 @@ need not exist.
 **Self-undermining adaptation.** Local objective improved by
 consuming capacities future adaptation depends on.
 
+**Shehzad Equation.** S(t+1) = T(S(t), Γ(S(t))), with viability
+S(0) ∈ V∞ = ⋂ₙ Vₙ: tomorrow's state is the transition applied to
+today's complete state and the actions derived inside it. Named by
+its author, Shehzad Ahmed. Status PARTIAL as an economic model:
+the abstract recursion and kernel theory are formalised in
+Formula.lean; joint derivation of Γ and T on one shared economic
+state remains open. See FORMULA.md.
+
 **State S(t).** Everything now that matters for the future. Grows a
 component whenever a negative result proves the future depends on
 something unrecorded.
