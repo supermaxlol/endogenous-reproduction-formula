@@ -211,4 +211,30 @@ clone-diff (.gd) representation, so H8 tracks gene-level rows by
 position, not exact clone allele identity; header names are
 space-padded in the source files and stripped by the script.
 H8 refines H7’s 2-clone classifications to population frequencies
-and extends to 60,000 generations; it does not alter H4–H7."}
+and extends to 60,000 generations; it does not alter H4–H7.
+
+## H9 amendment (frozen, 2026-12-16): population-level convergence
+
+Script `eoir-data/scripts/ltee_population_convergence.py` SHA-256
+`a57d09dca52a942836fa68bf05b15b2ac81db2d6c061078f3876a365478f41ae`
+(commit `c9aac60`), frozen before the run; workflow checks out both
+pinned data repos by SHA, installs numpy, records script/code/data
+hashes, and gates on a synthetic self-test. Data:
+`benjaminhgood/LTEE-metagenomic@6eec1338…` annotated timecourses for
+all 12 populations (p1–p6 = Ara+1..6, m1–m6 = Ara−1..6); CDS gene
+lengths from `barricklab/LTEE-Ecoli@2307710381…` `reference/REL606.csv`
+(as H3). Frozen analysis: only CDS-mapped gene names enter either set
+(pseudo-categories intergenic/repeat/tRNA excluded); only population
+timepoints with generation ≤60,000 are scanned (the files’
+1,000,000+ clone-encoded columns excluded). PRIMARY set per
+population = CDS genes with any allele row at frequency AC/DP ≥0.50
+at some generation ≤60,000; statistic \(S=\sum_g \binom{k_g}{2}\) as
+in H3; null = 10,000 length-weighted samples without replacement
+preserving per-population set sizes (Efraimidis–Spirakis, seed
+20261216), empirical p = P(null ≥ obs), pass if obs > null p95.
+SECONDARY (no verdict): same statistic on any-row distinct-gene
+sets (2,000 permutations). Per-population counts and top-shared
+genes reported. Limit stated in advance: ≥0.50 sets include
+hitchhiking alleles, so H9 is a population-level descriptive
+refinement of H3, not an independent selection test. H9 does not
+alter H1–H8.
