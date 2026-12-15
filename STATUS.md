@@ -170,6 +170,16 @@ prominence as confirmations.
   forced-mapping predictions, simpler models registered first,
   holdout evaluated once per family, programme-level withdrawal
   term if forced mapping fails at the hand-mapped rate.
+  Data pinning and first bridge round are done
+  (REAL_MEASUREMENT_DATA_PINNING.md,
+  REAL_MEASUREMENT_BRIDGE_RESULTS.md,
+  REAL_MEASUREMENT_PREREGISTRATION.md): Keio selective
+  impairment measurement passes replicate and Time0-control
+  checks; SEC filing lag is measurable form-conditioned, but
+  the in-quarter correction flag fails and correction must be
+  linked across quarters; contestability and payment
+  contingency have no public unit-level contrast and wait.
+  No prediction result is claimed yet.
 
 ## Shehzad Equation completion plan: honest status
 
