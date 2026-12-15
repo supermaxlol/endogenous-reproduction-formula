@@ -84,3 +84,23 @@ length-weighted sampling without replacement from the CDS universe
 SENSITIVITY (no verdict): uniform-weight null; union over clones with
 TIME ≥20,000 (Ara−3 has 44 such clones vs 8/population — imbalance
 disclosed). Top parallel genes (k≥3) listed descriptively.
+
+## H4 amendment (frozen, 2026-12-16): mutator dynamics
+
+Script `eoir-data/scripts/ltee_mutator_dynamics.py` SHA-256
+`f728798eb5bb2ae2173a2760d75867d9da2ea84373b905ef2d8dbabcf9ccbb10`
+(commit `00f1276`), frozen before the run; workflow records script,
+code, genomes-commit and `REL606.csv`
+(SHA-256 `57d90d1e…1bd3`) hashes and gates on a synthetic self-test.
+Frozen gene set: {mutS, mutL, mutH, mutY, mutM, uvrD, dnaQ}
+(canonical MMR/GO/helicase/proofreading; presence in annotation
+bridge-checked). Per population: first clone generation with a
+mutator-gene hit; concordance vs Mutator.Ever flags in the pinned
+2013 fitness file (Yes: Ara+3, Ara+6, Ara−1, Ara−2, Ara−3, Ara−4)
+is a validation check, not a fitted parameter. Accumulation rate =
+pooled mutations/clone-generation, pre-hit vs post-hit per mutator
+population and pooled; non-mutator populations split at median clone
+generation (descriptive control). Latest-window (≥40,000) rates
+reported descriptively for compensation. No significance claim is
+registered for H4 beyond the descriptive rate ratios and concordance
+counts — clone sampling is sparse (2 clones/timepoint/population).
