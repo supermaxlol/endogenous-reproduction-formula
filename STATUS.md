@@ -33,28 +33,44 @@ anything else in the repository.
   integrated**. Drafted is not verified, and verified is not
   integrated.
 - **Continuous integration on the main development branch
-  (`closure-1060`) is not yet green.** Head `c3b171c` failed with
-  53 errors across 4 files — AmendmentCycles (27),
-  EndogenousAccess (15), ComputeBudgetWalrasConsistency (10),
-  and a duplicate-import clash in MarkovGovernance (1).
-  ComputeMarketClearingMap and VotingRulesOnMenu, the previous
-  blockers, have cleared; the new surface is downstream modules
-  they were hiding, which is rotation, not regression. A fix round for the four files was pushed as head `16e3b1e`
-  (audit pass, author and committer Shehzad Ahmed); its CI
-  verdict is pending and the test lanes have been resynced.
-  One leg was false as stated and restated: an iff-precedence
-  error in ComputeBudgetWalrasConsistency, parenthesised to the
-  intended Stage 1174 form; recorded for the release notes. Visible errors are a
-  floor, not a total: modules downstream of failing files cannot
-  be counted until those files compile.
+  (`closure-1060`) is not yet green.** The error surface keeps
+  rotating downstream as upstream files clear: head `c3b171c`
+  failed with 53 errors across 4 files, head `16e3b1e` with 54
+  across 5, and head `d754b78` (run 49526647366, 15 December)
+  with 31 formal error lines across 4 files —
+  MarkovGovernance (23), EndogenousIncomeExpenditureSaving (5),
+  FiniteHorizonComputeEquilibriumExistence (2),
+  ConstitutionalSafeguards (1). Fixes for 30 of the 31 are
+  prepared and audit-clean (audit system pass, 0 hard
+  failures); one MarkovGovernance application mismatch remains
+  to fix before that round is pushed. Rotation is not
+  regression: each round's blockers are downstream modules the
+  previous failures were hiding. Statements found false as
+  stated during these rounds were restated and recorded for
+  the release notes, including an iff-precedence leg in
+  ComputeBudgetWalrasConsistency, a retained-distribution
+  split needing a non-negativity hypothesis, and a
+  MarkovGovernance boundary leg needing its probability pinned
+  to the unit interval. Visible errors are a floor, not a
+  total: modules downstream of failing files cannot be counted
+  until those files compile.
 - **Draft-CI lanes a–h are catching draft errors before
-  integration.** Round 1 fixed 413 of the drafts' own errors;
-  the residual round-2 errors are also fixed. The lanes have
-  been resynced across 19 heads. Several lanes are still failing
-  or base-blocked: a SetValuedGND duplicate deduplication is
-  prepared at `9325a70` but **not pushed**, and it also carries
-  the KnifeGeneral fix. The batch-d / test-4 main lane has been
-  green at times; that verdict covers only its batch.
+  integration.** Round 1 fixed 413 of the drafts' own errors.
+  In the latest fetched lane logs, 60 draft modules were
+  reported: 5 clean, 36 dependency-blocked by landed-base
+  failures, 19 failing with audited declarations; 38
+  deduplicated own-draft errors were logged, 33 of which have
+  candidate fixes in the draft tree that no fetched log
+  verifies yet, and the remaining 5 (stage 1369) were fixed
+  after that check. Stages 1371–1376, 1383–1386 and
+  1387–1416 have no lane verdict yet; lanes for 1397–1416 do
+  not exist yet. Draft completeness, stages 1291–1416: 126
+  notes, 125 modules (1315 doc-only), every module carrying
+  NEGATIVE material and a witness, 3,665 qualified axiom-audit
+  lines, no sorry or admit outside audit prose. A
+  SetValuedGND duplicate deduplication is prepared at
+  `9325a70` but **not pushed**, and it also carries the
+  KnifeGeneral fix.
 - **Nothing new has been published as a release.** Publication gate:
   green full build, axiom audit, release check, manifest and
   documentation synchronisation — then publish. Milestones are not
@@ -173,13 +189,36 @@ prominence as confirmations.
   Data pinning and first bridge round are done
   (REAL_MEASUREMENT_DATA_PINNING.md,
   REAL_MEASUREMENT_BRIDGE_RESULTS.md,
-  REAL_MEASUREMENT_PREREGISTRATION.md): Keio selective
-  impairment measurement passes replicate and Time0-control
-  checks; SEC filing lag is measurable form-conditioned, but
-  the in-quarter correction flag fails and correction must be
-  linked across quarters; contestability and payment
-  contingency have no public unit-level contrast and wait.
-  No prediction result is claimed yet.
+  REAL_MEASUREMENT_PREREGISTRATION.md), and the bridge
+  computations have been rerun and verified value-by-value:
+  Keio selective impairment passes replicate (median r 0.940)
+  and Time0-control checks; SEC filing lag is measurable
+  form-conditioned (median 42 days), but the in-quarter
+  correction flag fails (1 of 7,009) and correction is being
+  linked across quarters, with no correction result yet.
+  Two further real-data studies are reported. Study 102
+  (nested reporting geometry on real mortgage records) is
+  partial: the registered crossover contrast passed
+  (+0.0326 AUC, Holm-adjusted p = 0.0023), while the global
+  nested advantage and the shuffled-grouping contrast did not
+  pass their registered terms, one because the permutation
+  count set a p-value floor above the family threshold — a
+  registration design error, owned in the report. Study 103
+  pinned unit-level datasets for two organ quantities
+  (Spotlight allocation, memory priming) and found no
+  downloadable dataset meeting the registered standard for
+  Skin influx, Brake gain and delay, or Watcher latency; its
+  stress-specificity holdout passed above the registered
+  size (+0.303 correlation improvement) and its source-switch
+  holdout failed the registered term (+0.034 against a 0.05
+  floor). Payment contingency now has a bridge-level dataset
+  with fixed-rent, share and own-cultivation arms and
+  realised output (one region passes the bridge, another
+  fails it; no pooling), observational only.
+  Contestability has a unit-level proceedings source, but the
+  capture contrast is not yet identified and no result is
+  claimed. Organ bridges remain untested; no fitness variable
+  has been renamed as an organ.
 
 ## Shehzad Equation completion plan: honest status
 
@@ -223,17 +262,20 @@ Step by step, as of 15 December 2026. No step is closed.
    falsified five-separate necessity; merged/sparse beats five
    separate. Exactly five is not established; universal
    necessity is formally refuted in the companion library.
-7. **Empirical — SIMULATION RUN, FIRST REAL TEST FALSIFIED.**
+7. **Empirical — SIMULATION RUN, REAL MEASUREMENT UNDER WAY.**
    Studies 1-100 run and reported with falsifications; integrated
    memory-benefit and reflexive-benefit claims withdrawn; Brake
    conditional. The first registered real-data prediction
    (dwell-by-memory) was falsified as registered. Real
-   measurement validation is next, designed in
-   REAL_MEASUREMENT_VALIDATION.md. This remains the longest pole.
+   measurement validation is designed in
+   REAL_MEASUREMENT_VALIDATION.md; bridge round verified,
+   Study 102 partial, Study 103 mixed, correction linkage and
+   contestability identification still open. This remains the
+   longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
-   `closure-1060` is not yet green (head `c3b171c`, 53 errors
-   across 4 downstream files after the previous two blockers
-   cleared; fix round in progress).
+   `closure-1060` is not yet green (head `d754b78`, 31 formal
+   error lines across 4 downstream files; fixes for 30
+   prepared, one remaining).
    Stages 1291–1316 are drafted, audited, and ready but not
    integrated. Stages 1317–1416 are all drafted full-depth,
    separate, PARTIAL, none integrated. Draft-CI lanes a–h are
