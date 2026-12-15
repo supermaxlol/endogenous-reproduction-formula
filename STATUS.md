@@ -379,7 +379,11 @@ Supersedes the “next” items above where they conflict. Full records:
   execution repo): power-law out-of-sample RMSE 0.0475 vs exponential
   saturation 0.1418 on grand mean (fit ≤20k generations, validated
   >20k) — primary criterion met; per-population split 6 power / 5 exp
-  (`EMPIRICAL_RESULTS_LTEE_FITNESS.md`).
+  (`EMPIRICAL_RESULTS_LTEE_FITNESS.md`). H3 convergence (genome
+  diffs @ pinned Barrick commit, latest clones/population):
+  S = 7,754 vs length-weighted null p95 = 7,049, p = 0/10,000
+  (*nadR/iclR/pykF* hit in 12/12 populations) —
+  `EMPIRICAL_RESULTS_LTEE_CONVERGENCE.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
