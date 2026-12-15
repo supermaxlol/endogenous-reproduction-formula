@@ -1,6 +1,6 @@
 # Status: Proved, Partial, Open
 
-Honest accounting as of 15 December 2026. Architecture mapped;
+Honest accounting as of 15 December 2026, 14:26 Dhaka. Architecture mapped;
 derivation incomplete; evidence thin. Read this before citing
 anything else in the repository.
 
@@ -28,12 +28,20 @@ anything else in the repository.
 - Drafts held separate, **not integrated**: stages 1291–1316
   (ownership versus debt, lock-in, calibration), audited and ready
   to integrate once the base is green; stages 1317–1366 (closure
-  programme), all drafted at full depth and held separate.
-  Drafted is not verified, and verified is not integrated.
+  programme), all drafted at full depth and held separate; stages
+  1367–1378 drafted ahead in parallel, with 1379–1382 in progress.
+  Drafted is not verified, and verified is not integrated. Draft
+  modules are being run through separate test-lane integration
+  batches to catch errors before any integration.
 - **Continuous integration on the main development branch is not
-  yet green.** Fix rounds rotate through files as earlier errors
-  unblock downstream modules. A parallel test lane covering an
-  earlier batch is green; that verdict covers only its batch.
+  yet green.** Latest checked head `ba46845` failed; a fix round
+  is running. Fix rounds rotate through files as earlier errors
+  unblock downstream modules. Eleven or more parallel lanes are
+  in use: the main lane, four branches of the first test
+  repository, the second test repository (green repeatedly on
+  its batch; that verdict covers only its batch), and two
+  further test repositories with smaller twenty-module batches
+  for faster verdicts.
 - **Nothing new has been published as a release.** Publication gate:
   green full build, axiom audit, release check, manifest and
   documentation synchronisation — then publish. Milestones are not
@@ -72,16 +80,48 @@ anything else in the repository.
   derived in pieces, not yet jointly on one shared canonical state.
 - **Kernel non-emptiness** for that joint system, with boundary
   characterised (P8 in full).
-- **Five-organ ablation**: the 32-configuration experiment and
-  comparison against alternative architectures have not been run.
-  Exactly five is not established; universal necessity is formally
-  refuted in the companion library.
+- **Five-organ ablation**: two pre-registered simulation studies
+  have been run (EMPIRICAL_RESULTS.md, EMPIRICAL_RESULTS_2.md).
+  Necessity of five separate capacities was falsified in both
+  regimes tested; switchable upkeep was supported. Exactly five
+  is not established; universal necessity is formally refuted in
+  the companion library. Real-system ablation with directly
+  measured capacities has not been run.
 - **Consciousness**: hypothesis only (CONSCIOUSNESS.md).
-- **Empirical contact**: calibration, identification, and one
-  discriminating prediction tested against real data and beating
-  simpler models. Barely begun; this is the longest pole.
+- **Empirical contact**: simulation studies run (below);
+  calibration, identification, and one discriminating prediction
+  tested against real data and beating simpler models remain
+  ahead. This is the longest pole.
 - Citation metadata for the formal programme awaits a confirmed
   identifier from the author; none is invented here.
+
+## Empirical studies run
+
+Design first (EMPIRICAL.md): theorem, bridge, and prediction
+claims separated; capacities to be measured directly rather than
+hand-mapped; switchable upkeep; forced-mapping tests; simpler
+models stated first. The earlier real-system tests failed largely
+through hand-mapped capacities and a fixed-upkeep assumption the
+data refuted.
+
+- **Study 1** (EMPIRICAL_RESULTS.md): pre-registered
+  32-configuration ablation, 8 environments, 400 paired seeds,
+  alternative architectures, switchable versus fixed upkeep.
+  Full five survival 0.983. Leave-one-out: Brake, Skin, and
+  Spotlight positive; Watcher carried regret, not survival;
+  removing Memory helped under delay. A merged memory-watcher
+  beat the full five. Necessity of five separate capacities
+  falsified at simulation level; ceiling effects reported, no
+  retuning after the run.
+- **Study 2** (EMPIRICAL_RESULTS_2.md): harder hostile
+  composites, tighter budget, 600 paired seeds. Full five
+  survival 0.152, with the budget overshot into the floor in
+  five of six composites, reported as a design defect. Best cell
+  was Skin plus Brake only. Switchable upkeep strongly
+  supported. Necessity of five separate capacities falsified
+  again; necessity is regime-relative, universality not claimed.
+- Simulation only. No real-system results are claimed from
+  either study.
 
 ## Shehzad Equation completion plan: honest status
 
@@ -106,27 +146,38 @@ Step by step, as of 15 December 2026. No step is closed.
    explicit counterexample (stage 1324). Non-emptiness for the
    joint system, with boundary characterised in full, is open.
    Stage 1331 is drafted separate, not integrated, not released.
-5. **Regime kernel comparison — OPEN.** No kernel comparison
-   across interest-free, debt-based, and wage-based regimes has
+5. **Regime kernel comparison — PARTIAL.** An economic
+   instantiation draft, compiled clean standalone, proves a
+   kernel regime-inclusion comparison and a contestability
+   instance on the abstract skeleton, with bridge hypotheses
+   supplied. No kernel comparison across interest-free,
+   debt-based, and wage-based regimes on the joint economy has
    been proved. Existing negatives stand: ownership does not
    insure wage risk by itself, and there is no general ranking of
    ownership versus debt.
-6. **OWRV instantiation and ablation — OPEN.** The companion
-   library is not yet instantiated on the joint economy, and the
-   five-organ ablation (32 configurations plus alternative
-   architectures) has not been run. Exactly five is not
-   established; universal necessity is formally refuted in the
-   companion library.
-7. **Empirical — BARELY BEGUN.** Calibration, identification, and
-   one discriminating prediction tested against real data and
-   beating simpler models are still ahead. This is the longest
-   pole.
+6. **OWRV instantiation and ablation — PARTIAL.** An
+   instantiation draft, compiled clean standalone, maps the five
+   organs onto state, actions, transition, and viability legs
+   and proves conditional ablation kernel shrinkage across all
+   32 configurations, with the unconditional claim refuted. The
+   companion library is not yet instantiated on the joint
+   economy. Simulation ablation studies 1–2 are run (above) and
+   falsified five-separate necessity in both regimes. Exactly
+   five is not established; universal necessity is formally
+   refuted in the companion library.
+7. **Empirical — SIMULATION RUN, REAL DATA AHEAD.** Studies 1–2
+   run and reported with falsifications. Calibration,
+   identification, and one discriminating prediction tested
+   against real data and beating simpler models are still ahead.
+   This is the longest pole.
 8. **Publication gates — NOT PASSED.** Continuous integration on
-   the main development branch is not yet green. Stages
-   1291–1316 are drafted and audited but not integrated. The
-   closure programme is drafted separate, not integrated. Nothing
-   new has been published as a release; the published main line
-   remains v2.30.
+   the main development branch is not yet green (head `ba46845`
+   failed, fix round running, eleven or more parallel lanes).
+   Stages 1291–1316 are drafted, audited, and ready but not
+   integrated. The closure programme 1317–1366 is full-depth
+   separate, not integrated; drafting ahead has reached 1378.
+   Nothing new has been published as a release; the published
+   main line remains v2.30.
 
 ## Distance to goal, plainly
 
