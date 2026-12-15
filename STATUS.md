@@ -389,7 +389,11 @@ Supersedes the “next” items above where they conflict. Full records:
   `EMPIRICAL_RESULTS_LTEE_MUTATOR.md`. H5 AllHands extension
   (2016 common-competitor assays): power-law ratio RMSE 0.027 vs
   saturation 0.039 for 40→60k growth (fit ≤20k) —
-  `EMPIRICAL_RESULTS_LTEE_ALLHANDS.md`.
+  `EMPIRICAL_RESULTS_LTEE_ALLHANDS.md`. H6 mutator epoch slopes:
+  pooled mutator accumulation peaks E2 (0.036/gen) then declines
+  (E4 0.027) vs non-mutator ~0.0015–0.0025; Ara−2 collapses to
+  baseline by 40–50k, late-onset Ara−1/Ara−3 still rising —
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR_SLOPES.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
