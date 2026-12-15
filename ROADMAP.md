@@ -17,6 +17,65 @@ Drafting ahead is allowed; integration and publication are gated.
    hypothesis and restated statement listed, release checks passing,
    then release. Tell readers only when it is actually out.
 
+## Shehzad Equation completion plan
+
+The equation is complete only when every step below is closed in
+order, with its gate passed. Drafting ahead is allowed; a step is
+not closed by a draft, and later steps do not substitute for
+earlier ones.
+
+1. **State, rights-bundle, endogenous rules.** One canonical state
+   carrying ownership as a rights-bundle — use, control, income,
+   transfer, and liability rights, not scalar shares — and rules
+   R whose own transition is derived inside the system, not
+   supplied as parameters. Gate: state, bundle, and rule transition
+   defined on one shared object, with a non-vacuity witness and a
+   negative result showing what the bundle excludes.
+2. **Joint Γ.** Household, firm, supplier, and governance actions
+   derived jointly on that canonical state, not in pieces with
+   interface hypotheses between them. Gate: one joint action
+   correspondence, with optimality and clearing binding on the
+   same state.
+3. **Transition T, assembled ESC.** The full transition assembled
+   from the joint actions, with ESC recognition, claims, and
+   settlement composed into T rather than proved as separate
+   machinery. Gate: T is a single defined map on the canonical
+   state; every ESC interface hypothesis is either discharged or
+   listed as an explicit assumption.
+4. **Kernel non-empty, boundary characterised (1331).** The
+   viability kernel of the joint system proved non-empty, its
+   boundary characterised, and the infinite reproducing economy
+   closed at stage 1331, the primary target and release point.
+   Gate: non-emptiness by an exhibited reproducing trajectory,
+   boundary by explicit counterexamples outside it; whole-domain
+   closure is already known false and is not claimed.
+5. **Regime kernel comparison.** Kernels compared across regimes
+   — interest-free productive ownership against debt-based and
+   wage-based arrangements — on the same state and transition
+   discipline. Gate: inclusions, separations, or incomparability
+   proved as stated; no general ranking is claimed unless proved,
+   and existing negative results on ownership versus debt stand
+   until superseded by proof.
+6. **OWRV instantiation and ablation.** The companion open-world
+   recursive viability library instantiated on this economy, and
+   the five-organ ablation run: 32 configurations plus alternative
+   architectures. Gate: instantiation compiles against the joint
+   model, ablation results reported whichever way they fall;
+   exactly five organs is a hypothesis to test, not a premise.
+7. **Empirical.** Calibration and identification limits stated as
+   results, and one discriminating institutional prediction,
+   stated before looking at the data, tested against real
+   arrangements and compared with simpler models. Gate: the
+   prediction is pre-registered in the repository, the test is
+   reproducible, and failures are kept on record.
+8. **Publication gates.** Continuous integration green on the
+   development branch; stages 1291–1316 integrated in order and
+   error-free; closure programme integrated in milestone order to
+   1331 and beyond; manifest and axiom-log synchronisation from a
+   full build log; release checks passing; then publish. Gate:
+   nothing is announced as published before it is out, and no
+   milestone is called closed before review and release.
+
 ## Closure programme 1317–1366
 
 Drafted separate; integration only on the author's word, in
