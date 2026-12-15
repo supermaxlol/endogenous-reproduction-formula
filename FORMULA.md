@@ -3,6 +3,8 @@
 The Shehzad Equation is the recursion
 S(t+1) = T(S(t), Γ(S(t))), with derived actions and viability
 judged by membership in the kernel V∞.
+Status PARTIAL as an economic model: the abstract recursion is
+formalised; joint derivation of Γ and T remains open (STATUS.md).
 
 ```
 S(t+1) = T(S(t), Γ(S(t)))
