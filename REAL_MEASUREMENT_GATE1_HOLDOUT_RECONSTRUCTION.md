@@ -83,6 +83,21 @@ estimand change after seeing results).
   process (not final relief). Licences: extracts not redistributed;
   results are aggregates only.
 
+## Amendment 1 (pre-outcome engineering fix, 2026-12-16)
+
+Run 49621444323 failed at `--self-test` **before any outcome was computed**:
+the installed scikit-learn version removed the `penalty=` keyword
+(`TypeError` in the first-stage constructor). Per the protocol above this
+is an engineering fix, not a coding/estimand change: `make_logreg()`
+tries `LogisticRegression(C=1.0, penalty="l2", solver="lbfgs")` and falls
+back to the kwarg-free constructor (C finite ⇒ L2 in current versions).
+Frozen choices (C=1.0, L2, lbfgs, one-hot) are unchanged.
+New frozen script: `eoir-data` commit `dcda0b6`, `gate1_holdout.py`
+SHA-256 `328a6d7996518246e02f5621448e402e1b35763c9f3c6d965694624d58476d91`,
+superseding `0e4abe3` / `6a344753…` above. The failed run's evidence
+(script hash + archive hash) is retained as artifact of run 49621444323.
+No outcome had been computed at the time of this amendment.
+
 ## Known reconstructions vs the missing original (all frozen above)
 
 Split hash function; logistic penalty strength/solver/encoding; BCR=0;
