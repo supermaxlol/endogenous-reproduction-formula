@@ -1,9 +1,9 @@
 /-
 Author: Shehzad Ahmed
 
-# The Formula: Endogenous Reproduction
+# The Shehzad Equation: Endogenous Reproduction
 
-The whole formula in one standalone file, core Lean 4 only, no imports:
+The Shehzad Equation, the whole formula in one standalone file, core Lean 4 only, no imports:
 
     S(t+1) = T(S(t), Gamma(S(t)))
 
