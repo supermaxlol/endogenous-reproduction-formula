@@ -1,4 +1,6 @@
-# The Formula: Endogenous Reproduction
+# The Shehzad Equation: Endogenous Reproduction
+
+The formula in this repository is called **the Shehzad Equation**:
 
 **S(t+1) = T(S(t), Γ(S(t)))**
 
@@ -10,7 +12,7 @@ healthy.
 
 Author: Shehzad Ahmed, Dhaka.
 
-## The one equation
+## The Shehzad Equation
 
 Tomorrow's system is a function of today's complete state and today's
 actions — and the actions themselves are generated inside the system,
