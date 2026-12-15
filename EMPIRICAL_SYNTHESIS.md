@@ -128,6 +128,26 @@ shows dilution-to-threshold quantitatively tracks held-out dwell
 collapse while effectively tying the dwell clock — calibration and
 threshold scale are the content, not clock superiority.
 
+### 2.6 Addendum (2026-12-15, post-synthesis): dual-rate line closed
+
+| Study | Verdict | Key numbers |
+|---|---|---|
+| 109 fixed equal-weight dual EMA (simulation) | **FAIL as registered** | Dual−single net −0.028 (D=50), −0.041 (D=100); loses gross too |
+| 110 expert-weighted dual EMA (simulation) | **FAIL as registered** | Adapt−single −0.054 (D=100), −0.047 (D=250); trails fixeddual there too |
+| 111 mixed-timescale episodes (simulation) | **FAIL as registered** | Adapt +0.0346 vs single +0.0414 (hidden); block wins/losses cancel |
+
+Root-cause decomposition (exploratory, `DIAGNOSTIC_DUAL_FAILURE.md`):
+exact −0.020 upkeep handicap at every D plus slow-store transient
+drag in the 10–79-step post-switch window; even oracle-weighted
+combination (true switch times) gains only +0.010…+0.015 gross —
+below the upkeep penalty. The dual-EMA line is closed after three
+registered failures; single α = 0.1 remains unbeaten in this task
+family. A programme-wide root-cause analysis of all twelve
+registered failures (wrong-level attribution, redundancy/timescale
+mismatch, uncounted costs, power floors, one registration-arithmetic
+error) is in `DIAGNOSTIC_ALL_FAILURES.md`. Neither document changes
+any verdict in §§2.1–2.5.
+
 ## 3. Failure-mode taxonomy (what repeatedly went wrong)
 
 1. **Wrong level of attribution.** A system-level pattern
@@ -210,6 +230,7 @@ threshold scale are the content, not clock superiority.
 Per `TASKS.md`: T4 (Lean recount/README fix — gated on the
 `closure-1060` lane going idle; recount numbers at head `8d8a729a4`
 already recorded: 1,136 formal modules, stage docs to 1290, README
-headline stale) and the blocked gates of §4. T1–T3 and T5 (this
-document) are complete. Any further empirical step requires its own
-frozen registration under the §1 standard.
+headline stale) and the blocked gates of §4. T1–T3, T5 (this
+document), and T6–T8/Studies 109–111 (§2.6 addendum) are complete.
+Any further empirical step requires its own frozen registration
+under the §1 standard.
