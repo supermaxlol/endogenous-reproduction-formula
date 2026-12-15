@@ -415,14 +415,20 @@ Supersedes the “next” items above where they conflict. Full records:
   (T2) antimutator candidates: primary **not supported** — recurrent
   post-peak acquisition S=337 vs null mean 375.9 (p=0.9931) in
   Ara+3/Ara−2/Ara−4; no loci nominated —
-  `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`.
+  `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`. T3 dwell-kink
+  derivation: dilution predictor (pre-switch frames only, train-fit)
+  held-out AUC 0.831 vs hours-only 0.829 (C2 margin +0.003, reported
+  as a tie), MAE 0.092, \(N_{50}\approx1.3\) molecules —
+  `EMPIRICAL_RESULTS_MEMORY_KINK.md`
+  (preregistration `PREREGISTRATION_MEMORY_KINK.md`).
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
 - **Task queue set up:** `TASKS.md` — T1 memory-timescale simulation
   DONE (inverted-U pass, see above), T2 LTEE antimutator candidates
-  DONE (primary not supported, see above), T3 dwell-kink (next)
+  DONE (primary not supported, see above), T3 dwell-kink DONE
+  (pass, C2 margin +0.003, see above)
   derivation, T4 Lean recount/README fix (gated on lane idle), T5
   synthesis manuscript; blocked items carry their reopen conditions.
 

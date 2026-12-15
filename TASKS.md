@@ -56,9 +56,15 @@ controls beside primaries; bridges are not benefits.
   registered.
 - **Deliverable:** `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`.
 
-## T3 — Dwell-kink derivation (Julou, held-out lanes)
+## T3 — Dwell-kink derivation (Julou, held-out lanes) — DONE
 
-- **Status:** ready to register after T1.
+- **Status:** complete 2026-12-15. **Primary verdict PASS**
+  (C1 AUC 0.831 ≥ 0.80; C2 dilution ≥ hours-only by +0.003 —
+  razor-thin, reported as effectively tied; C3 MAE 0.092).
+  Training-recovered \(N_{50}\approx1.3\) molecules. Registration
+  `PREREGISTRATION_MEMORY_KINK.md`; results
+  `EMPIRICAL_RESULTS_MEMORY_KINK.md`; evidence `eoir-data@278831c`,
+  run 49671527899.
 - **Question:** does dilution-to-threshold, using per-lane measured
   growth/doubling, quantitatively predict the 16–24 h short-share
   collapse in held-out experiments?
