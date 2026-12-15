@@ -335,6 +335,15 @@ Supersedes the “next” items above where they conflict. Full records:
   censoring flag — successor freeze awaits a recorded choice among
   decided-only + censoring sensitivities / later mature snapshot /
   uniform follow-up window. No successor outcome computed.
+  **Successor outcome (16 Dec, after the above was written):**
+  decision-maker approved C primary + A sensitivity; registration
+  v1.0 frozen and run once (49659315007) on 2020–2022 completions:
+  respondent timely-correction improvement −0.000054 (Holm p = 0.781),
+  government +0.005417 — **falsified in domain again**
+  (`EMPIRICAL_RESULTS_GATE1_SUCCESSOR.md`). Study 107 (LTEE
+  calibration, H2 citrate potentiation) registered v1.0 in
+  `REAL_MEASUREMENT_LTEE_REGISTRATION.md`; H1 fitness deferred
+  pending dataset pin.
 - **Memory: calibration closed, bridge measured (dwell replication).**
   Calibration from the article’s own code (Kaiser-2018:
   `gfp = (fluo − 422.8·length_um)·0.1444`; scale verified on deposited
