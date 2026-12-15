@@ -185,3 +185,30 @@ in both the script footer and workflow summary. Fix corrects the
 key name only; analysis code path producing results is unchanged.
 New script SHA-256 `02ec9048…ac414` @ `d19b550`; rerun results
 verified identical to the first run’s JSON before reporting.
+
+## H8 amendment (frozen, 2026-12-16): mutator allele frequency trajectories
+
+Script `eoir-data/scripts/ltee_mutator_trajectories.py` SHA-256
+`dd9c97a73fe76159904d2fc2aecb9454207a6edf1e026c7485d98d10d650274e`
+(commit `29beda7`), frozen before the run; workflow records script,
+code and data hashes and gates on a synthetic self-test. Data:
+`benjaminhgood/LTEE-metagenomic@6eec13381ccdeaa89c7651a8196c7adb6a970d4a`
+(Good, McDonald & Desai 2017), `data_files/` annotated timecourses
+for the six mutator populations only (p3=Ara+3, p6=Ara+6, m1=Ara−1,
+m2=Ara−2, m3=Ara−3, m4=Ara−4 per the repo’s
+`population_samples.csv`). Frozen analysis: rows with Gene in the
+H4 set {mutS, mutL, mutH, mutY, mutM, uvrD, dnaQ}; frequency at each
+generation = AC/DP (DP>0); candidate driver = mutator-gene row with
+earliest first-reaching ≥0.50 (ties: highest max frequency), reported
+with position/allele/annotation, first ≥0.50 generation, max
+frequency, frequency at 60,000, generations ≥0.50, and a decimated
+frequency series; compensation candidates = other mutator-gene rows
+first reaching ≥0.25 after the driver’s first ≥0.50 generation;
+per-population count of rows ever ≥0.50. **Descriptive only** — no
+significance claim registered for H8. Note (bridge finding,
+pre-freeze): Good et al.’s indel allele encoding differs from
+clone-diff (.gd) representation, so H8 tracks gene-level rows by
+position, not exact clone allele identity; header names are
+space-padded in the source files and stripped by the script.
+H8 refines H7’s 2-clone classifications to population frequencies
+and extends to 60,000 generations; it does not alter H4–H7."}
