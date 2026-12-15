@@ -73,6 +73,7 @@ not handed to it from outside.
 | [ECONOMY.md](ECONOMY.md) | TEER, ESC, propositions P1–P9, kernel |
 | [FAILURE_AND_REMEDY.md](FAILURE_AND_REMEDY.md) | Ledger detaching from shelf; checkability |
 | [CONSCIOUSNESS.md](CONSCIOUSNESS.md) | Self-model, ego, open hypotheses |
+| [EMPIRICAL.md](EMPIRICAL.md) | Empirical programme: direct measurement, switchable upkeep, forced-mapping tests |
 | [STATUS.md](STATUS.md) | Honest status: proved, partial, open |
 | [ROADMAP.md](ROADMAP.md) | Closure, two-sector model, TEER gates |
 | [GLOSSARY.md](GLOSSARY.md) | Terms defined once |
