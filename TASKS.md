@@ -139,6 +139,20 @@ controls beside primaries; bridges are not benefits.
   `EMPIRICAL_RESULTS_MEMORY_MIXED.md`; evidence `eoir-data@2ea0723`,
   run 49673450188.
 
+## T9 — Batch-12 root-cause follow-ups (F1–F12) — RUNNABLE COMPLETE
+
+- **Status:** complete 2026-12-15. Registration
+  `PREREGISTRATION_BATCH12.md` (+A1); results
+  `EMPIRICAL_RESULTS_BATCH12.md`; evidence `eoir-data@dee9fe4`.
+  Runnable: **F1 PASS** (≤3-comp beats full everywhere), **F10 PASS**
+  (permutation p=0.0017), **F11 PASS** (p=0.0001, candidates
+  descriptive); F2 FAIL (inverted-U in observability instead),
+  F3 FAIL (audit lever on wrong state variable), F4 FAIL as
+  registered (magnitude gradient), F12 FAIL overall (mixed
+  component passes). Deferred with frozen designs/triggers:
+  F5 (field data), F6/F7 (next EOIR edition), F8 (fresh HMDA),
+  F9 (proteome pin).
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**

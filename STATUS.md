@@ -441,6 +441,11 @@ Supersedes the “next” items above where they conflict. Full records:
   redundancy/timescale mismatch, uncounted costs, power floors,
   one registration-arithmetic error), with `DIAGNOSTIC_DUAL_FAILURE.md`
   for the Studies 109–111 decomposition. Exploratory; no verdicts changed.
+- **Batch-12 root-cause follow-ups done:** `EMPIRICAL_RESULTS_BATCH12.md`
+  — F1 PASS (degeneracy), F10 PASS (citrate permutation p=0.0017),
+  F11 PASS (sweep timing p=0.0001); F2/F3/F4/F12 registered fails with
+  refined root causes; F5/F6/F7/F8/F9 designs frozen, runs deferred
+  pending data triggers. Registration `PREREGISTRATION_BATCH12.md`.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.
