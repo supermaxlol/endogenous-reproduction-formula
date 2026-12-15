@@ -411,14 +411,18 @@ Supersedes the “next” items above where they conflict. Full records:
   **passes** — hidden-arm memory benefit −0.180 (D=2) rising to
   +0.213 (D=1000), zero between D=10–25; observable arm ≤0
   throughout — `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md`
-  (preregistration `PREREGISTRATION_MEMORY_TIMESCALE.md`).
+  (preregistration `PREREGISTRATION_MEMORY_TIMESCALE.md`). LTEE H10
+  (T2) antimutator candidates: primary **not supported** — recurrent
+  post-peak acquisition S=337 vs null mean 375.9 (p=0.9931) in
+  Ara+3/Ara−2/Ara−4; no loci nominated —
+  `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
 - **Task queue set up:** `TASKS.md` — T1 memory-timescale simulation
   DONE (inverted-U pass, see above), T2 LTEE antimutator candidates
-  (next), T3 dwell-kink
+  DONE (primary not supported, see above), T3 dwell-kink (next)
   derivation, T4 Lean recount/README fix (gated on lane idle), T5
   synthesis manuscript; blocked items carry their reopen conditions.
 

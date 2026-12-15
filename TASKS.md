@@ -37,9 +37,15 @@ controls beside primaries; bridges are not benefits.
 - **Deliverable:** `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md`
   (+ evidence in `eoir-data`).
 
-## T2 — LTEE antimutator candidates (descriptive, existing pinned data)
+## T2 — LTEE antimutator candidates (descriptive, existing pinned data) — DONE
 
-- **Status:** ready to register after T1.
+- **Status:** complete 2026-12-15. **Primary criterion NOT met:**
+  recurrent post-peak acquisition S=337 vs null mean 375.9 (p=0.9931)
+  across Ara+3/Ara−2/Ara−4 — no shared second-site compensation loci
+  at clone resolution; no loci nominated. Secondary late-all excess
+  is the known H3/H9 convergence. Full documentation:
+  `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`; evidence
+  `eoir-data@e927cca`, run 49670637830.
 - **Question:** in the fixed-driver mutators with falling
   accumulation slopes (Ara+3, Ara−2, Ara−4; H6/H7/H8), are there
   recurrent second-site gene hits in post-decline clones beyond a
