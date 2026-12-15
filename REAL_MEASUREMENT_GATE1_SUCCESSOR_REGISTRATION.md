@@ -22,6 +22,20 @@ before dispatch; the workflow re-records it in evidence before running.
 - Bridge counts (pre-outcome): respondent decided-by-snapshot shares
   2020: 56.9%, 2021: 50.8%, 2022: 54.2% — the reason for option C.
 
+## Amendment 1 (pre-outcome engineering fix, 2026-12-16)
+
+Run 49658718398 failed at `--self-test` before the real run:
+the synthetic appeals were all decided-by-snapshot, so the IPW
+propensity target had one class in training and the (correct)
+single-class guard returned `None`, tripping the self-test assert.
+No outcome was computed. Fix is synthetic-data only (mixed
+decided/undecided synthetic appeals); estimand, coding, and frozen
+choices unchanged. New script: `eoir-data` commit `5dfbf15`,
+SHA-256 `94486a49f198c0bf0035da6155def93bf0757296f816f9b479243c6ea8acd61a`,
+superseding `af7a77d`/`5d9773d9…` above for the rerun. (Also noted:
+sklearn 1.10 deprecates `C=` in favour of `alpha=1/C`; warnings only,
+fallback constructor already in effect.)
+
 ## Frozen population and outcome
 
 - RMV proceedings completed **2020-01-01–2022-12-31** (D3);
