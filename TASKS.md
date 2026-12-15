@@ -1,0 +1,104 @@
+# Research Tasks — empirical queue
+
+Set up 2026-12-15 (evening Dhaka). Ordered by recommended sequence.
+Standing rules for every task: freeze the estimand/coding in a
+registration and hash the script **before** any outcome run; synthetic
+self-test gates the real run; one-shot holdouts, no rescue reruns or
+post-hoc coding changes (engineering-only fixes allowed pre-results,
+with amendment + new hash); report negative/shuffled/specificity
+controls beside primaries; bridges are not benefits.
+
+## T1 — Memory payoff vs environmental timescale (simulation) — NEXT
+
+- **Decision:** on user “continue”.
+- **Question:** is memory benefit an inverted-U in regime duration
+  relative to retention time — zero when switching is much faster
+  than forgetting (stale), zero when the regime is fully observable
+  (redundant), positive in between, larger with switchable upkeep?
+  (Tests the §33 value condition; reconciles sim falsification
+  0/6 integrated with the bacterial dwell replication.)
+- **Design to freeze in registration:** reuse the integrated-agent
+  simulation harness from Studies 28–100 (pin commit + hash); arms =
+  no memory / fixed memory / switchable-upkeep memory; factors =
+  regime duration grid × observable-vs-hidden regime; primary metric
+  = task-performance difference vs no-memory arm; pre-declared
+  inverted-U criterion and failure terms.
+- **Deliverable:** `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md`
+  (+ evidence in `eoir-data`).
+
+## T2 — LTEE antimutator candidates (descriptive, existing pinned data)
+
+- **Status:** ready to register after T1.
+- **Question:** in the fixed-driver mutators with falling
+  accumulation slopes (Ara+3, Ara−2, Ara−4; H6/H7/H8), are there
+  recurrent second-site gene hits in post-decline clones beyond a
+  length-weighted null (H3 method)?
+- **Data:** `barricklab/LTEE-Ecoli@2307710381…` clones (pinned);
+  Good et al. trajectories `@6eec1338…` for candidate-frequency
+  checks. **Candidate generation only** — no confirmatory claim
+  registered.
+- **Deliverable:** `EMPIRICAL_RESULTS_LTEE_ANTIMUTATOR_CANDIDATES.md`.
+
+## T3 — Dwell-kink derivation (Julou, held-out lanes)
+
+- **Status:** ready to register after T1.
+- **Question:** does dilution-to-threshold, using per-lane measured
+  growth/doubling, quantitatively predict the 16–24 h short-share
+  collapse in held-out experiments?
+- **Design to freeze:** lane split (fit subset vs held-out lanes),
+  threshold rule, and prediction metric registered before fitting
+  held-out lanes; observed curves from the dwell replication
+  (Amendment-2 run) used only as the comparison target.
+- **Deliverable:** amendment to the Memory results documentation.
+
+## T4 — Lean lane recount + README totals (owner lane; gated on idle)
+
+- **Status:** BLOCKED on lane activity. Run `49650321629` at head
+  `8d8a729a4` was still in progress at setup; single-owner rule —
+  no edits, pushes, or cancellations from this queue while active.
+- **Ready numbers** (read-only recount at `8d8a729a4`, 2026-12-15):
+  `formal/*.lean` = **1,136** modules (README headline “988 modules,
+  stages to 1146” is stale); `docs/stages/` = 1,041 files, numbered
+  stages 250–1290, tranche 1120–1290 complete (171), explicit-label
+  counts PARTIAL 158 / COMPILED-first-label 12 / PROVED-first-label 1;
+  no `sorry` tactic in `formal/` (hits are comments).
+- **When idle:** recount `STAGE_COMPILE_STATUS.md` (the 270-stage
+  1147–1416 snapshot with 139 verified clean is dated 15 Dec evening,
+  head `179a140` — superseded) at a named head, fix the README
+  totals, then only the exposed error layer if CI shows one.
+
+## T5 — Synthesis manuscript (no new data)
+
+- **Status:** ready any time; do after T1–T3 so it includes them.
+- **Content:** consolidated scorecard (Gate 1 ×2 falsified, Memory
+  dwell, completions, LTEE H1–H9), failure-mode taxonomy
+  (timescale mismatch, wrong-level attribution, unpoliced
+  conversion, unreconciled state), and explicit non-claims.
+- **Transcripts:** save cleaned Omni transcripts into
+  `five-organ-theory/sources/` only on user confirmation with
+  source text; transcripts remain intuition sources, never evidence.
+
+## Blocked — stop rules in force (reopen only on qualifying data)
+
+- **Brake prediction:** needs gain+delay+adaptation **and**
+  downstream recovery outcome, 2 mismatch strata, adaptation-speed
+  variation, rich-to-rich + non-cognate controls, ≥3 biological
+  replicates. Two acquisition attempts made; do not search again.
+- **Skin:** needs ≥3 biological replicates/strain incl. tolC ≥3
+  beside same-replicate WT. Stop rule triggered.
+- **Watcher unit-level:** needs a deposit with stable cell lineage,
+  replicate identity, pre-damage frames. Archive obtained lacks
+  cross-frame lineage. Stop rule triggered.
+- **Payment contingency (VDSA SAT):** closed failed (Holm
+  p = 0.466). Do not rerun as rescue.
+- **Contestability (EOIR):** Gate 1 and successor both falsified
+  respondent-specificity. Further work needs a new registration on
+  a new mechanism/data (e.g. predicting correction *direction*);
+  no estimand variants on the same mechanism.
+
+## Done (for reference)
+
+Studies 1–106 plus Study 107 H1–H9 (LTEE calibration), Gate 1 +
+successor, Memory calibration/validation/dwell, Mori/Granados
+completions. See `STATUS.md` empirical update (16 Dec 2026) and the
+`EMPIRICAL_RESULTS_*.md` files.

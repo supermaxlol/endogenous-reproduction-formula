@@ -411,6 +411,10 @@ Supersedes the “next” items above where they conflict. Full records:
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
+- **Task queue set up:** `TASKS.md` — T1 memory-timescale simulation
+  (next, on “continue”), T2 LTEE antimutator candidates, T3 dwell-kink
+  derivation, T4 Lean recount/README fix (gated on lane idle), T5
+  synthesis manuscript; blocked items carry their reopen conditions.
 
 ## Shehzad Equation completion plan: honest status
 
