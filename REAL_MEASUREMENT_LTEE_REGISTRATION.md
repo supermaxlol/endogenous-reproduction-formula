@@ -238,3 +238,30 @@ genes reported. Limit stated in advance: ≥0.50 sets include
 hitchhiking alleles, so H9 is a population-level descriptive
 refinement of H3, not an independent selection test. H9 does not
 alter H1–H8.
+
+## H10 amendment (frozen, 2026-12-15): antimutator compensation candidates (T2)
+
+Script `eoir-data/scripts/ltee_antimutator_candidates.py` SHA-256
+`ec97185afeccf4466a9f9971f37539f962d2cd2737b0a63b3bb4d3c1ffec7958`
+(commit `0ee748f`), frozen before the run; workflow checks out the
+pinned genomes repo by SHA, installs numpy, records script/code/
+genomes/reference hashes, and gates on a synthetic self-test. Data:
+`barricklab/LTEE-Ecoli@2307710381…` clone archive (as H3/H4/H6/H7);
+common timepoints only. Background registered in H6–H8: Ara+3,
+Ara−2, Ara−4 keep fixed driver alleles while accumulation slopes
+decline after the E2 peak. Frozen analysis: baseline window =
+generations ≤20,000; post-peak window = generations ≥30,000
+(common timepoints); per-population acquired set = post-peak gene
+hits (CDS overlap) minus baseline gene hits minus the H4 mutator
+gene set {mutS, mutL, mutH, mutY, mutM, uvrD, dnaQ} (second-site
+only). PRIMARY statistic \(S_{acq}=\sum_g\binom{k_g}{2}\) over the
+three primary populations; null = 10,000 length-weighted samples
+without replacement from the CDS-name universe excluding the
+mutator set, preserving per-population acquired counts (seed
+20261217); “excess recurrent acquisition” supported iff obs > null
+p95, empirical p reported either way. SECONDARY (no verdict): same
+statistic on late-all sets (2,000 permutations). Ara+6/Ara−1/Ara−3
+reported descriptively (counts only). **Candidate generation
+only** — no confirmatory claim about any locus is registered; a
+positive H10 prioritises loci for separately registered tests.
+H10 does not alter H1–H9.
