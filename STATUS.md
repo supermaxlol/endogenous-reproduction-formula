@@ -383,7 +383,10 @@ Supersedes the “next” items above where they conflict. Full records:
   diffs @ pinned Barrick commit, latest clones/population):
   S = 7,754 vs length-weighted null p95 = 7,049, p = 0/10,000
   (*nadR/iclR/pykF* hit in 12/12 populations) —
-  `EMPIRICAL_RESULTS_LTEE_CONVERGENCE.md`.
+  `EMPIRICAL_RESULTS_LTEE_CONVERGENCE.md`. H4 mutator dynamics:
+  repair-gene hits in 6/6 Mutator.Ever populations, pooled
+  accumulation ratio post/pre onset 5.73× —
+  `EMPIRICAL_RESULTS_LTEE_MUTATOR.md`.
 - **Still blocked, unchanged:** Brake prediction (needs recovery-outcome
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
