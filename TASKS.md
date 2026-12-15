@@ -90,9 +90,13 @@ controls beside primaries; bridges are not benefits.
   head `179a140` — superseded) at a named head, fix the README
   totals, then only the exposed error layer if CI shows one.
 
-## T5 — Synthesis manuscript (no new data)
+## T5 — Synthesis manuscript (no new data) — DONE (draft)
 
-- **Status:** ready any time; do after T1–T3 so it includes them.
+- **Status:** complete 2026-12-15 as `EMPIRICAL_SYNTHESIS.md`
+  (consolidated scorecard Studies 1–108 incl. T1–T3, failure-mode
+  taxonomy, blocked gates, explicit non-claims, provenance). No new
+  analysis; transcripts-saving sub-item remains pending user
+  confirmation with source text (see below).
 - **Content:** consolidated scorecard (Gate 1 ×2 falsified, Memory
   dwell, completions, LTEE H1–H9), failure-mode taxonomy
   (timescale mismatch, wrong-level attribution, unpoliced

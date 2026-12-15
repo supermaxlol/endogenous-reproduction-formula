@@ -425,6 +425,9 @@ Supersedes the “next” items above where they conflict. Full records:
   dataset; stop rule after two attempts), Skin (tolC ≥3 replicates),
   Watcher unit-level (needs lineage-structured deposit; archive
   obtained, structure fails). Payment remains closed-failed in-domain.
+- **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
+  scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
+  provenance. No new analysis.
 - **Task queue set up:** `TASKS.md` — T1 memory-timescale simulation
   DONE (inverted-U pass, see above), T2 LTEE antimutator candidates
   DONE (primary not supported, see above), T3 dwell-kink DONE
