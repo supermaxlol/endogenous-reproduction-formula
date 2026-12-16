@@ -156,8 +156,10 @@ controls beside primaries; bridges are not benefits.
   F3 FAIL (audit lever on wrong state variable), F4 FAIL as
   registered (magnitude gradient), F12 FAIL overall (mixed
   component passes). Deferred with frozen designs/triggers:
-  F5 (field data), F6/F7 (next EOIR edition), F8 (fresh HMDA),
-  F9 (proteome pin).
+  F5 (field data), F6/F7 (next EOIR edition). Since run:
+  F8 PARTIAL (strong form not supported,
+  `EMPIRICAL_RESULTS_HMDA_F8.md`), F9 FAIL at registered size
+  (`EMPIRICAL_RESULTS_F9.md`).
 
 ## T10 — Mechanism expansion + Omni archive — DONE (design stage)
 

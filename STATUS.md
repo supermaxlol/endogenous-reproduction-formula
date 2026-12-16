@@ -468,6 +468,12 @@ Supersedes the “next” items above where they conflict. Full records:
   Future confirmatory direction registration needs frozen
   censoring rule for blank/other subsequent codes; coding must
   not be tuned to bridge shares.
+- **F8 HMDA replication done — PARTIAL, strong form not supported:**
+  NH/ID 2024→2025, 5,000 shuffles, run 49683532309. Crossover
+  +0.0129 (Holm 0.0013, below 0.02 floor; 104 was +0.0528), global
+  +0.0082 (Holm 0.025, below 0.01 floor), calibration ≈0 (fail),
+  local + shuffled-grouping pass. Direction replicates at ~¼ size;
+  reconstruction caveat declared. `EMPIRICAL_RESULTS_HMDA_F8.md`.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
@@ -482,8 +488,7 @@ Supersedes the “next” items above where they conflict. Full records:
   permutation p = 0.0005 (floor) vs 0.034 floor: real, ~17× too
   small; competitor r ≈ 0.97 leaves no headroom (ceiling artefact
   of correlation-difference scale). `EMPIRICAL_RESULTS_F9.md`;
-  no re-flooring on this substrate. **F8 HMDA replication running**
-  (NH/ID 2024→2025, 5,000 shuffles, run 49683532309).
+  no re-flooring on this substrate.
 - **Study 112 Bayes bound done:** exact HMM filter vs fixed EMA,
   run 49685815056 — B1 true / B2 false (gap +0.0045 gross at D=100
   < 0.010 floor; ≤+0.012 at all D≥50). Non-EMA filter search closed
