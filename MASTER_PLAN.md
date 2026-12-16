@@ -112,7 +112,10 @@ the new edition's direction outcomes).
    done 2026-12-16: `Formula.lean` extended with `CorrSystem` +
    M2 steps 1–3 (rights-bundle predicates; supplier participation
    derived from payment≥cost; derived divergence theorem —
-   compiles, axiom-clean) +
+   compiles, axiom-clean); steps 4–5 same day (ESC composition
+   produce→recognise→settle→ruleUpdate, claims lemma,
+   esc_recognised_kernel witness via kernel_greatest,
+   corr boundary + witness — all compile, 0 sorryAx) +
    robust predecessor + embedding theorem (deterministic kernel
    = correspondence kernel of singleton embedding; compiles
    core-only, new declarations axiom-free). Correspondence

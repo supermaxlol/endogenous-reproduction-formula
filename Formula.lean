@@ -647,6 +647,134 @@ theorem derived_economies_diverge :
   rw [(derived_decaying_capital 1).1, (derived_maintained_capital 1).1]
   decide
 
+/-- M2 step 4 (2026-12-16): ESC transition composition.
+Production creates a claim; recognition copies rules into the
+recognised flag; settlement is the derived supplier transition;
+rule update is endogenous (`rules := rules || recognised`). -/
+def produceStep (s : ExampleState) : ExampleState :=
+  { s with claims := s.claims + 1 }
+
+def recogniseStep (s : ExampleState) : ExampleState :=
+  { s with recognised := s.rules }
+
+def settleStep (s : ExampleState) : ExampleState :=
+  derivedTransition s ()
+
+def ruleUpdate (s : ExampleState) : ExampleState :=
+  { s with rules := s.rules || s.recognised }
+
+theorem ruleUpdate_keeps_true (s : ExampleState) (h : s.rules = true) :
+    (ruleUpdate s).rules = true := by
+  unfold ruleUpdate
+  rw [h]
+  rfl
+
+theorem ruleUpdate_adopts_recognised (s : ExampleState)
+    (h : s.recognised = true) : (ruleUpdate s).rules = true := by
+  unfold ruleUpdate
+  simp [h]
+
+def escTransition (s : ExampleState) (_ : Unit) : ExampleState :=
+  ruleUpdate (settleStep (recogniseStep (produceStep s)))
+
+def escSystem : System ExampleState Unit where
+  gamma := fun _ => ()
+  transition := escTransition
+
+theorem escTransition_claims (s : ExampleState) :
+    (escTransition s ()).claims = s.claims + 1 :=
+  rfl
+
+/-- Claims accumulate one per ESC step, whatever else happens. -/
+theorem esc_claims (s : ExampleState) :
+    ∀ t : Nat, (path escSystem s t).claims = s.claims + t
+  | 0 => by simp [path]
+  | t + 1 => by
+    have ih := esc_claims s t
+    show (escTransition (path escSystem s t) ()).claims = s.claims + (t + 1)
+    rw [escTransition_claims, ih]
+    omega
+
+/-- ESC viability: physical leg is the maintained-capital
+condition itself; institutional leg requires rules in force. -/
+def escViability : Viability ExampleState where
+  physical := fun s => s.capital = ⟨100, 1⟩
+  financial := fun _ => True
+  institutional := fun s => s.rules = true
+  coordinational := fun _ => True
+
+/-- Invariant candidate for the recognised economy. -/
+def escInvariant (s : ExampleState) : Prop :=
+  s.capital = ⟨100, 1⟩ ∧ s.rules = true ∧ s.recognised = true
+
+/-- M2 step 5 witness: the recognised economy lies in its
+deterministic kernel via the greatest-invariant characterisation.
+This is a non-trivial reproducing trajectory (claims accumulate,
+capital maintained by the derived participation decision), not
+an identity-transition witness. -/
+theorem esc_recognised_kernel :
+    kernel escSystem escViability (exampleEconomy true) := by
+  apply kernel_greatest escSystem escViability escInvariant
+  · intro s hs
+    exact ⟨hs.1, trivial, hs.2.1, trivial⟩
+  · intro s hs
+    have hrec : (recogniseStep (produceStep s)).recognised = true := by
+      unfold recogniseStep produceStep
+      exact hs.2.1
+    have hact : supplierAction (recogniseStep (produceStep s)) = true :=
+      (supplierAction_eq_true_iff _).2 hrec
+    refine ⟨?_, ?_, ?_⟩
+    · show (escTransition s ()).capital = ⟨100, 1⟩
+      unfold escTransition settleStep derivedTransition
+      rw [if_pos hact]
+      exact hs.1
+    · show (escTransition s ()).rules = true
+      unfold escTransition
+      exact ruleUpdate_keeps_true _ hs.2.1
+    · show (escTransition s ()).recognised = true
+      unfold escTransition settleStep derivedTransition
+      exact hrec
+  · exact ⟨rfl, rfl, rfl⟩
+
+/-- Correspondence boundary witness: with the always-True
+correspondence and successor-always-moves transition, state 0
+is viable today but outside the robust kernel — the same
+proper-subset phenomenon as the deterministic negative system,
+now under disturbances. -/
+def corrNegative : CorrSystem Nat Unit Unit where
+  actions := fun _ _ => True
+  transition := fun n _ _ => n + 1
+
+theorem corr_negative_not_kernel :
+    vstar negativeViability 0 ∧ ¬ kernelR corrNegative negativeViability 0 := by
+  constructor
+  · exact ⟨rfl, trivial, trivial, trivial⟩
+  · intro h
+    obtain ⟨a, -, hall⟩ := (h 1).2
+    have h1 := hall ()
+    exact Nat.succ_ne_zero 0 h1.1
+
+/-- Correspondence non-vacuity: identity transition, all actions
+admissible, no disturbance effect — every state is in the
+robust kernel under the all-True viability. -/
+def corrWitness : CorrSystem Nat Unit Unit where
+  actions := fun _ _ => True
+  transition := fun n _ _ => n
+
+def trivialViability : Viability Nat where
+  physical := fun _ => True
+  financial := fun _ => True
+  institutional := fun _ => True
+  coordinational := fun _ => True
+
+theorem corrWitness_kernel (s : Nat) :
+    kernelR corrWitness trivialViability s := by
+  intro n
+  induction n generalizing s with
+  | zero => exact ⟨trivial, trivial, trivial, trivial⟩
+  | succ n ih =>
+    refine ⟨ih s, () , trivial, fun _ => ih s⟩
+
 end EndogenousReproduction
 
 #print axioms EndogenousReproduction.EconomicState
@@ -720,3 +848,21 @@ end EndogenousReproduction
 #print axioms EndogenousReproduction.derived_maintained_capital
 #print axioms EndogenousReproduction.derived_decaying_capital
 #print axioms EndogenousReproduction.derived_economies_diverge
+#print axioms EndogenousReproduction.produceStep
+#print axioms EndogenousReproduction.recogniseStep
+#print axioms EndogenousReproduction.settleStep
+#print axioms EndogenousReproduction.ruleUpdate
+#print axioms EndogenousReproduction.ruleUpdate_keeps_true
+#print axioms EndogenousReproduction.ruleUpdate_adopts_recognised
+#print axioms EndogenousReproduction.escTransition
+#print axioms EndogenousReproduction.escSystem
+#print axioms EndogenousReproduction.escTransition_claims
+#print axioms EndogenousReproduction.esc_claims
+#print axioms EndogenousReproduction.escViability
+#print axioms EndogenousReproduction.escInvariant
+#print axioms EndogenousReproduction.esc_recognised_kernel
+#print axioms EndogenousReproduction.corrNegative
+#print axioms EndogenousReproduction.corr_negative_not_kernel
+#print axioms EndogenousReproduction.corrWitness
+#print axioms EndogenousReproduction.trivialViability
+#print axioms EndogenousReproduction.corrWitness_kernel
