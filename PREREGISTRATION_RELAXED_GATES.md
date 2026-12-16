@@ -211,6 +211,20 @@ New script SHA-256
 (commit `d0fdff3`); synthetic self-test re-passed. Estimand,
 criterion, substrate unchanged; both error-only runs disclosed.
 
+**Amendment A4 (2026-12-16, engineering fix):** the A3 dispatch
+(run 49694993618) again ended in tick-calibration error with no
+estimates: the correct 6 Panel-A ticks were detected plus 2
+Panel-B ticks sharing the axis column (8 clusters ≠ 6). Fix v4:
+tick search restricted to the matched Panel-A axis segment
+(longest dark run in the axis centre column). Structural
+pre-verification on the real TIF (ticks only, no estimates):
+exactly 6 clusters at 302.5…1483.5 px, fit slope −0.002116
+fold/px (= −1/472, matching the regular 236 px/0.5-fold spacing).
+New script SHA-256
+`c79dc865889c71cc093cfb7740bd402d17aef1fd9a1df364a155b59cb7b83c4c`
+(commit `e42eba0`); synthetic self-test re-passed. All three
+error-only dispatches disclosed; estimand/criterion unchanged.
+
 ## Order and language rules
 
 Run order W-R → S-R → B-R (deposit strength descending). Each
