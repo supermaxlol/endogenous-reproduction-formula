@@ -91,9 +91,28 @@ Structural post-check (counts only) showed real-figure symbols
 are r≈4 px (63 filled / 54 open template peaks) vs the r5
 templates used — template scale mismatch.
 
-## B-R2 (corrected detector, single rerun) — pending
+## B-R2 (corrected detector, single rerun) — REPRODUCTION FAIL; B-R line closed
 
-Amendment in `PREREGISTRATION_RELAXED_GATES.md`: r4 templates,
-supersampled-antialiasing synthetic self-test (crisp + AA both
-pass; AA median ratio 0.528 vs planted ≈0.52). One rerun only;
-a second failure closes the B-R line as bridge failure.
+Run 49698774815 (success as a run; PNG pin matched; script
+`e35ef1c7…`; evidence commit `0a1ca91`). Calibration exact,
+agreement perfect (fraction 1.0), tracks 4/4 both classes,
+86 symbols detected. But pairing recovered only **2 matched
+pairs** (both ambient rank 2 ≈ 0.5 mM, Δc ≈ 0.5–1 mM), with
+ratios 1.335 and 1.361 — median **1.348**, against the
+registered criterion median < 1 (and below the ≥4-pair
+completeness requirement in the frozen code). Verdict: **FAIL**
+at the registered Tier-R criterion. Per Amendment B-R2's
+one-rerun rule, the B-R line is now **closed**: no third attempt,
+no re-operationalization after seeing the outcome. Bounded
+reading: this records that our frozen matched-pair
+operationalization of the paper's asymmetry claim does not
+reproduce from the published Fig. 1 symbols at the recovered
+pairs (thin evidence, n=2 — reported as failure of the Tier-R
+reproduction, not as evidence against the paper's model-based
+claim, which concerns initial-response amplitudes relative to
+the static model, a different quantity). The Brake prediction
+gate remains closed as before.
+
+Tier-R programme complete: W-R PASS, S-R bridge failure,
+S-R2 PASS, B-R bridge failure, B-R2 reproduction failure.
+Original gates (full checklists) remain closed throughout.

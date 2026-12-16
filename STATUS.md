@@ -496,8 +496,12 @@ Supersedes the “next” items above where they conflict. Full records:
   via fresh S-R2 on Wang-Kan Fig. S3. **S-R2 PASS** (run
   49695463644, after 3 disclosed error-only dispatches):
   ΔacrB fold 0.4696 vs >0.25 floor (published ≈0.47), WT ≈0,
-  agreements ≤0.020 — `EMPIRICAL_RESULTS_TIER_R.md`. B-R bridge
-  pending; original gates stay closed.
+  agreements ≤0.020 — `EMPIRICAL_RESULTS_TIER_R.md`. **B-R2 FAIL**
+  (run 49698774815: tracks 4/4, agreement pass, but median ratio
+  1.348 on n=2 pairs vs <1 criterion) — B-R line closed per
+  one-rerun amendment. Tier-R complete: W-R/S-R2 pass,
+  S-R/B-R bridge failures, B-R2 reproduction failure; original
+  gates stay closed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
