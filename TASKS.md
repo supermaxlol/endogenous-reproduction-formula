@@ -235,6 +235,26 @@ controls beside primaries; bridges are not benefits.
   Conditioned on T14 package (done) + T11 prospective confirmatory.
   Theory/consciousness material goes in a separate theory paper (T12).
 
+## T17 — Security + preservation (owner actions) — PARTLY DONE
+
+- **Status:** set 2026-12-16 (`MASTER_PLAN.md` D). DONE: consciousness
+  corpus copied off the intermittent backup volume to Desktop hub
+  `sources/consciousness/` (775 files, while mounted). OPEN (owner):
+  LLMSimulate git-history API keys — revoke at providers +
+  `git filter-repo` before sharing/pushing that repo (its own P1,
+  unresolved). Never reproduce key values in docs/commits.
+
+## T18 — Documentation & provenance hygiene — ONGOING
+
+- **Status:** set 2026-12-16 (`MASTER_PLAN.md` D). OWRV count
+  reconciliation rides on the T12 freeze (2,039 committed vs 3,473
+  working copy; build/audit pending). STAGE_COMPILE_STATUS recount
+  owner-side when `closure-1060` idles. Desktop hub
+  (`~/Desktop/Full Formula Research/INDEX.md`) kept current for
+  every new doc; `ON_DISK_INVENTORY.md` updated per sweep.
+  Data-size guard: `real_yeast_pairs/data/` is 1.5 GB public SGA
+  text — code/docs only in git, data excluded or LFS by decision.
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**
