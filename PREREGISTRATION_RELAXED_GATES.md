@@ -71,6 +71,34 @@ WT (Fig. 3; supplement Fig. S2). No raw traces deposited
 Secondary cross-check substrate: Wang-Kan et al. 2021 (mBio)
 Fig. S3 Hoechst-accumulation/supplement — bridge-gated (below).
 
+**Amendment A1 (2026-12-16, bridge-driven, pre-extraction):**
+bridge inspection found ΔtolC is **absent from Fig. 3a**
+(*E. coli* panel) but **present in supplement Fig. S2a**
+(untreated *E. coli*, row 7 of 50; ΔacrB row 2) — same paper,
+assay, and mutant series. S-R substrate is therefore Fig. S2a
+(untreated) with Fig. S2b (+PAβN) descriptive. The original
+"tolC in Fig. 3a else void" trigger is superseded by this
+amendment, recorded before any quantitative extraction.
+Operational extraction target (frozen): per Keio copy, the
+**midpoint of the plotted 95% CI bar** in ratio units (the
+plotted summary the paper's asterisks/CIs refer to; replicate
+dots are not the target). Double extraction: (A) vector-path
+geometry from the supplement PDF (page is vector; 0 raster
+images), (B) independent raster pixel measurement at 300 dpi;
+agreement tolerance ±0.02 ratio units on the tolC and acrB
+midpoints (each Keio copy); disagreement beyond tolerance =
+bridge failure, no verdict. PDF pin: supplement
+`mic-169-1296-s001.pdf` SHA-256
+`53b3b50fadd4c241a981a02ce61e0801e1cea9ca21a0e67be96072c4b21fb8fa`
+(17 pp.; Fig. S2 on p. 11); EuropePMC zip hash recorded in-run.
+Script (frozen 2026-12-16):
+`eoir-data/scripts/skin_tierr.py` SHA-256
+`b875d43de8ededbbaf2c73fc53f1c186d0919b521761f14a290a880de8e04dea`
+(commit `5b0d185`); geometry debug on the real PDF (structure
+only, midpoints stripped) validated before freezing: panels a/b
+50 row bands each, 7 tick clusters, fit residuals ≤0.012,
+dashed-line ratio-1 checks 1.016/1.014.
+
 **Adjacent quantity (named):** published *relative accumulation
 ratio* (mutant/WT AUC, pooled replicates) — net accumulation
 disadvantage, **not** influx rate, not paired traces, no
