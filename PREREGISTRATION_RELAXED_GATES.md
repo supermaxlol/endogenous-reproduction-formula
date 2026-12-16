@@ -137,6 +137,34 @@ extraction, tolerance ±5% of full-scale amplitude, logged);
 bridge must recover the four ambient curves' addition/removal
 arms as plotted.
 
+**Operationalization (frozen 2026-12-16, pre-extraction):**
+substrate image = PLOS `type=large` PNG of Fig. 1
+(971×770, SHA-256 `e8db100cc5accbc49bfa4c78d4864d564714057b736a09de5db9307e69388358`;
+the 485-px EuropePMC web jpg is not used). Symbols: open circles
+= addition, filled discs = removal (inset-panel symbols excluded
+by rectangle). Calibration: y-axis inside tick marks (7 ticks,
+0–3) and x-axis decade major ticks (10⁻⁴…10¹) by regular-spacing
+selection; linear (y) and log-linear (x) fits. Curves: 4 addition
+and 4 removal tracks by nearest-neighbour chaining in
+(log Δc, activity); ambient rank assigned by track ordering at
+Δc = 0.1 mM (addition: descending activity = ambient
+0/0.1/0.5/2 mM; removal: ascending). Matched pairs (ambient
+0.5 and 2 mM only): removal symbol with Δc ≥ 0.1 mM paired to
+nearest same-rank addition symbol within 0.15 dex; ratio
+r = (1 − A_rem)/(A_add − 1) when A_add > 1.05 and A_rem < 0.95.
+**Criterion (unchanged):** median r < 1. Double extraction:
+(A) disc/ring template matching; (B) independent darkness-weighted
+centroid refinement in a window around each A centre (estimator
+variant, same pixels — stated). Agreement gate: ≥90% of symbols
+within ±0.15 activity units and ±0.10 dex; median |Δactivity|
+reported. Failure of calibration (≠7 y-ticks or ≠6 x-majors) or
+agreement = bridge failure, no verdict.
+Script (frozen 2026-12-16):
+`eoir-data/scripts/brake_tierr.py` SHA-256
+`9cf4d96ec6202d8f35f6226100b83f2a039eebbe9c0c191f23c404738398c10d`
+(commit `6a24282`); synthetic self-test passed (planted median
+ratio ≈0.52 recovered as 0.520, agreement fraction 1.0).
+
 **Estimand/criterion (reproduction):** at ambient ≥0.5 mM,
 removal amplitude at matched |ΔMeAsp| < addition amplitude
 (paper's asymmetry, quantified as median removal/addition ratio
