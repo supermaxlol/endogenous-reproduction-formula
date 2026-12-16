@@ -268,6 +268,18 @@ itself and the cybernetics upstream ports. The record is
 complete as inventoried — the open work is execution
 (ADDRESS_ALL_PLAN T11–T16), not discovery.
 
+## 11. OWRV local release audit (2026-12-16)
+
+`cybernetics/RELEASE_AUDIT.md`: file-by-file disposition for
+all 17 dirty/untracked entries (include / include-iff-build /
+isolate / split-data). Headlines: secret scan clean; paper
+compiles (14 pp, 0 errors) and cross-refs verify (111/117);
+`real_yeast_pairs/data/` (1.5 GB public SGA) isolated from git;
+`Upstream/` (380 files) as its own commit; freeze tag
+`baseline-2039` pushed on the remote. Build of the local
+expansion was still running at audit time (IO-bound on the
+backup volume) — no expansion commit until it lands green.
+
 ## 10. Deep-read log (2026-12-16, second pass)
 
 Read in full/near-full on this pass: `llmsimulate/SOURCE_OF_TRUTH.md`
@@ -291,3 +303,9 @@ not reproduced here.)
 ~06:55Z and absent again by 07:20Z; `consciousness/` files
 (e.g. framework synthesis) could not be re-read after unmount.
 Copy the corpus locally while mounted (see §8).
+**Done 2026-12-16:** corpus copied while mounted to
+`Full Formula Research/sources/consciousness/` (775 files,
+venv excluded) — `AGENT_HANDOFF_FULL.md` (“not proving our
+theory — killing the wrong theories”, Rule 0 gates,
+No-Proving-H1 clause) and `RESEARCH_QUEUE.md` (verify_artifacts
+6/6, A5-DEPTH replicated 3/3) read from the local copy.
