@@ -460,6 +460,14 @@ Supersedes the “next” items above where they conflict. Full records:
   coding; needs new dictionary work (e.g. post-remand relief linkage)
   before touching next-edition outcomes. Labelled exploratory; no
   confirmatory claim.
+- **Post-remand linkage bridge done:** IDNCASE linkage feasible —
+  respondent remands 2,124/2,339 linked (median 103d; subsequent
+  adverse 903 / favourable 634 / other-pending 587), government
+  1,314/1,542 (226d; favourable 906). Counts only, no model
+  (`REAL_MEASUREMENT_POSTREMAND_BRIDGE.md`, run 49687612046).
+  Future confirmatory direction registration needs frozen
+  censoring rule for blank/other subsequent codes; coding must
+  not be tuned to bridge shares.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);

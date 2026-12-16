@@ -47,3 +47,55 @@ this bridge's subsequent-outcome shares as chosen targets.
 
 Deliverable: bridge results appended below after the run
 (run ID + evidence pointer `eoir-data/evidence/postremand_bridge_results.json`).
+
+## Bridge results (run 49687612046, 2026-12-16, success)
+
+In-run script hashes match the frozen pins above. Archive
+dictionary: 14,982,877 RMV proceeding rows, completion dates
+1979-10-11–2026-12-01; DEC_CODE counter dominated by blank
+(7,003,391 — undecided/pending rows in snapshot), X (5,040,147),
+T (812,195), R (765,586), V (670,529), U (656,752).
+
+| Arm | Remands (≤3y) | Cases | Linked any | Linked ≤1y | Linked ≤3y | Median gap |
+|---|---:|---:|---:|---:|---:|---:|
+| Respondent | 2,339 | 2,301 | 2,124 (90.8%) | 1,799 | 2,093 | 103 d |
+| Government | 1,542 | 1,524 | 1,314 (85.2%) | 1,077 | 1,272 | 226 d |
+
+Subsequent proceeding (earliest after BIA decision) DEC_CODE
+classes, successor sets frozen before this bridge (ADVERSE
+{X,E,Z,V} / FAVOURABLE {R,T,U} / other):
+
+- **Respondent** (2,124 linked): adverse 903 (X 824, V 44, E 18,
+  Z 17), favourable 634 (R 311, U 207, T 116), other 587
+  (blank 525, G 46, O 9, J 7). Same judge 1,477 (69.5%), same
+  court 2,003 (94.3%). Gap quartiles 42/103/230 days.
+- **Government** (1,314 linked): favourable 906 (T 689, U 107,
+  R 110), adverse 203 (X 183), other 205 (blank 196). Same judge
+  660 (50.2%), same court 1,301 (99.0%). Gap quartiles
+  120/226/320 days.
+
+## Feasibility conclusion (bridge purpose)
+
+Linkage via `IDNCASE` works at scale on this archive: ~85–91%
+of within-3y remands have a subsequent proceeding, most within
+1–3 years, predominantly same-court. A remand→relief estimand
+is therefore *structurally* feasible, with two frozen-coding
+obligations for any future registration: (i) the blank/other
+subsequent class is large on the respondent arm (587/2,124,
+mostly blank DEC_CODE = still pending at snapshot) and needs a
+pre-declared censoring rule (e.g. decided-only primary with
+≤3y window, mirroring successor A/C logic); (ii) outcome classes
+above use the successor ADVERSE/FAVOURABLE sets frozen long
+before this bridge — a confirmatory registration must keep
+dictionary-based coding and must not tune classes/windows to
+these bridge shares. Arm asymmetry in subsequent classes
+(government-remand → mostly favourable-coded, respondent-remand
+→ plurality adverse) is reported as bridge description only; it
+is not an extremity effect, no model was fit, and no
+respondent-specific claim is licensed. Confirmatory path remains
+a fresh-edition multi-cohort registration with this linkage
+coding frozen in advance.
+
+Evidence: `eoir-data/evidence/postremand_bridge_results.json`
+(+ both script hashes, archive hash, self-test) from run
+49687612046, committed `3b95c5f`.
