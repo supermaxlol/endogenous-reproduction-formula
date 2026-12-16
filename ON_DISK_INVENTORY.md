@@ -237,3 +237,33 @@ options/market papers in the 2026-11-20 inventory.
   Recommend copying the consciousness corpus to local disk
   (Desktop hub `sources/`) while mounted — otherwise the
   R-series/S126 record is one unmount away from inaccessibility.
+
+## 9. Final sweep (2026-12-16 07:24Z) — last state of every root
+
+- **Mount:** `/Volumes/Backup` absent again at sweep time —
+  `consciousness/` unreachable (dangling symlink). It was
+  readable ~06:55Z the same morning. Copy while mounted.
+- **Git HEADs / dirty lines:** mindharness `1eee645` 2026-11-08
+  (21 dirty); cybernetics `adacdd4` 2026-12-06 (16 dirty);
+  llmsimulate `5c97c2d` 2026-07-23 (1 dirty); dissociation-v3
+  `d8d65b2` 2026-09-04 (32 dirty); mem0 `676598b` 2026-09-04
+  (1 dirty); emms2 / five-organ-theory: no git.
+- **Newest activity per root:** llmsimulate cron log 2026-12-07
+  (monitor only; research frozen Jul); dissociation-experiments
+  2026-07-13; v3 2026-09-06 (language analyses); mem0 2026-09-04
+  (paper_unified build); emms-v2 2026-03-19 (packaged, dormant);
+  emms2 2026-05-02; mindharness **2026-11-22 S126-v7 runs**
+  (`experiments/lab_runs_s126_v7/`) — latest research activity
+  in that repo; consciousness audit 2026-09-21; five-organ-theory
+  2026-12-16 (this programme's edits); cybernetics 2026-12-10
+  (Upstream Tau* modules).
+- **File totals (excl. caches/venvs):** llmsimulate 780,
+  dissociation-experiments 29, v3 329, mem0 166, emms-v2 18,
+  emms2 149, mindharness 1,473 (tools/ excluded), audit 69,
+  five-organ-theory 959, cybernetics 1,038.
+
+Nothing newer is hiding: every root's last research activity
+predates the December formula programme except five-organ-theory
+itself and the cybernetics upstream ports. The record is
+complete as inventoried — the open work is execution
+(ADDRESS_ALL_PLAN T11–T16), not discovery.
