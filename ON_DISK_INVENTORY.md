@@ -1,0 +1,107 @@
+# On-disk papers & research inventory (2026-12-16)
+
+Method: Neural Shadow memory search (master state + mindharness
+project hits), the user's own `PAPER_INVENTORY_2026-11-20.md`
+(home-wide scan: 227 `.tex` titles → ~85–90 distinct manuscripts),
+fresh filesystem counts (2026-12-16), and title extraction from
+`.tex` sources. Counts below exclude venvs/caches/.git.
+
+## 1. MindHarness — the origin (~/Desktop/mindharness)
+
+Git repo (branch main; earliest commits 2026-08-23, SpringFish
+governance lineage; deepseek-harness tooling notes from Jun 2026;
+Neural Shadow journals show mindharness papers updated
+2026-08-27 → 2026-09-04). Paper-like files: **3,349**
+(3,157 md, 58 pdf, 50 tex, 84 txt).
+
+Paper directories (titles from .tex):
+- `paper_v2` — *Witnessed Introspection in Assembled
+  Language-Agent Systems* (empirical, per README 21pp)
+- `paper_v3` — *The Dynamic Reflexive Harness* (program paper, 29pp)
+- `paper_v4` / `paper_5organs` — *The Dynamic Reflexive Loop and
+  the Five Organs*
+- `paper_bacterial` / `paper_bacterial_cognition` — *Bacterial
+  Cognition at Two Microns: The Five Organs Surfing Gradient…*
+- `paper_unified` / `paper_synthesis` — *Reflexive Loops at Every
+  Scale*
+- `paper_book` — *The Ledger Principle*; `paper_ledger` —
+  *Financial Architecture: Weaponizing the Ledger*
+- `paper_generality`, `paper_monitoring`, `paper_reflexivity`
+
+README core line (Nov 2026): *"One line Nayebi proved: anything
+that must stay itself while changing in a changing world must
+have the 5 — or be exploited."* Companion: SpringFish /
+Spring-Loaded Door. Key docs: `QUESTIONS.md` (57 KB),
+`HANDOFF_DETAILED.md`, `FULL_DETAILED_SYNTHESIS_2026-08-26.md`,
+`MINDHARNESS_IMPROVEMENT_PLAN_FROM_ALL_LEARNED.md`, plus
+`experiments/`, `lab_runs*/`, `preregs/`, `research/`.
+
+Critical self-audit on disk:
+`consciousness-research-audit-2026-09-11/06_MINDHARNESS.md` —
+"useful engineering, narrower evidence than the metaphors":
+documents defect modes (missing success feedback defaults to
+success; `world_turn` caller supplies the action) *and* a
+genuine positive (relational-transfer confirmatory artifact,
+20,000 seeds, intact-vs-wiped/shuffled).
+
+## 2. Consciousness research audit (2026-09-11)
+
+`~/Desktop/consciousness-research-audit-2026-09-11/` — 31 md
+chapters incl. `06_MINDHARNESS.md`, `13_EXPANDED_EXPERIMENT_COVERAGE.md`,
+`MINDHARNESS_RUN_LEDGER.md` (52-directory experiment ledger),
+`MINDHARNESS_RESEARCH_READING_NOTES.md`, evidence JSONLs.
+⚠ `~/Desktop/consciousness` is a **broken symlink** → 
+`/Volumes/Backup/moved_2026-12-10/Desktop/consciousness`
+(target absent 2026-12-16; volume not mounted/folder missing).
+
+## 3. Five-organ / OWRV papers
+
+- `five-organ-theory/papers/owrv_A` — *Surviving an Unknown
+  World: Recursive Viability, the Value of Identification, and
+  the Price of Capacity* (tex+pdf)
+- `five-organ-theory/papers/owrv_B` — *Which Capacities Must a
+  Living System Have? A Falsifiable Framework and Twelve…*
+  (tex+pdf) — note: distinct from Baraka Paper A/B (§5)
+- `cybernetics/paper/owrv_infinite_survival.tex` — OWRV
+  infinite-survival manuscript (see CORE_MAP.md there)
+- Desktop top-level: `BACTERIAL_COGNITION_PAPER.tex/.pdf`,
+  `MASTER_SYNTHESIS_BACTERIA_TO_LLM_5_AT_2MICRON.md`,
+  `CREATE_INTELLIGENCE_WITH_5_ORGANS.md`,
+  `CREATE_5_ORGANS_CHECKLIST.md`, `GRADIENT_FIVE_EXPANDED_ESSAY.md/.pdf`,
+  `FIVE_ORGANS_DIAGNOSTIC_WORKSHEET.md`,
+  `FAMOUS_ALLEGORIES_AS_FIVE_HOLD.md`,
+  `astro_five_mechanisms_aliens_paper/` (main.tex/pdf),
+  `life_seven_conditions_paper/`, `llm_five_paper/`
+
+## 4. Other programme corpora on disk (counts)
+
+| Root | Paper-like files |
+|---|---|
+| mindharness | 3,349 |
+| five-organ-theory (excl .venv) | 159 |
+| EXTRACTIVE_FINANCIAL_ENGINEERING_PAPER | 119 (28 tex) |
+| cybernetics | 90 |
+| consciousness audit | 31 |
+| papers/ (financial inclusion PDFs) | 4 |
+
+Per `PAPER_INVENTORY_2026-11-20.md` (user's own, home-wide):
+~85–90 distinct manuscripts; κ-corpus 17 SSRN papers (retired);
+ESC canonical seven (working papers); MindHarness series 13
+papers; memory/identity 16; options 11; OFA 7; Bangladesh 10.
+Live pipeline then: WBER-2026-575 **under review**; JRFM R2
+prepared, deadline passed; AI & Society R&R v9 prepared,
+deadline passed; RC-001 Artificial Life package complete, not
+submitted; Baraka Paper A/B complete drafts, not submitted.
+(As of 20 Nov 2026 — re-verify before acting.)
+
+## 5. Relation to current programme
+
+Lineage: MindHarness (agent witness/harness, Nayebi-cited
+necessity slogan) → bacterial-cognition five-organ papers →
+five-organ-theory + OWRV cybernetics Lean → formula repo
+registered studies (108–112, Gate 1, F8/F9, Tier-R) → synthesis.
+The audit chapter and `FAILED_PREDICTIONS.md` (cybernetics) are
+the programme's own critical records and must be cited wherever
+MindHarness-era claims are reused. Two naming collisions to
+avoid: Baraka “Paper A/B” (interest-free pricing/funding)
+vs OWRV `paper_A/paper_B` above.
