@@ -82,7 +82,10 @@ the new edition's direction outcomes).
    9,312 jobs; audit 3,465 entries parsed, 0 `sorryAx`,
    axiom universe = standard three; paper compiles +
    cross-refs verified) tagged `expansion-3473`, pushed;
-   CI on the new head in progress at writing. Yeast bulk
+   its CI failed only on stale AXIOM_AUDIT.txt (baseline
+   2,039 entries vs expanded Audit.lean); owner follow-ups
+   same day fixed it — heads through `4db132f` CI-green.
+   Yeast bulk
    data excluded via `.gitignore`.
    **No new theorem-count expansion until that freeze lands.**
    Central-theorem map adopted 2026-12-16:
