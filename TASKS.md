@@ -197,7 +197,7 @@ controls beside primaries; bridges are not benefits.
   when the next EOIR edition lands (fileshare 520 on 2026-12-16).
   Bridge feasibility done (91%/85% linked). No tuning to bridge shares.
 
-## T12 — Join OWRV ↔ economy Lean empires — OPEN (owner-lane rules)
+## T12 — Join OWRV ↔ economy Lean empires — M1 DONE (owner-lane rules for port)
 
 - **Status:** plan set 2026-12-16 (W2). Work in `~/Desktop/cybernetics`
   (OWRV) first: Nayebi↔OWRV average-case/pathwise bridge theorem

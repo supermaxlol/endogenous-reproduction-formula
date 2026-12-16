@@ -423,6 +423,94 @@ theorem witness_package :
   exact ⟨hkernel, ⟨hkernel, Nat.le_refl 5⟩, hpath,
     ⟨trivial, trivial, trivial, trivial⟩⟩
 
+/-- M1 (2026-12-16): correspondence form. `Gamma` is a predicate
+(actions s a = a is an admissible action at s), and the transition
+also consumes a disturbance `xi`. This is the interface the joint
+economic model needs: many admissible actions per state, outcomes
+robust to every disturbance. -/
+structure CorrSystem (S A Xi : Type) where
+  actions : S -> A -> Prop
+  transition : S -> A -> Xi -> S
+
+/-- Robust predecessor: `s` can choose an admissible action after
+which every disturbance lands back in `B`. -/
+def robustPre {S A Xi : Type} (sys : CorrSystem S A Xi) (B : S -> Prop)
+    (s : S) : Prop :=
+  ∃ a, sys.actions s a ∧ ∀ xi, B (sys.transition s a xi)
+
+/-- Viability iterates for the correspondence system. -/
+def viabilityIterR {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) : Nat -> S -> Prop
+  | 0 => vstar v
+  | n + 1 => fun s => viabilityIterR sys v n s ∧
+      robustPre sys (viabilityIterR sys v n) s
+
+/-- Robust viability kernel: in every iterate. -/
+def kernelR {S A Xi : Type} (sys : CorrSystem S A Xi) (v : Viability S)
+    (s : S) : Prop :=
+  ∀ n : Nat, viabilityIterR sys v n s
+
+theorem kernelR_subset_vstar {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) (s : S) (h : kernelR sys v s) : vstar v s :=
+  h 0
+
+/-- Any robust-invariant subset of Vstar is contained in the kernel:
+from `B` one can always pick an admissible action keeping every
+disturbance inside `B`, hence inside every iterate. -/
+theorem kernelR_greatest {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) (B : S -> Prop)
+    (hsub : ∀ s : S, B s -> vstar v s)
+    (hinv : ∀ s : S, B s -> robustPre sys B s)
+    (s : S) (hs : B s) : kernelR sys v s := by
+  intro n
+  induction n generalizing s with
+  | zero => exact hsub s hs
+  | succ n ih =>
+    refine ⟨ih s hs, ?_⟩
+    obtain ⟨a, ha, hnext⟩ := hinv s hs
+    exact ⟨a, ha, fun xi => ih _ (hnext xi)⟩
+
+/-- Finite-horizon robust choice from a kernel state: for each
+horizon there is an admissible action keeping every disturbance
+inside that iterate. (Uniform infinite-horizon choice needs
+compactness/finiteness hypotheses and is not claimed here.) -/
+theorem kernelR_finite_robust {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) (s : S) (h : kernelR sys v s) (n : Nat) :
+    ∃ a, sys.actions s a ∧
+      ∀ xi, viabilityIterR sys v n (sys.transition s a xi) :=
+  (h (n + 1)).2
+
+/-- The deterministic `System` embeds into `CorrSystem`: the
+correspondence is the singleton {Gamma(s)} and the disturbance
+type is Unit. -/
+def embedSystem {S A : Type} (sys : System S A) : CorrSystem S A Unit where
+  actions := fun s a => a = sys.gamma s
+  transition := fun s a _ => sys.transition s a
+
+theorem embed_viabilityIter {S A : Type} (sys : System S A)
+    (v : Viability S) :
+    ∀ (n : Nat) (s : S),
+      viabilityIterR (embedSystem sys) v n s <-> viabilityIter sys v n s
+  | 0, _ => Iff.rfl
+  | n + 1, s => by
+    have ih : ∀ t : S,
+        viabilityIterR (embedSystem sys) v n t <-> viabilityIter sys v n t :=
+      fun t => embed_viabilityIter sys v n t
+    constructor
+    · intro h
+      refine ⟨(ih s).1 h.1, ?_⟩
+      obtain ⟨a, rfl, hall⟩ := h.2
+      exact (ih _).1 (hall ())
+    · intro h
+      refine ⟨(ih s).2 h.1, sys.gamma s, rfl, fun _ => ?_⟩
+      exact (ih _).2 h.2
+
+/-- Embedding theorem: the deterministic kernel is exactly the
+robust correspondence kernel of the embedded system. -/
+theorem embed_kernel_iff {S A : Type} (sys : System S A) (v : Viability S)
+    (s : S) : kernelR (embedSystem sys) v s <-> kernel sys v s :=
+  forall_congr' fun n => embed_viabilityIter sys v n s
+
 end EndogenousReproduction
 
 #print axioms EndogenousReproduction.EconomicState
@@ -470,3 +558,13 @@ end EndogenousReproduction
 #print axioms EndogenousReproduction.witnessSystem
 #print axioms EndogenousReproduction.witnessViability
 #print axioms EndogenousReproduction.witness_package
+#print axioms EndogenousReproduction.CorrSystem
+#print axioms EndogenousReproduction.robustPre
+#print axioms EndogenousReproduction.viabilityIterR
+#print axioms EndogenousReproduction.kernelR
+#print axioms EndogenousReproduction.kernelR_subset_vstar
+#print axioms EndogenousReproduction.kernelR_greatest
+#print axioms EndogenousReproduction.kernelR_finite_robust
+#print axioms EndogenousReproduction.embedSystem
+#print axioms EndogenousReproduction.embed_viabilityIter
+#print axioms EndogenousReproduction.embed_kernel_iff

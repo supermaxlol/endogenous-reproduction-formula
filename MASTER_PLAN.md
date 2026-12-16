@@ -108,7 +108,11 @@ the new edition's direction outcomes).
    README's open list (nonlinear convex upkeep with decay,
    general Tikhonov–Fenichel, MIMO internal model, continuous
    states, unbounded novelty).
-5. **The join (M1–M5 from the external review).** Correspondence
+5. **The join (M1–M5 from the external review).** M1 partially
+   done 2026-12-16: `Formula.lean` extended with `CorrSystem` +
+   robust predecessor + embedding theorem (deterministic kernel
+   = correspondence kernel of singleton embedding; compiles
+   core-only, new declarations axiom-free). Correspondence
    \(\Gamma:S\rightrightarrows A\) + robust predecessor in
    `Formula.lean` importing OWRV; one endogenous economy
    (derived \(\Omega\) in Schlager–Ostrom bundle terms, \(R'\),
