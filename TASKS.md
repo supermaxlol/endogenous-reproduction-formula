@@ -79,6 +79,12 @@ controls beside primaries; bridges are not benefits.
 - **Status:** BLOCKED on lane activity. Run `49650321629` at head
   `8d8a729a4` was still in progress at setup; single-owner rule —
   no edits, pushes, or cancellations from this queue while active.
+- **Re-verified at `a516f4afc`** (2026-12-16 00:43Z, read-only API
+  tree): head unchanged since owner's 00:29Z push, run `49683839047`
+  success, ~15 min idle at check — still treated as owner-active
+  (push cadence ~15–30 min), branch untouched. Counts identical:
+  1,136 formal modules, stage docs to 1290; README headline still
+  “988 modules, stages to 1146”.
 - **Ready numbers** (read-only recount at `8d8a729a4`, 2026-12-15):
   `formal/*.lean` = **1,136** modules (README headline “988 modules,
   stages to 1146” is stale); `docs/stages/` = 1,041 files, numbered
