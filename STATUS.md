@@ -493,8 +493,11 @@ Supersedes the “next” items above where they conflict. Full records:
   **S-R bridge FAILURE** (run 49692977320): red-channel double
   extraction disagreed 0.82–1.51 vs ±0.02 tolerance — no verdict
   licensed, no rescue rerun on Fig. S2; corrected protocol only
-  via fresh S-R2 on Wang-Kan Fig. S3. B-R bridge pending;
-  original gates stay closed.
+  via fresh S-R2 on Wang-Kan Fig. S3. **S-R2 PASS** (run
+  49695463644, after 3 disclosed error-only dispatches):
+  ΔacrB fold 0.4696 vs >0.25 floor (published ≈0.47), WT ≈0,
+  agreements ≤0.020 — `EMPIRICAL_RESULTS_TIER_R.md`. B-R bridge
+  pending; original gates stay closed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);

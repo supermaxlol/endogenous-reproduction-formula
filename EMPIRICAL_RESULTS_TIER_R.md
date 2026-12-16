@@ -63,6 +63,22 @@ as S-R2, with this failure disclosed in its registration.
 Fixing and re-running the same Fig. S2 extraction now that its
 values have been seen would be a post-hoc rescue and is not done.
 
+## S-R2 (Skin adjacent, corrected protocol) — REPRODUCTION PASS
+
+Run 49695463644 (success; TIF hash matches pin `4bfd9ec7…`,
+script `c79dc865…` v4; evidence commit `fbaf28a`). Three prior
+S-R2 dispatches ended in tick-calibration errors with no
+estimates computed (Amendments A2–A4 disclose each). Final
+extraction: ΔacrB mean-line fold-change **0.4696** (criterion
+> +0.25 ✓), WT line −0.0214 (≈0 sanity ✓), D408A line 0.8569
+(descriptive). Double-extraction agreement (mean line vs
+replicate-point mean): ΔacrB 0.0152, WT 0.0198 — both ≤0.05 ✓.
+The deposited graphical summary reproduces at published size:
+efflux-deficient (ΔacrB) Hoechst accumulation ≈ +0.47 fold over
+WT. Bounded reading as registered: endpoint accumulation
+adjacency only — no influx-rate or paired-trace claim; the
+original Skin gate stays closed.
+
 ## B-R (Brake adjacent) — bridge pending
 
 Trigger-gated on the Fig. 1 digitization bridge (double
