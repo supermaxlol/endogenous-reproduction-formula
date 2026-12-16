@@ -74,13 +74,20 @@ the new edition's direction outcomes).
 
 ## C. Join the mathematics (T12) — in dependency order
 
-1. **OWRV freeze (user steps 1–2, in progress).** Build +
-   audit the local expansion (3,473 `#print axioms` lines in
-   working-copy Audit.lean; committed remote is 2,039 at
-   `adacdd4`, CI green). Then commit/push **as the owner**
-   (identity: Shehzad Ahmed) and tag the baseline — or revert
-   the expansion. **No new theorem-count expansion until the
-   freeze lands.** Data caution: `analysis/real_yeast_pairs/data/`
+1. **OWRV freeze (user steps 1–2, in progress).** Baseline
+   **tagged and pushed 2026-12-16**: `baseline-2039` →
+   `adacdd4` (2,039 statements, CI green) on
+   OpenWorldRecursiveViabilityLib. Local expansion (3,473
+   `#print axioms` lines in working-copy Audit.lean; new
+   modules incl. `InfiniteSurvivalSharp`, bridges, `Upstream/`,
+   untracked `paper/`) builds/audits separately and lands as
+   the *next* commit only if green — otherwise revert.
+   **No new theorem-count expansion until that freeze lands.**
+   Central-theorem map adopted 2026-12-16:
+   `cybernetics/CENTRAL_THEOREMS.md` (canonical survival
+   theorem, 8 core modules, boundaries, TEER connection:
+   OWRV = agent viability kernel, TEER = reproductive
+   viability for economies, Shehzad Equation = shared skeleton). Data caution: `analysis/real_yeast_pairs/data/`
    is 1.5 GB of public SGA text files (12 files total in that
    folder) — commit code/docs/prereg only, exclude or LFS the
    data; do not push 1.5 GB to git history by accident.
