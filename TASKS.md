@@ -255,6 +255,22 @@ controls beside primaries; bridges are not benefits.
   Data-size guard: `real_yeast_pairs/data/` is 1.5 GB public SGA
   text — code/docs only in git, data excluded or LFS by decision.
 
+## Master checklist (from `DETAILED_PLAN.md`, 2026-12-16)
+
+- [ ] T12: OWRV build verdict → freeze commit/tag/push (baseline-2039 already tagged)
+- [ ] T12: central theorems + foundational paper published with freeze
+- [ ] T12: independent review commissioned; generality list executed in order
+- [ ] T12: M1–M5 join (correspondence Γ, robust Pre, endogenous economy, kernel, OWRV-in-economy)
+- [ ] T11: post-remand coding draft frozen; hash+run on next EOIR edition
+- [ ] T13: Skin protocol costed + partner search (owner go/no-go)
+- [ ] T13: Watcher subset lineage-recovery feasibility test
+- [ ] T13: Brake design only until lab partner exists
+- [ ] T14: DOI minted for replication package; 28–100 harness recovered or claims amended
+- [ ] T15: Paper A (memory) draft → PLOS Comput Biol / eLife
+- [ ] T16: Paper B (meta-research) draft after T11
+- [ ] T17: LLMSimulate keys revoked + history filtered (owner); consciousness re-copy on remount
+- [ ] T18: counts/docs synchronized after freeze; hub INDEX current
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**
