@@ -1,8 +1,10 @@
-# Prospective Skin protocol — design draft (T13, not frozen)
+# Prospective Skin protocol — FROZEN (T13)
 
-Status: DESIGN DRAFT 2026-12-16. No data collected. Freeze
-(owner approval + SHA-256 lock + timestamp) required before
-any run; amendments only pre-data with dated notes.
+Status: **FROZEN 2026-12-17 by owner approval** (Shehzad Ahmed).
+SHA-256 lock + git timestamp recorded in `TASKS.md` (T13) and
+the freeze commit. This file is read-only after freezing:
+changes only via dated amendment files, never by editing this
+file. No data collected yet; lab run pending partner/access.
 
 ## Question
 

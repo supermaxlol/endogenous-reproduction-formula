@@ -207,10 +207,12 @@ controls beside primaries; bridges are not benefits.
 
 ## T13 — Gate data acquisition (Skin first) — PROTOCOL STAGE
 
-- **Status:** plan set 2026-12-16 (W1/W3). Skin prospective protocol
-  design (cheapest); Brake needs lab partner (Moore Dryad is
+- **Status:** Skin protocol **FROZEN 2026-12-17** by owner approval,
+  SHA-256 `c1d1da18c44415cd089bb196c5eb2dbb441e837111521751918ea9edf3ffade0`
+  (`PROTOCOL_SKIN_PROSPECTIVE.md`, read-only; lab run pending
+  partner/access). Brake needs lab partner (Moore Dryad is
   login-walled, no recovery outcome); Watcher subset-retrack
-  feasibility only. Biology lit notes pending at plan writing.
+  feasibility only. Biology lit notes landed 2026-12-16.
 
 ## T14 — Provenance & reproducibility — PACKAGE DONE; HARNESS SEARCH OPEN
 
