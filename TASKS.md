@@ -76,9 +76,18 @@ controls beside primaries; bridges are not benefits.
 
 ## T4 — Lean lane recount + README totals (owner lane; gated on idle)
 
-- **Status:** BLOCKED on lane activity. Run `49650321629` at head
-  `8d8a729a4` was still in progress at setup; single-owner rule —
-  no edits, pushes, or cancellations from this queue while active.
+- **Status:** DONE (README totals) 2026-12-16. Lane verified idle
+  (head `53a19b2d2` unchanged 4.5 h, three consecutive successes);
+  recount at that head (1,136 modules; stages 250–1290, tranche
+  1120–1290 = 171 docs; owner-consistent first-label counts
+  13 PROVED / 158 PARTIAL, reproducing the README's 12/15 on the
+  1120–1146 subset exactly; declaration-sum method validated on
+  that subset = 183, but 128 later docs use other formats so no
+  verifiable 1147–1290 declaration total exists). README updated
+  at those four totals sites (declarations flagged "through
+  Stage 1146") and pushed as `27062fe` on `closure-1060`;
+  CI run `49734518598` triggered. STAGE_COMPILE_STATUS recount
+  remains owner-side work, not done here.
 - **Re-verified at `a516f4afc`** (2026-12-16 00:43Z, read-only API
   tree): head unchanged since owner's 00:29Z push, run `49683839047`
   success, ~15 min idle at check — still treated as owner-active
