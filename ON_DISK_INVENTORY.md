@@ -280,6 +280,30 @@ compiles (14 pp, 0 errors) and cross-refs verify (111/117);
 expansion was still running at audit time (IO-bound on the
 backup volume) — no expansion commit until it lands green.
 
+## 12. Revised OWRV paper verified (2026-12-17)
+
+Codex outputs (`session-eoir-case-data-october-2026/outputs/`):
+revised `owrv_infinite_survival.tex` (814 lines) is **byte-
+identical** to the cybernetics working-tree paper (uncommitted
+owner-lane edits); PDF 23 pp. Source corrections verified
+present: Beiler/Simard/Klein (40% = fine-root carbon in one
+elevated-CO2 study, not forest production), Henriksson/Karst
+critiques + Simard response (contested), Stewart 2026 (AMF
+associate ~70% of plant species ≠ plants networked to each
+other), Ratcliff/Herron multicellularity tied to experiments.
+New multi-agent model section: local histories/policies,
+changing interaction graph G_t, separate resource accounts/
+transfers, reactive transitions, joint safety target,
+reflexivity narrowed to belief→action→environment→observation;
+explicitly a research target, not a proved theorem (appendix
+states Lean covers deterministic pieces only). Companion
+`owrv_q1_readiness_review.md` in outputs: not yet Q1-ready —
+novelty vs e-detector/robust-detection literature unsettled,
+physical certificate conditional, prose proofs are outlines,
+journal/format unselected. Next step (owner lane): formalize
+decentralized target (communication limits, resource
+governance, changing membership) + choose empirical system.
+
 ## 10. Deep-read log (2026-12-16, second pass)
 
 Read in full/near-full on this pass: `llmsimulate/SOURCE_OF_TRUTH.md`
