@@ -36,10 +36,32 @@ damage events, repair outcomes, and independently re-tracked
 lineage recovery (179 GB raw images) remain unmeasured; the
 original Watcher gate stays closed.
 
-## S-R (Skin adjacent) — bridge pending
+## S-R (Skin adjacent) — BRIDGE FAILURE (no verdict licensed)
 
-Trigger-gated on the Fig. 3 digitization bridge (tolC point
-present; double extraction ±0.02). No outcome computed.
+Run 49692977320 (success as a run; in-run PDF hash matches the
+Amendment-A1 pin `53b3b50f…`, script `b875d43d…`; evidence commit
+`d16a6b7`). Double extraction (vector vs raster, tolerance
+±0.02) **failed on the red (Keio 1) bars**: |raster−vector| =
+1.51 (acrB red) and 0.82 (tolC red), while blue agreed
+(0.006/0.005). Per the registered rule, disagreement beyond
+tolerance = bridge failure with **no criterion verdict** — the
+raster means printed by the run (tolC 1.88, acrB 2.67) are
+recorded in evidence but are **not** claimed as reproduction,
+because one or both red extractions misidentified the bars.
+Panel-b (+PAβN) extraction also misassigned bands (identical
+blue midpoints for acrB/tolC) and is void descriptively.
+
+Root-cause hypothesis (not verified by re-peeking at this
+figure): vector bars appear segmented into multiple strokes, so
+"widest single stroke" ≠ bar; and the ±3 pt band-centre grouping
+tolerance exceeds half the 5.9 pt row spacing, admitting
+neighbour-row strokes. A corrected protocol (stroke-union
+endpoints per band, grouping by band overlap) may only be
+registered fresh — on the pre-designated secondary substrate
+(Wang-Kan et al. 2021 Fig. S3 Hoechst accumulation, acrB mutants)
+as S-R2, with this failure disclosed in its registration.
+Fixing and re-running the same Fig. S2 extraction now that its
+values have been seen would be a post-hoc rescue and is not done.
 
 ## B-R (Brake adjacent) — bridge pending
 

@@ -490,7 +490,11 @@ Supersedes the “next” items above where they conflict. Full records:
   deposited SOS matrices reproduce growth-ordered switching rates
   (α Gluaa 0.0300 > Glu 0.0209 > Gly 0.0145 /h, CI-separated; WT
   ~10× lower; sweep 10–20 holds) — `EMPIRICAL_RESULTS_TIER_R.md`.
-  S-R/B-R digitization bridges pending; original gates stay closed.
+  **S-R bridge FAILURE** (run 49692977320): red-channel double
+  extraction disagreed 0.82–1.51 vs ±0.02 tolerance — no verdict
+  licensed, no rescue rerun on Fig. S2; corrected protocol only
+  via fresh S-R2 on Wang-Kan Fig. S3. B-R bridge pending;
+  original gates stay closed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
