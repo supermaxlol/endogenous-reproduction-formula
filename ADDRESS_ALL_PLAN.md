@@ -62,8 +62,28 @@ The Formula needs a risky prediction on untouched data.
 - **Consciousness:** stays flagged hypothesis. No theorem
   work until an operational measure exists (IIT contested;
   Cogitate 2025 challenged IIT/GNW — theory notes).
+- **External assessment milestones (2026-12-16, verified against
+  repos):** an independent repo review (snapshot dated 15 Dec;
+  `Formula.lean` verified 472 lines, deterministic
+  `gamma : S → A`, abstract `HasBuffer` margin,
+  `upstream_choosing_transition`/`meaning_relational` as
+  architecture-level results, ROADMAP Stage 1331 primary target)
+  recommends, in order: (M1) unify interfaces — correspondence
+  \(\Gamma:S\rightrightarrows A\) + robust predecessor
+  \(\operatorname{Pre}(B)=\{s:\exists a\in\Gamma(s),\forall\xi\in\Xi(s,a),T(s,a,\xi)\in B\}\)
+  importing OWRV machinery into `Formula.lean`; (M2) one genuinely
+  endogenous economy deriving \(\Omega\), \(R'\), joint decisions
+  on the canonical state; (M3) prove kernel nonempty via a
+  non-trivial reproducing trajectory (not identity-transition
+  witness) + boundary; (M4) instantiate OWRV machinery inside the
+  economic model (shared theorems, not shared vocabulary);
+  (M5) one discriminating preregistered prediction vs simpler
+  model (= T11 in empirics). Adopted as T12 sub-milestones.
+  Snapshot caveat: its branch/CI observations are dated
+  15 Dec (e.g. `closure-1060` head `d754b78`, failed draft
+  build); heads moved afterwards (`36fcdc927` at last check).
 
-## W3 — Gate data (T13; biology notes pending at writing)
+## W3 — Gate data (T13; biology notes landed 2026-12-16)
 
 - Skin: protocol (W1-secondary) is the path; Dev et al. 2026
   (*Sci Adv*) show others closing the paired WT/ΔtolC gap —
