@@ -267,3 +267,27 @@ predates the December formula programme except five-organ-theory
 itself and the cybernetics upstream ports. The record is
 complete as inventoried — the open work is execution
 (ADDRESS_ALL_PLAN T11–T16), not discovery.
+
+## 10. Deep-read log (2026-12-16, second pass)
+
+Read in full/near-full on this pass: `llmsimulate/SOURCE_OF_TRUTH.md`
+(F1–F3 findings, L1–L5, P1–P6, retracted-numbers table);
+`mindharness/HANDOFF_DETAILED.md` (file map + organ table);
+`mindharness/QUESTIONS.md` (structure + opening question chain);
+`emms2/dissociation_paper_draft.md` §§1–3 (bundle problem,
+dissociation opportunity, idem/ipse case);
+`mem0-dissociation-study/NEXT_EXPERIMENTS.md` Studies 2–6 designs.
+Previously read: all §6–§8 docs (verdict files, handoffs,
+preregistrations, MASTER_PLAN, V3_STATE/HANDOFF/PLAN).
+
+⚠ **Security (from LLMSimulate SOURCE_OF_TRUTH P1, verbatim
+status UNRESOLVED):** provider API keys remain in that repo's
+git history despite sanitised working tree. Owner action:
+revoke/rotate both keys at provider consoles and filter-repo
+before sharing/pushing that repo anywhere. (Key values are
+not reproduced here.)
+
+⚠ **Mount intermittency:** `/Volumes/Backup` was readable
+~06:55Z and absent again by 07:20Z; `consciousness/` files
+(e.g. framework synthesis) could not be re-read after unmount.
+Copy the corpus locally while mounted (see §8).
