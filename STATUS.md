@@ -476,6 +476,11 @@ Supersedes the “next” items above where they conflict. Full records:
   of correlation-difference scale). `EMPIRICAL_RESULTS_F9.md`;
   no re-flooring on this substrate. **F8 HMDA replication running**
   (NH/ID 2024→2025, 5,000 shuffles, run 49683532309).
+- **Study 112 Bayes bound done:** exact HMM filter vs fixed EMA,
+  run 49685815056 — B1 true / B2 false (gap +0.0045 gross at D=100
+  < 0.010 floor; ≤+0.012 at all D≥50). Non-EMA filter search closed
+  (menu items 1–3); single EMA unbeaten where memory pays.
+  `PREREGISTRATION_MEMORY_BAYES.md`, synthesis §2.7.
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.

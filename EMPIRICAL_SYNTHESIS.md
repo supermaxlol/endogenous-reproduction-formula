@@ -148,6 +148,27 @@ mismatch, uncounted costs, power floors, one registration-arithmetic
 error) is in `DIAGNOSTIC_ALL_FAILURES.md`. Neither document changes
 any verdict in §§2.1–2.5.
 
+### 2.7 Addendum (2026-12-16): Bayes bound closes the filter search
+
+| Study | Verdict | Key numbers |
+|---|---|---|
+| 112 exact HMM forward filter vs fixed EMA (simulation) | **Gap exists, immaterial at operating cells (B1∧¬B2)** | Gross gap hidden D=50/100/250: +0.0121/+0.0045/+0.0021 (all CI>0); D=100 below the 0.010 materiality floor |
+
+The exact Bayes filter (known hazard, same upkeep) beats the
+α = 0.1 EMA gross everywhere in the hidden arm, but by ≤0.012 at
+D ≥ 50 — less than half the upkeep it also pays — and the large
+gaps at D ≤ 25 (+0.032…+0.160) occur where memory itself is
+harmful and Bayes still does not beat the reactive policy net
+(D=2: 0.731 vs 0.751; D=5: 0.729 vs 0.749): that gap is the value
+of *not* remembering, already captured by gating (Study 108),
+not headroom for a better filter. Misspecified-hazard Bayes
+(D=100 assumed) loses to plain EMA at the extremes. Conclusion
+per the registered menu logic: no causal filter variant can gain
+materially over single EMA where memory pays in this task family;
+the non-EMA filter search (menu items 1–3) is closed. Remaining
+menu items are different-memory-substrate questions (population /
+external-record), not filter improvements.
+
 ## 3. Failure-mode taxonomy (what repeatedly went wrong)
 
 1. **Wrong level of attribution.** A system-level pattern
@@ -231,6 +252,8 @@ Per `TASKS.md`: T4 (Lean recount/README fix — gated on the
 `closure-1060` lane going idle; recount numbers at head `8d8a729a4`
 already recorded: 1,136 formal modules, stage docs to 1290, README
 headline stale) and the blocked gates of §4. T1–T3, T5 (this
-document), and T6–T8/Studies 109–111 (§2.6 addendum) are complete.
+document), T6–T8/Studies 109–112 (§§2.6–2.7 addenda), and the F9
+proteome replication (§2.7-adjacent record in
+`EMPIRICAL_RESULTS_F9.md`) are complete.
 Any further empirical step requires its own frozen registration
 under the §1 standard.
