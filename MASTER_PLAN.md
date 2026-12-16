@@ -110,6 +110,9 @@ the new edition's direction outcomes).
    states, unbounded novelty).
 5. **The join (M1–M5 from the external review).** M1 partially
    done 2026-12-16: `Formula.lean` extended with `CorrSystem` +
+   M2 steps 1–3 (rights-bundle predicates; supplier participation
+   derived from payment≥cost; derived divergence theorem —
+   compiles, axiom-clean) +
    robust predecessor + embedding theorem (deterministic kernel
    = correspondence kernel of singleton embedding; compiles
    core-only, new declarations axiom-free). Correspondence

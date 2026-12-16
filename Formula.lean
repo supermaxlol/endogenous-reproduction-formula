@@ -511,6 +511,142 @@ theorem embed_kernel_iff {S A : Type} (sys : System S A) (v : Viability S)
     (s : S) : kernelR (embedSystem sys) v s <-> kernel sys v s :=
   forall_congr' fun n => embed_viabilityIter sys v n s
 
+/-- M2 (2026-12-16): rights bundles. Ownership as a bundle of
+rights (Schlager-Ostrom): access, withdrawal, management,
+exclusion, alienation. A bundle is a predicate over
+(asset, agent, right). -/
+inductive BundleRight where
+  | access
+  | withdrawal
+  | management
+  | exclusion
+  | alienation
+  deriving DecidableEq
+
+def RightsBundle (Agent Asset : Type) : Type :=
+  Asset -> Agent -> BundleRight -> Prop
+
+/-- Consistency: alienation implies exclusion (one cannot
+alienate what one cannot exclude others from). -/
+def BundleConsistent {Agent Asset : Type} (B : RightsBundle Agent Asset) : Prop :=
+  ∀ (a : Agent) (x : Asset),
+    B x a BundleRight.alienation -> B x a BundleRight.exclusion
+
+theorem bundleConsistent_of_subset {Agent Asset : Type}
+    (B : RightsBundle Agent Asset)
+    (h : ∀ (a : Agent) (x : Asset),
+      B x a BundleRight.alienation -> B x a BundleRight.exclusion) :
+    BundleConsistent B :=
+  h
+
+/-- The full bundle (all rights to all) is consistent. -/
+theorem fullBundle_consistent {Agent Asset : Type} :
+    BundleConsistent
+      (fun _ _ _ => True : RightsBundle Agent Asset) :=
+  fun _ _ _ => trivial
+
+/-- Supplier participation, derived rather than assumed:
+the supplier maintains iff recognised payment covers cost.
+Payment is 10 when the payment right is recognised, else 0;
+maintenance cost is 5. -/
+def supplierPayment (s : ExampleState) : Nat :=
+  if s.recognised then 10 else 0
+
+def supplierCost : Nat := 5
+
+def supplierMaintains (s : ExampleState) : Prop :=
+  supplierCost <= supplierPayment s
+
+instance (s : ExampleState) : Decidable (supplierMaintains s) :=
+  Nat.decLe _ _
+
+def supplierAction (s : ExampleState) : Bool :=
+  decide (supplierMaintains s)
+
+theorem supplierMaintains_iff_recognised (s : ExampleState) :
+    supplierMaintains s <-> s.recognised = true := by
+  cases h : s.recognised <;>
+    simp [supplierMaintains, supplierPayment, supplierCost, h]
+
+theorem supplierAction_eq_true_iff (s : ExampleState) :
+    supplierAction s = true <-> s.recognised = true := by
+  unfold supplierAction
+  rw [decide_eq_true_eq]
+  exact supplierMaintains_iff_recognised s
+
+/-- Derived transition: the supplier's participation decision
+(driven by the recognised-payment inequality) determines
+maintenance; unrecognised payment decays capital by 9/10.
+Unlike `exampleTransition`, the branch is on the derived
+action, not directly on the recognition flag. -/
+def derivedTransition (s : ExampleState) (_ : Unit) : ExampleState :=
+  { s with
+    capital :=
+      if supplierAction s then s.capital
+      else ⟨s.capital.numerator * 9, s.capital.denominator * 10⟩ }
+
+def derivedSystem : System ExampleState Unit where
+  gamma := fun _ => ()
+  transition := derivedTransition
+
+/-- Derivation reproduces maintenance under recognition. -/
+theorem derived_maintained_capital (t : Nat) :
+    (path derivedSystem (exampleEconomy true) t).capital = ⟨100, 1⟩ /\
+    (path derivedSystem (exampleEconomy true) t).recognised = true := by
+  induction t with
+  | zero => exact ⟨rfl, rfl⟩
+  | succ t ih =>
+      constructor
+      · show (derivedTransition (path derivedSystem (exampleEconomy true) t) ()).capital
+            = ⟨100, 1⟩
+        unfold derivedTransition
+        have hact : supplierAction (path derivedSystem (exampleEconomy true) t)
+            = true :=
+          (supplierAction_eq_true_iff _).2 ih.2
+        rw [if_pos hact]
+        exact ih.1
+      · show (derivedTransition (path derivedSystem (exampleEconomy true) t) ()).recognised
+            = true
+        unfold derivedTransition
+        exact ih.2
+
+/-- Derivation reproduces decay without recognition:
+100 * (9/10)^t exactly, as a numerator/denominator pair. -/
+theorem derived_decaying_capital (t : Nat) :
+    (path derivedSystem (exampleEconomy false) t).capital
+      = ⟨100 * 9 ^ t, 10 ^ t⟩ /\
+    (path derivedSystem (exampleEconomy false) t).recognised = false := by
+  induction t with
+  | zero => exact ⟨rfl, rfl⟩
+  | succ t ih =>
+      constructor
+      · show (derivedTransition (path derivedSystem (exampleEconomy false) t) ()).capital
+            = ⟨100 * 9 ^ (t + 1), 10 ^ (t + 1)⟩
+        unfold derivedTransition
+        have hact : ¬ (supplierAction (path derivedSystem (exampleEconomy false) t)
+            = true) := by
+          rw [supplierAction_eq_true_iff]
+          exact fun h => by rw [h] at ih; exact absurd ih.2 (by decide)
+        rw [if_neg hact, ih.2, ih.1]
+        show (⟨(100 * 9 ^ t) * 9, 10 ^ t * 10⟩ : CapitalAccount)
+            = ⟨100 * 9 ^ (t + 1), 10 ^ (t + 1)⟩
+        rw [Nat.pow_succ, Nat.pow_succ, Nat.mul_assoc]
+      · show (derivedTransition (path derivedSystem (exampleEconomy false) t) ()).recognised
+            = false
+        unfold derivedTransition
+        exact ih.2
+
+/-- The derived divergence: same K(0)=100, different futures,
+now generated by the participation inequality rather than by
+branching on recognition directly. -/
+theorem derived_economies_diverge :
+    (path derivedSystem (exampleEconomy false) 1).capital.numerator *
+        (path derivedSystem (exampleEconomy true) 1).capital.denominator
+      < (path derivedSystem (exampleEconomy true) 1).capital.numerator *
+        (path derivedSystem (exampleEconomy false) 1).capital.denominator := by
+  rw [(derived_decaying_capital 1).1, (derived_maintained_capital 1).1]
+  decide
+
 end EndogenousReproduction
 
 #print axioms EndogenousReproduction.EconomicState
@@ -568,3 +704,19 @@ end EndogenousReproduction
 #print axioms EndogenousReproduction.embedSystem
 #print axioms EndogenousReproduction.embed_viabilityIter
 #print axioms EndogenousReproduction.embed_kernel_iff
+#print axioms EndogenousReproduction.BundleRight
+#print axioms EndogenousReproduction.RightsBundle
+#print axioms EndogenousReproduction.BundleConsistent
+#print axioms EndogenousReproduction.bundleConsistent_of_subset
+#print axioms EndogenousReproduction.fullBundle_consistent
+#print axioms EndogenousReproduction.supplierPayment
+#print axioms EndogenousReproduction.supplierCost
+#print axioms EndogenousReproduction.supplierMaintains
+#print axioms EndogenousReproduction.supplierAction
+#print axioms EndogenousReproduction.supplierMaintains_iff_recognised
+#print axioms EndogenousReproduction.supplierAction_eq_true_iff
+#print axioms EndogenousReproduction.derivedTransition
+#print axioms EndogenousReproduction.derivedSystem
+#print axioms EndogenousReproduction.derived_maintained_capital
+#print axioms EndogenousReproduction.derived_decaying_capital
+#print axioms EndogenousReproduction.derived_economies_diverge
