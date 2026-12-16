@@ -116,6 +116,19 @@ The Formula needs a risky prediction on untouched data.
   (2,039) vs working-copy claim (3,473) with uncommitted
   expansion. Action (owner folder): build + audit, then
   commit/push or revert — before citing either number.
+  Verified 2026-12-16: GitHub remote still `adacdd4`
+  (2026-12-06, CI green run 47635390411); local tree diverges
+  (16 status entries incl. untracked `paper/`,
+  `InfiniteSurvivalSharp.lean`, bridges, `Upstream/`).
+  **Consolidation sequence (external review 2026-12-16,
+  adopted):** (1) freeze/tag the baseline after audit;
+  (2) central-theorem list — started: `CORE_MAP.md` 8 core
+  modules; (3) foundational paper — draft exists locally
+  (`paper/owrv_infinite_survival.tex`, untracked — push with
+  the expansion); (4) independent mathematical review;
+  (5) generality tests (nonlinear/continuous/unbounded
+  novelty) per README open questions. No new theorem-count
+  expansion until (1)–(3) land.
 - [ ] **STAGE_COMPILE_STATUS recount:** owner-side on
   `closure-1060` when idle (T4 remainder). README totals
   already fixed (`27062fe`).
