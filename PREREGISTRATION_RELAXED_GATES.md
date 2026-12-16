@@ -165,6 +165,20 @@ Script (frozen 2026-12-16):
 (commit `6a24282`); synthetic self-test passed (planted median
 ratio ≈0.52 recovered as 0.520, agreement fraction 1.0).
 
+**Amendment B-R2 (2026-12-16, single corrected rerun):** B-R
+failed its bridge (removal tracks = 3; no ratio computed —
+`EMPIRICAL_RESULTS_TIER_R.md`). Structural template-scale scan
+of the substrate (peak counts only) shows real symbols are
+r≈4 px, not r5. B-R2 changes detector templates to r4
+(disc d²≤16, ring 6≤d²≤25) and the synthetic self-test to
+native-scale symbols with a supersampled-antialiasing variant
+(both must pass: tracks 4/4, median ratio in (0.15, 1)).
+Everything else (calibration, pairing, criterion, substrate,
+tolerances) unchanged. One rerun; failure again closes B-R.
+Script SHA-256
+`e35ef1c766be0abc423fea990e2563fb6e82eebd9dfc4607b988307dd25f357c`
+(commit `f302650`).
+
 **Estimand/criterion (reproduction):** at ambient ≥0.5 mM,
 removal amplitude at matched |ΔMeAsp| < addition amplitude
 (paper's asymmetry, quantified as median removal/addition ratio

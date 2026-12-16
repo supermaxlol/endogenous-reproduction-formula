@@ -79,7 +79,21 @@ WT. Bounded reading as registered: endpoint accumulation
 adjacency only — no influx-rate or paired-trace claim; the
 original Skin gate stays closed.
 
-## B-R (Brake adjacent) — bridge pending
+## B-R (Brake adjacent) — BRIDGE FAILURE (no ratio computed)
 
-Trigger-gated on the Fig. 1 digitization bridge (double
-extraction ±5% full-scale). No outcome computed.
+Run 49697600364 (PNG pin `e8db100c…` matched; script
+`9cf4d96e…`; evidence commit `df8a2de`). Calibration was exact
+(7 y-ticks, 6 x-majors at regular spacing) and A/B agreement
+perfect (fraction within tolerance 1.0), but only 63 symbols
+were detected and removal tracks = 3 ≠ 4, so the run stopped
+before pairing: **no median ratio exists and none is claimed**.
+Structural post-check (counts only) showed real-figure symbols
+are r≈4 px (63 filled / 54 open template peaks) vs the r5
+templates used — template scale mismatch.
+
+## B-R2 (corrected detector, single rerun) — pending
+
+Amendment in `PREREGISTRATION_RELAXED_GATES.md`: r4 templates,
+supersampled-antialiasing synthetic self-test (crisp + AA both
+pass; AA median ratio 0.528 vs planted ≈0.52). One rerun only;
+a second failure closes the B-R line as bridge failure.
