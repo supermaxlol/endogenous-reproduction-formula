@@ -444,8 +444,9 @@ Supersedes the “next” items above where they conflict. Full records:
 - **Batch-12 root-cause follow-ups done:** `EMPIRICAL_RESULTS_BATCH12.md`
   — F1 PASS (degeneracy), F10 PASS (citrate permutation p=0.0017),
   F11 PASS (sweep timing p=0.0001); F2/F3/F4/F12 registered fails with
-  refined root causes; F5/F6/F7/F8/F9 designs frozen, runs deferred
-  pending data triggers. Registration `PREREGISTRATION_BATCH12.md`.
+  refined root causes; F5/F6/F7 designs frozen, runs deferred
+  pending data triggers (F8/F9 since run — see F9 bullet below).
+  Registration `PREREGISTRATION_BATCH12.md`.
 - **EOIR direction Tier-B bridge done:** 2023 cohort corrected-within-3y
   counts respondent 971 / government 1,059 (`REAL_MEASUREMENT_GATE1_DIRECTION_BRIDGE.md`,
   run 49678410265) — underpowered standalone at Gate-1 scales;
@@ -467,6 +468,14 @@ Supersedes the “next” items above where they conflict. Full records:
   PXD000498), F8 HMDA bucket located (keys pending), F5 no new
   panel. Omni transcripts archived (18) in
   `five-organ-theory/sources/omni/` with reread-at-compaction index.
+- **F9 proteome replication done — FAIL at registered size:**
+  Schmidt 2016 (PXD000498) Table S6, 2,057 proteins × 11 carbon
+  units, run 49684766237. Delta +0.0020 [+0.0009, +0.0030],
+  permutation p = 0.0005 (floor) vs 0.034 floor: real, ~17× too
+  small; competitor r ≈ 0.97 leaves no headroom (ceiling artefact
+  of correlation-difference scale). `EMPIRICAL_RESULTS_F9.md`;
+  no re-flooring on this substrate. **F8 HMDA replication running**
+  (NH/ID 2024→2025, 5,000 shuffles, run 49683532309).
 - **Synthesis drafted:** `EMPIRICAL_SYNTHESIS.md` — consolidated
   scorecard (Studies 1–108), failure-mode taxonomy, non-claims,
   provenance. No new analysis.
