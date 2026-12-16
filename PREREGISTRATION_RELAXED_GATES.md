@@ -196,6 +196,21 @@ New script SHA-256
 (commit `47b49e5`); synthetic self-test re-passed (0.4688).
 Estimand, criterion, and substrate unchanged.
 
+**Amendment A3 (2026-12-16, engineering fix):** the A2 dispatch
+(run 49694488606) also ended in tick-calibration error with **no
+estimates computed**. Structural diagnosis (counts/geometry only):
+the A2 axis finder (column dark-sum) selected the rotated
+axis-title text column (x≈3366), not the true y-axis (x≈3716,
+12 px continuous run of 1193 px). Fix v3: axis = longest-continuous-
+run column cluster in the right panel region; tick clusters via
+leftward runs from the true axis left edge (structurally verified
+on the real TIF before freezing: exactly 6 tick clusters at
+regular 236 px spacing, coincident with the dotted fold-0 line).
+New script SHA-256
+`04a35f2bd32d2c6d33d7e6a0af045be7b881db4b0b122d7b630ee20d23043332`
+(commit `d0fdff3`); synthetic self-test re-passed. Estimand,
+criterion, substrate unchanged; both error-only runs disclosed.
+
 ## Order and language rules
 
 Run order W-R → S-R → B-R (deposit strength descending). Each
