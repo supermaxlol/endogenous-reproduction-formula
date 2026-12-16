@@ -196,3 +196,44 @@ witness/ledger harness → consciousness prereg series (§6) →
 five-organ falsification programme. LLMSimulate is the parallel
 crowd-simulation branch (second-moment thesis), feeding the
 options/market papers in the 2026-11-20 inventory.
+
+## 8. Addendum — project histories (READMEs/handoffs read 2026-12-16)
+
+- **llmsimulate** (`SOURCE_OF_TRUTH.md` wins over all other files):
+  F1 swarm fragility IC +0.571 (p=.029 vs crude, n=28, pre-registered
+  bar cleared, one asset class); F2 small-model swarm null
+  (capability control); F3 signal set by generation model not
+  judge. Limitations L1–L5, open problems P1–P6 in-file.
+- **dissociation-experiments**: EMMS v0.27.0 engine, MiMo V2.5 Pro,
+  4-stage escalating protocol + test families 14–45 in
+  `results/*.json`; paper draft complete (`paper/main.pdf`).
+- **dissociation-study-v3**: HANDOFF (807 lines, built from Neural
+  Shadow archive) + PLAN ("The Specification Compiles" merged
+  paper) + V3_STATE: 480/480 collected+judged, R-P1..R-P4 all
+  supported; tier dominates architecture 36–37×. This is the
+  empirical core behind the AI & Society R&R lineage.
+- **mem0-dissociation-study**: Study 1 preregistered 2026-07-10
+  (2×2×4 stages×4 models×n=10, Mem0 third-party substrate);
+  validation findings §6 above; NEXT_EXPERIMENTS = doctrine-derived
+  protocols (true/false revelation etc.), planning only.
+- **emms2 (project v3)**: MASTER_PLAN (2026-04-26) — thesis:
+  LLM selfhood is linguistic (*ipse* recoverable per session),
+  persistence is architectural (*idem*); right-sized claim is a
+  new *composition*, not a new foundation model; dissociation
+  paper draft = position/methodology paper.
+- **emms-v2**: `emms-harness` 2.0.0 package (HarnessCore wiring
+  EMMS+AgentLoop+hooks+compaction+lanes+safety) — runtime, not
+  research results.
+- **mindharness HANDOFF/HANDOFF_DETAILED** (2026-09-11): 365
+  commits, 123/123 tests green (later handoff), papers v2/v3/
+  5organs, thesis "any system that must act competently under
+  uncertainty… needs five organs" attributed there to Nayebi —
+  later refuted as universal in OWRV (`fiveOrgan_refuted`) and
+  narrowed by the audit (§6). Treat handoff claims as dated
+  snapshots, superseded by audit + FAILED_PREDICTIONS.
+- ⚠ Mount fragility: `~/Desktop/consciousness` → 
+  `/Volumes/Backup/moved_2026-12-10/...` was readable
+  2026-12-16 ~06:5xZ, absent again by 07:20Z (volume unmounted).
+  Recommend copying the consciousness corpus to local disk
+  (Desktop hub `sources/`) while mounted — otherwise the
+  R-series/S126 record is one unmount away from inaccessibility.
