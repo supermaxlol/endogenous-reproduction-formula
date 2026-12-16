@@ -144,6 +144,45 @@ removal amplitude at matched |ΔMeAsp| < addition amplitude
 curves from 2002-era FRET; gain/delay refit beyond digitization
 tolerance is not claimed.
 
+## S-R2 — Skin adjacent, second substrate (registered 2026-12-16, pre-extraction)
+
+S-R on Holden Fig. S2 failed its bridge (red-channel extraction
+disagreement; see `EMPIRICAL_RESULTS_TIER_R.md`). S-R2 is a fresh
+registration on the pre-designated secondary substrate with the
+corrected protocol frozen *before* any S-R2 extraction. No
+re-extraction of Holden Fig. S2 is performed or claimed.
+
+**Substrate:** Wang-Kan et al. 2021 (mBio 12:e00109-21,
+PMC8092203), supplement Fig. S3 (`mBio.00109-21-sf003.tif`,
+5646×4592, SHA-256
+`4bfd9ec7c137d016983d1bfad30866c4098a18255cf7aaa3447fc8b3f71711d0`;
+EuropePMC supplementaryFiles zip SHA-256 recorded in-run).
+Panel A-right: Hoechst-33342 accumulation fold-change per
+replicate point (4/strain) with mean line, strains MG1655 WT
+(blue), ΔacrB (green), AcrB D408A (red). Panel A-left:
+accumulation time courses (secondary).
+
+**Adjacent quantity (named):** published ΔacrB mean fold-change
+line value (efflux-deficient accumulation disadvantage vs WT
+centred at 0) — endpoint accumulation adjacency, not influx
+rate, not paired traces.
+
+**Corrected double extraction (frozen):** (A) mean-line position:
+colour-mask row-profile maximum within each strain column
+(line spans ≫ points); (B) replicate-point mean: connected-component
+centroids of colour-mask components excluding the wide line
+component. Agreement tolerance ±0.05 fold units on ΔacrB and WT.
+Calibration: y-axis tick marks (6 ticks, −0.5…2.0) linear fit.
+**Criterion:** ΔacrB line fold-change > **+0.25** (half the
+published ≈0.47) with A/B agreement passing; WT line ≈ 0
+reported as sanity. Panel A-left endpoint (55–60 min median)
+green/blue ratio reported descriptively only.
+Script (frozen 2026-12-16):
+`eoir-data/scripts/skin2_tierr.py` SHA-256
+`bb92efe6672854abb76109bb3ea797cb999b0969b08f012d1039dc590e686048`
+(commit `0ace330`); synthetic self-test passed (planted ΔacrB
+0.47 recovered as 0.4688; agreements ≤0.010).
+
 ## Order and language rules
 
 Run order W-R → S-R → B-R (deposit strength descending). Each
