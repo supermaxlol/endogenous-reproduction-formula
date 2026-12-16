@@ -173,3 +173,52 @@ Our defensible novelty is methodological and negative:
 own specificity arms, and measured the few that do at reduced,
 honest sizes.** That is less than a unified theory of everything
 — and considerably more than another narrative.
+
+## Addendum (2026-12-16): Nayebi (2026) and our OWRV Lean folder
+
+**Nayebi is real and is the closest external analogue found.**
+Aran Nayebi, *What Capable Agents Must Know: Selection Theorems
+for Robust Decision-Making under Uncertainty* (arXiv:2603.02491,
+v3 28 Jun 2026; UAI 2026). It proves quantitative "selection
+theorems": low average-case regret on structured prediction
+task families forces world models / approximate recovery of the
+interventional transition kernel (fully observed), predictive
+state and belief-like memory (partially observed), informational
+modularity (block-structured tasks), and persistent
+regime-tracking variables "resembling functional primitives of
+emotion" (task mixtures) — for stochastic policies, without
+assuming optimality, determinism, or an explicit model. Technique:
+reduction to binary betting decisions; regret bounds limit mass
+on suboptimal bets, forcing predictive partitions.
+
+**Relation to our recursive-cybernetics Lean folder**
+(`~/Desktop/cybernetics`, repo `OpenWorldRecursiveViabilityLib`,
+Lean library OWRV; distinct from the `closure-1060` economy
+lane): inspected 2026-12-16. Committed HEAD `adacdd4`
+(2026-12-06) plus an uncommitted local expansion (working-copy
+README claims 3,473 audited theorems / 0 `sorry`; committed
+message refers to 2,039 — counts not independently re-audited
+here). Overlap with Nayebi: both ask what internal structure
+capable agents *must* have under uncertainty; OWRV proves in
+Lean the viability-kernel analogues — unknown world class =
+hidden state, strict sandwich gaps (switching vs unknown vs
+known class), necessity transfers mild→harsh / sufficiency
+harsh→mild, exact capacity/upkeep kernels, Watcher value iff
+cost < delay-adjusted KL, exact Brake-delay stability windows,
+and uniform infinite-horizon survival
+(\(\exists\pi\,\forall E\in\mathcal E,\ P(\text{SurviveForever})\ge1-\varepsilon\))
+with sharp failure boundaries — and, crucially,
+`fiveOrgan_refuted`: "exactly five organs" is *not* a theorem
+for an open world class. Differences: Nayebi is average-case
+regret → representational necessity (incl. modularity and
+emotion-like regime variables); OWRV is pathwise viability
+under resource/detection budgets → capacity necessity/
+sufficiency in stylised models, Lean-checked, with
+pre-registered empirical tests alongside (`FAILED_PREDICTIONS.md`:
+fixed-upkeep falsified in cells; Brake/Watcher mappings fail in
+banks/firms/bacteria; worst-case ≠ average-case necessity).
+Neither proves a universal five-organ law; Nayebi's
+emotion/modularity results are the closest external cousin to
+our Spotlight/Watcher/valuation questions, and OWRV is our own
+formal home for the necessity side. Neither settles the
+economic joint-\(\Gamma\)/kernel problem on `closure-1060`.
