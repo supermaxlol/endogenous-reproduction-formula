@@ -183,6 +183,19 @@ Script (frozen 2026-12-16):
 (commit `0ace330`); synthetic self-test passed (planted ΔacrB
 0.47 recovered as 0.4688; agreements ≤0.010).
 
+**Amendment A2 (2026-12-16, engineering fix, pre-results):** the
+first S-R2 dispatch (run 49694161933) completed with a
+*tick-calibration error and no strain estimates computed*
+(delta_acrB = null in evidence): the tick strip caught tick-label
+glyphs (32 clusters ≠ 6). Fix, frozen before any S-R2 estimate
+exists: tick rows = dark runs *touching* the axis extending left
+(label glyphs do not touch it); panel bottom derived from the
+lowest tick (−0.5) instead of ambiguous horizontal-line pairing.
+New script SHA-256
+`8d7ab3e3882cda64cc0367da25051253ce5dfb0ea29932386e767b3475d6526d`
+(commit `47b49e5`); synthetic self-test re-passed (0.4688).
+Estimand, criterion, and substrate unchanged.
+
 ## Order and language rules
 
 Run order W-R → S-R → B-R (deposit strength descending). Each
