@@ -169,6 +169,28 @@ the non-EMA filter search (menu items 1–3) is closed. Remaining
 menu items are different-memory-substrate questions (population /
 external-record), not filter improvements.
 
+### 2.8 Addendum (2026-12-16): durability replications and Tier-R gates
+
+| Study | Verdict | Key numbers |
+|---|---|---|
+| F8 HMDA durability replication, NH/ID 2024→2025 (fresh states) | **PARTIAL — strong form not supported** | Crossover +0.0129 (Holm 0.0013, below 0.02 floor; Study 104 was +0.0528); global +0.0082 (below floor); calibration ≈0; shuffled-grouping passes at 5,000 perms |
+| F9 proteome source-switch replication (Schmidt 2016) | **FAIL at registered size** | Delta +0.0020 [0.0009, 0.0030] vs 0.034 floor (Study 103 observed); permutation p=0.0005 (floor); competitor r≈0.97 ceiling |
+| W-R Watcher Tier-R (author-tracked SOS matrices) | **Reproduction PASS** | α Gluaa 0.0300 > Glu 0.0209 > Gly 0.0145 /h, CI-separated; WT ~10× lower |
+| S-R Skin Tier-R (Holden Fig. S2) | Bridge failure | Red double-extraction disagreement 0.82–1.51 vs ±0.02 |
+| S-R2 Skin Tier-R (Wang-Kan Fig. S3) | **Reproduction PASS** | ΔacrB fold 0.4696 (published ≈0.47), WT ≈0, agreements ≤0.020 |
+| B-R/B-R2 Brake Tier-R (Clausznitzer Fig. 1) | Bridge failure, then **reproduction FAIL** | B-R2: tracks 4/4, median ratio 1.348 (n=2 pairs) vs <1 criterion; line closed per one-rerun amendment |
+
+Plus counts-only bridges (no verdicts): EOIR post-remand linkage
+feasible (respondent 91% / government 85% linked; blank-pending
+censoring rule owed before any confirmatory coding). Tier-R is
+the owner-decided relaxed tier (2026-12-16): reproduction of
+named adjacent quantities on partial deposits only; original
+full-checklist gates remain closed. F8's attenuation carries the
+declared reconstruction caveat (Study 104 code absent from both
+repos). Details: `EMPIRICAL_RESULTS_HMDA_F8.md`,
+`EMPIRICAL_RESULTS_F9.md`, `EMPIRICAL_RESULTS_TIER_R.md`,
+`REAL_MEASUREMENT_POSTREMAND_BRIDGE.md`.
+
 ## 3. Failure-mode taxonomy (what repeatedly went wrong)
 
 1. **Wrong level of attribution.** A system-level pattern
@@ -252,8 +274,8 @@ Per `TASKS.md`: T4 (Lean recount/README fix — gated on the
 `closure-1060` lane going idle; recount numbers at head `8d8a729a4`
 already recorded: 1,136 formal modules, stage docs to 1290, README
 headline stale) and the blocked gates of §4. T1–T3, T5 (this
-document), T6–T8/Studies 109–112 (§§2.6–2.7 addenda), and the F9
-proteome replication (§2.7-adjacent record in
-`EMPIRICAL_RESULTS_F9.md`) are complete.
+document), T6–T8/Studies 109–112 (§§2.6–2.7 addenda), F8/F9 and
+Tier-R (§2.8 addendum), and T4 (Lean README recount at
+`53a19b2d2`, pushed `27062fe`) are complete.
 Any further empirical step requires its own frozen registration
 under the §1 standard.
