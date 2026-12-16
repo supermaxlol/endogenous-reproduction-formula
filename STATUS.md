@@ -486,6 +486,11 @@ Supersedes the “next” items above where they conflict. Full records:
   Clausznitzer 2010 Fig. 1 FRET amplitudes (bridge-gated double
   digitization). Tier-R = reproduction bridges only; original
   prediction gates stay closed.
+- **W-R Tier-R done — reproduction PASS** (run 49690855405):
+  deposited SOS matrices reproduce growth-ordered switching rates
+  (α Gluaa 0.0300 > Glu 0.0209 > Gly 0.0145 /h, CI-separated; WT
+  ~10× lower; sweep 10–20 holds) — `EMPIRICAL_RESULTS_TIER_R.md`.
+  S-R/B-R digitization bridges pending; original gates stay closed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
