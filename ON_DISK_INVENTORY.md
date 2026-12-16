@@ -105,3 +105,52 @@ the programme's own critical records and must be cited wherever
 MindHarness-era claims are reused. Two naming collisions to
 avoid: Baraka “Paper A/B” (interest-free pricing/funding)
 vs OWRV `paper_A/paper_B` above.
+
+## 6. Addendum — mounted consciousness / ego / JEPA corpus (verified 2026-12-16 after mount)
+
+`~/Desktop/consciousness` symlink now resolves to
+`/Volumes/Backup/moved_2026-12-10/Desktop/consciousness`
+(425 files: 69 md, 144 py, 189 json, 19 txt, 2 tex, 1 pdf).
+This is the LLM identity/ego experimental programme:
+
+- **Preregistration/result series (frozen-rule verdicts in-file):**
+  A5 (recurrence — `INCOMPLETE_INSTRUMENT`, masking gate failed),
+  B1 (Beautiful Loop depth — sufficiency **FALSIFIED in silico**,
+  ρ≈0.06 vs predicted ≥2), B2B4, C-series, P-VAT v1–v3,
+  Causal Metacognitive Control (phases 1–2), S3 induction/power,
+  SCAFFOLD_REACH.
+- **Dissociation series:** R18 dissociation replication
+  (competence half replicated; corrupt half failed → PARTIAL),
+  R20 referent (`REFERENT-ARTIFACT`: naming the referent removes
+  much measured over-claim), R24 disjunct (`RESIDUAL-REAL` label,
+  but exclusive disjunction wording removes 91–100% of residual
+  on 3/4 arms), R19/R22 preregistration-audit tooling
+  (`audit_preregs.py`; 12/32 docs machine-checkable; caught an
+  unsatisfiable cell-count rule in R18).
+- **JEPA × S126:** spec frozen 2026-08-23; real V-JEPA2 ViT-L run
+  (Kaggle T4) — Rule-0 gate passed but verdict file itself states
+  findings **do not survive audit** (3/4 uninterpretable). Honest
+  negative instrumentation result, not a JEPA success claim.
+- **Specification Compiles v2** (tex+pdf in consciousness/) —
+  the AI & Society R&R manuscript lineage.
+- **UGEA / JEPA planner paper** (`~/Desktop/UGEA/paper/main.tex`):
+  *When Does Cognition Help a World-Model Planner? A Controlled
+  Dissociation, the Reliable-Horizon Condition, and Evidence on
+  a Pretrained Embodied JEPA* — JMLR desk-rejected 18 Nov 2026
+  (per inventory), TMLR scaffold exists (`main_tmlr.tex/.pdf`).
+  Scratch kill-test logs include V-JEPA2 POMDP memory specificity
+  (+66pp matched memory vs baseline, exploration ≈ baseline) —
+  log-level evidence, to be read via the paper, not the logs.
+- **MindHarness ego line:** `research/EGO_ILLUSION_DEFINITION.md`
+  (parliament-vote → broadcast → narrator confabulation;
+  "construction is real, presentation as found is illusion"),
+  `experiments/P-EGO_PREREGISTRATION.md` (ledger vs no-ledger;
+  status DRAFT, not SHA-locked), `tools/harness_core/self_model.py`.
+
+Reading note: this corpus is extensive pre-registered
+experimentation on LLM self-attribution, confidence inversion,
+metacognitive control and JEPA world-model planning — with its
+own verdict discipline (several self-falsifications above).
+It is the empirical root of the Formula's Watcher/Memory/
+Spotlight hypotheses and should be cited as such, with the
+audit chapter's boundaries attached.
