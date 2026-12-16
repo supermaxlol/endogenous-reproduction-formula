@@ -67,3 +67,44 @@ respondent-specific direction effects.
 
 Deliverable: results appended to this document after the run
 (per-arm table + run ID + evidence pointer in `eoir-data/evidence/`).
+
+## Exploratory results (run 49681810247, 2026-12-15, success)
+
+Hashes recorded in-run match the frozen scripts above. Direction
+counts (corrected-within-3y population, new hash split
+20261219):
+
+| Arm | n corrected ≤3y | Remand-type {REM,BCR} | Sustain {SUS} | Test-fold sustain n |
+|---|---:|---:|---:|---:|
+| Respondent | 2,342 | 2,339 (99.87%) | **3** | 1 |
+| Government | 1,609 | 1,542 (95.9%) | 67 | ~36 |
+
+Descriptive fit results (no verdict computed, per protocol):
+respondent log-loss improvement −0.00036 (clustered SE 0.00046;
+AUC simple 0.910 → fuller 0.566 on a test fold containing **one**
+sustain case — uninterpretable as discrimination); government
++0.00006 (SE 0.00028; AUC 0.9445 → 0.9453). Both arms' extremity
+gradients for direction are effectively zero at the precision this
+degenerate outcome allows, and the respondent arm cannot support
+any direction model at all (3 minority-class cases in the full
+population).
+
+## Design conclusion (exploratory purpose fulfilled)
+
+**Remand-vs-sustain is not a viable direction estimand:** BIA
+corrections within 3y are remands in ~96–99.9% of cases in both
+arms. The multi-cohort confirmatory registration must therefore
+**not** reuse this coding. Viable alternatives require new frozen
+dictionary work *before* touching next-edition direction outcomes,
+e.g.: (i) direction = appellant-favourable correction vs
+affirmance among *all* decided-within-3y (which collapses to the
+occurrence estimand already falsified for respondent-specificity —
+not a new mechanism), or (ii) post-remand relief outcomes in later
+editions (remand → IJ relief on remand), which needs multi-edition
+linkage design. Until such a coding is frozen, the direction line
+stays deferred; Tier-A's sizing contribution is precisely this
+negative feasibility result. No confirmatory claim is made from
+these numbers.
+
+Evidence: `eoir-data/evidence/gate1_direction_exploratory_results.json`
+(+ both script hashes, archive hash) from run 49681810247.

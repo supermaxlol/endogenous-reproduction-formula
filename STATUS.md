@@ -452,6 +452,13 @@ Supersedes the “next” items above where they conflict. Full records:
   confirmatory direction deferred to multi-cohort next-edition
   registration; Tier A exploratory direction is the recommended
   effect-sizing step. No direction outcomes computed.
+- **Direction Tier-A exploratory done:** remand-vs-sustain coding is
+  degenerate (respondent corrected: 2,339 remand-type vs 3 sustain;
+  government 1,542 vs 67) — `REAL_MEASUREMENT_GATE1_DIRECTION_EXPLORATORY.md`.
+  Multi-cohort confirmatory direction registration must not reuse this
+  coding; needs new dictionary work (e.g. post-remand relief linkage)
+  before touching next-edition outcomes. Labelled exploratory; no
+  confirmatory claim.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
