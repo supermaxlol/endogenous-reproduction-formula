@@ -1,0 +1,81 @@
+# Watcher-R Tier-R reproduction (Jaramillo-Riveri 2022 deposited matrices).
+# Registration: formula repo PREREGISTRATION_RELAXED_GATES.md (W-R section).
+name: Watcher-R Tier-R (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-watcher-r
+  cancel-in-progress: false
+
+jobs:
+  watcherr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Install numpy
+        run: |
+          python3 -m pip install --quiet numpy
+          python3 -c "import numpy; print(numpy.__version__)"
+      - name: Download pinned GitLab archive + extract Data tables subtree
+        run: |
+          set -euo pipefail
+          mkdir -p work/extracted evidence
+          PIN=53b99e672a8aede3ac3f34389d7f71b62875f9a0
+          curl -sL --fail --retry 3 -o work/repo.tar.gz "https://gitlab.com/MEKlab/growth-sos-msb-2021/-/archive/$PIN/growth-sos-msb-2021-$PIN.tar.gz"
+          ls -lh work/repo.tar.gz
+          sha256sum work/repo.tar.gz | tee evidence/archive_sha256.txt
+          tar -xzf work/repo.tar.gz -C work/extracted --wildcards "*/mmc_segmentation-and-lineage-data/Data tables/*"
+          find work/extracted -maxdepth 6 -type d | head -n 40
+          find work/extracted -name "*_Analysis_tables" -type d | sort | tee evidence/experiment_dirs.txt
+          test "$(find work/extracted -name '*_Analysis_tables' -type d | wc -l)" -ge 6
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/watcher_tierr.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/watcher_tierr.py --self-test evidence/selftest.json
+      - name: Run Watcher-R ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/watcher_tierr.py work/extracted \
+            evidence/watcher_r_results.json 2>&1 | tee evidence/watcher_r.log
+          {
+            echo "## Watcher-R Tier-R (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/watcher_r_results.json'))
+          print('reproduction_pass:', d['reproduction_pass'], 'ordering:', d['criterion_ordering_Gluaa_gt_Glu_gt_Gly'], 'ci_sep:', d['criterion_ci_separation_Gluaa_over_Gly'])
+          for med in ('Gly','Glu','Gluaa'):
+              p=d['primary_2pal_thr5'][med]
+              print(med, 'alpha=', p['alpha'], 'events=', p['events'], 'exposure_h=', round(p['exposure_h'],2), 'repeats=', p['n_repeats'])
+          print('bootstrap:', d['bootstrap'])
+          print('WT control:', d['wt_control_thr5'])
+          print('sweep:', d['sweep_secondary_2pal'])
+          print('inventory dirs:', len(d['inventory']))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: watcher-r-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

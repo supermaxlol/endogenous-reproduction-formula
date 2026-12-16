@@ -1,0 +1,68 @@
+# T2 / Study 107 H10: antimutator compensation candidates (one-shot, frozen).
+# Registration amendment: formula repo REAL_MEASUREMENT_LTEE_REGISTRATION.md
+name: LTEE antimutator candidates (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-ltee-antimutator-candidates
+  cancel-in-progress: false
+
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout Barrick lab genomes at pinned commit
+        uses: actions/checkout@v4
+        with:
+          repository: barricklab/LTEE-Ecoli
+          ref: 2307710381e66f9ee9b651bb850fdb15b2002a53
+          path: genomes
+      - name: Install numpy
+        run: python3 -m pip install --quiet numpy
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_antimutator_candidates.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+          git -C genomes rev-parse HEAD | tee evidence/genomes_commit.txt
+          sha256sum genomes/reference/REL606.csv | tee evidence/reference_sha256.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_antimutator_candidates.py --self-test evidence/selftest.json
+      - name: Run antimutator candidates ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_antimutator_candidates.py genomes \
+            evidence/ltee_antimutator_candidates_results.json 2>&1 | tee evidence/antimutator.log
+          {
+            echo "## LTEE H10 antimutator candidates (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/genomes_commit.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/ltee_antimutator_candidates_results.json'))
+          for key in ('primary_acquired','secondary_lateall'):
+              r=d[key]
+              print(key, 'obs=', r['observed_S'], 'null_mean=', round(r['null_mean'],1), 'p95=', r['null_p95'], 'p=', r['empirical_p_ge_obs'], 'gt_p95=', r['observed_gt_null_p95'])
+              print('  counts=', r['per_population_counts'])
+              print('  all-primary genes=', r['genes_in_all_primary_pops'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ltee-antimutator-candidates-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

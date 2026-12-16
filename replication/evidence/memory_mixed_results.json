@@ -1,0 +1,125 @@
+{
+  "config": {
+    "T": 2000,
+    "block_len": 500,
+    "D_fast": 5,
+    "D_slow": 250,
+    "burn": 100,
+    "episodes": 200,
+    "q_hidden": 0.75,
+    "alpha_single": 0.1,
+    "alpha_fast": 0.3,
+    "alpha_slow": 0.02,
+    "acc_decay": 0.99,
+    "temp": 0.02,
+    "upkeep_single": 0.02,
+    "upkeep_dual": 0.04,
+    "master_seed": 20261219
+  },
+  "arms": {
+    "hid": {
+      "reactive_mean_net": 0.7483973684210526,
+      "mean_w_slow_by_block": {
+        "fast": 0.2476136517039693,
+        "slow": 0.5083197677154491
+      },
+      "single": {
+        "net_benefit": 0.04135526315790891,
+        "net_benefit_ci95": [
+          0.03899934130864233,
+          0.043711185007175496
+        ],
+        "gross_benefit": 0.06135526315789473,
+        "mean_net_fast_blocks": 0.6383644444444531,
+        "mean_net_slow_blocks": 0.9418211111111228
+      },
+      "fixeddual": {
+        "net_benefit": 0.04101842105265262,
+        "net_benefit_ci95": [
+          0.03903030171062837,
+          0.04300654039467686
+        ],
+        "gross_benefit": 0.08101842105263157,
+        "mean_net_fast_blocks": 0.6791977777777781,
+        "mean_net_slow_blocks": 0.9002477777777869
+      },
+      "adaptdual": {
+        "net_benefit": 0.03458947368423141,
+        "net_benefit_ci95": [
+          0.032360210804229544,
+          0.036818736564233276
+        ],
+        "gross_benefit": 0.07458947368421052,
+        "mean_net_fast_blocks": 0.6759711111111112,
+        "mean_net_slow_blocks": 0.8906122222222309
+      },
+      "adapt_minus_single_net": -0.006765789473677493,
+      "adapt_minus_single_ci95": [
+        -0.008415657921485065,
+        -0.005115921025869922
+      ],
+      "adapt_minus_fixeddual_net": -0.006428947368421208,
+      "adapt_minus_fixeddual_ci95": [
+        -0.007512527970062027,
+        -0.00534536676678039
+      ],
+      "reactive_mean_net_fast_blocks": 0.74938,
+      "reactive_mean_net_slow_blocks": 0.7474644444444445
+    },
+    "obs": {
+      "reactive_mean_net": 1.0,
+      "mean_w_slow_by_block": {
+        "fast": 0.012305985863314916,
+        "slow": 0.1332238874370604
+      },
+      "single": {
+        "net_benefit": -0.17454210526314345,
+        "net_benefit_ci95": [
+          -0.17598107265654978,
+          -0.17310313786973713
+        ],
+        "gross_benefit": -0.1545421052631579,
+        "mean_net_fast_blocks": 0.6956616666666762,
+        "mean_net_slow_blocks": 0.9572316666666784
+      },
+      "fixeddual": {
+        "net_benefit": -0.13477894736839877,
+        "net_benefit_ci95": [
+          -0.13577224260872642,
+          -0.13378565212807111
+        ],
+        "gross_benefit": -0.09477894736842105,
+        "mean_net_fast_blocks": 0.7879277777777831,
+        "mean_net_slow_blocks": 0.943751666666677
+      },
+      "adaptdual": {
+        "net_benefit": -0.10863421052629307,
+        "net_benefit_ci95": [
+          -0.10938894380284878,
+          -0.10787947724973737
+        ],
+        "gross_benefit": -0.06863421052631578,
+        "mean_net_fast_blocks": 0.8302044444444515,
+        "mean_net_slow_blocks": 0.9534650000000104
+      },
+      "adapt_minus_single_net": 0.06590789473685037,
+      "adapt_minus_single_ci95": [
+        0.06487170117698778,
+        0.06694408829671296
+      ],
+      "adapt_minus_fixeddual_net": 0.026144736842105675,
+      "adapt_minus_fixeddual_ci95": [
+        0.025573929837573388,
+        0.026715543846637962
+      ],
+      "reactive_mean_net_fast_blocks": 1.0,
+      "reactive_mean_net_slow_blocks": 1.0
+    }
+  },
+  "criteria": {
+    "C1_adapt_gt_single_hidden": false,
+    "C2_adapt_gt_fixeddual_hidden": false,
+    "C3_observable_redundancy": true,
+    "verdict_C1_and_C2_and_C3": false
+  }
+}

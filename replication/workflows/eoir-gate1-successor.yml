@@ -1,0 +1,91 @@
+# Gate 1 successor holdout — ONE evaluation. Primary C (uniform <=3y
+# follow-up) with A decided-only/IPW sensitivities, per frozen
+# registration REAL_MEASUREMENT_GATE1_SUCCESSOR_REGISTRATION.md
+# (formula repo, committed with this script's SHA-256 before dispatch).
+name: EOIR Gate 1 successor (one-shot)
+
+on:
+  workflow_dispatch:
+    inputs:
+      n_perm:
+        description: "Judge-label permutations (registered: 200)"
+        required: true
+        default: "200"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-successor
+  cancel-in-progress: false
+
+jobs:
+  successor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Install numpy / scikit-learn
+        run: |
+          python3 -m pip install --quiet numpy scikit-learn scipy
+          python3 -c "import numpy, sklearn, scipy; print(numpy.__version__, sklearn.__version__, scipy.__version__)"
+      - name: Download November archive and verify hash
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 \
+            -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36" \
+            -o work/nov.zip \
+            "https://fileshare.eoir.justice.gov/EOIR%20Case%20Data%202026-1201.zip"
+          ls -lh work/nov.zip
+          ACTUAL=$(sha256sum work/nov.zip | cut -d' ' -f1)
+          echo "actual:   $ACTUAL" | tee evidence/nov_archive_hash.txt
+          echo "expected: e584ba1f1c4338c7d957256132ca94b04e41ef1196fb652b5b003c7011697f6a" >> evidence/nov_archive_hash.txt
+          test "$ACTUAL" = "e584ba1f1c4338c7d957256132ca94b04e41ef1196fb652b5b003c7011697f6a"
+          stat -c%s work/nov.zip
+      - name: Record script hash (pre-outcome freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/gate1_successor_holdout.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_successor_holdout.py --self-test evidence/selftest.json
+      - name: Run successor holdout ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_successor_holdout.py work/nov.zip \
+            evidence/gate1_successor_results.json '${{ inputs.n_perm }}' \
+            2>&1 | tee evidence/successor.log
+          {
+            echo "## Gate 1 successor results (one-shot; C primary)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/nov_archive_hash.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/gate1_successor_results.json'))
+          for arm in ('respondent','government'):
+              a=d['arms'][arm]
+              print(arm,'primaryC',a['primaryC'])
+              print(arm,'sensA decided-only',a['sensitivityA_decided_only'])
+              print(arm,'sensA IPW point',a['sensitivityA_ipw_point'])
+          print('support_primaryC=',d['support_primaryC'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-successor-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

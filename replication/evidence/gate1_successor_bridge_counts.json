@@ -1,0 +1,98 @@
+{
+  "members": {},
+  "proceedings_by_year": {
+    "2020": {
+      "rmv_total": 233309,
+      "adverse": 112773,
+      "favourable": 36353
+    },
+    "2021": {
+      "rmv_total": 277841,
+      "favourable": 85956,
+      "adverse": 47363
+    },
+    "2022": {
+      "rmv_total": 647002,
+      "adverse": 154310,
+      "favourable": 214649
+    },
+    "2023": {
+      "rmv_total": 907253,
+      "adverse": 261772,
+      "favourable": 309114
+    },
+    "2024": {
+      "rmv_total": 1223048,
+      "favourable": 383129,
+      "adverse": 354798
+    }
+  },
+  "appeals_cohort": {
+    "government|2020": {
+      "filed": 1531,
+      "decided": 1385,
+      "undecided": 146,
+      "decided_share": 0.9046374918354017
+    },
+    "government|2021": {
+      "filed": 935,
+      "decided": 708,
+      "undecided": 227,
+      "decided_share": 0.7572192513368984
+    },
+    "government|2022": {
+      "filed": 878,
+      "decided": 633,
+      "undecided": 245,
+      "decided_share": 0.7209567198177677
+    },
+    "government|2023": {
+      "filed": 2037,
+      "decided": 1489,
+      "undecided": 548,
+      "decided_share": 0.7309769268532155
+    },
+    "government|2024": {
+      "filed": 2517,
+      "decided": 1370,
+      "undecided": 1147,
+      "decided_share": 0.5442987683750496
+    },
+    "respondent|2020": {
+      "filed": 26136,
+      "decided": 14868,
+      "undecided": 11268,
+      "decided_share": 0.568870523415978
+    },
+    "respondent|2021": {
+      "filed": 15948,
+      "decided": 8100,
+      "undecided": 7848,
+      "decided_share": 0.5079006772009029
+    },
+    "respondent|2022": {
+      "filed": 31478,
+      "undecided": 14429,
+      "decided": 17049,
+      "decided_share": 0.5416163669864668
+    },
+    "respondent|2023": {
+      "filed": 31836,
+      "undecided": 17449,
+      "decided": 14387,
+      "decided_share": 0.45190978766176654
+    },
+    "respondent|2024": {
+      "filed": 37269,
+      "decided": 11986,
+      "undecided": 25283,
+      "decided_share": 0.32160777053315087
+    }
+  },
+  "member_count": 103,
+  "top_level_folders": [
+    "EOIR Case Data 2026-1201"
+  ],
+  "Count.txt": "TableName\tContent\r\nA_TblCase\t12970185 rows copied.\r\nA_TblCaseIdentifier\t2749585 rows copied.\r\nB_TblProceedCharges\t19449334 rows copied.\r\nB_TblProceeding\t17056798 rows copied.\r\nD_TblAssociatedBond\t1673956 rows copied.\r\nEOIRDB_Schema\t1051 rows copied.\r\ntblAppeal\t1620470 rows copied.\r\ntblAppeal2\t1309398 rows copied.\r\ntblAppealFedCourts\t184848 rows copied.\r\ntblProBono\t68839 rows copied.\r\ntblThreeMbrReferrals\t85459 rows copied.\r\ntbl_CasePriorityHistory\t151390 rows copied.\r\ntbl_Court_Appln\t16635905 rows copied.\r\ntbl_Court_Motions\t9445727 rows copied.\r\ntbl_CustodyHistory\t10402310 rows copied.\r\ntbl_EOIR_Attorney\t414200 rows copied.\r\ntbl_JuvenileHistory\t3194097 rows copied.\r\ntbl_Lead_Rider\t2699616 rows copied.\r\ntbl_RepsAssigned\t27489677 rows copied.\r\ntbl_schedule\t49243006 rows copied.",
+  "n_cohort_proceedings_2020_2024_adv_fav": 1960217
+}

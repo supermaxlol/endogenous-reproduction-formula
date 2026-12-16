@@ -1,0 +1,407 @@
+{
+  "inventory": [
+    {
+      "dir": "20190818_WT_Gluaa_Analysis_tables",
+      "strain": "WT",
+      "media": "Gluaa",
+      "date": "20190818",
+      "sha_length": "d6ff4b60113f59a9d82bffae5ce2fc8f8bebad4cbebe115849f754456a198e93",
+      "sha_gfp": "c2b95f6ee33b7e34b2942d7d79a1fdfb30c1543da1e0ff0360215755bc2f9087",
+      "interval_min": 5.0,
+      "n_rows_length": 83,
+      "n_rows_gfp": 83,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 83
+    },
+    {
+      "dir": "20190828_WT_Gluaa_Analysis_tables",
+      "strain": "WT",
+      "media": "Gluaa",
+      "date": "20190828",
+      "sha_length": "340a7d0cdf0852c5851206830461b4517af4d18faaa38643ce11c2081a3502e3",
+      "sha_gfp": "862d750c4e365d1b6f4babc2cf2b3fc3f7b6aa79020e8d8fc3829b32df6b4695",
+      "interval_min": 5.0,
+      "n_rows_length": 194,
+      "n_rows_gfp": 194,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 194
+    },
+    {
+      "dir": "20191020_WT_Glu_Analysis_tables",
+      "strain": "WT",
+      "media": "Glu",
+      "date": "20191020",
+      "sha_length": "aba713747335013e7708b9b963b12b4fb9b7bd358e9d5cf52626afa8d9ba27ec",
+      "sha_gfp": "87b26f99769ff8f6d3f5e57a830ef8864ad24676d8eb86eca0be0d2dbec1f3f8",
+      "interval_min": 8.0,
+      "n_rows_length": 56,
+      "n_rows_gfp": 56,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 56
+    },
+    {
+      "dir": "20200201_WT_Gly_Analysis_tables",
+      "strain": "WT",
+      "media": "Gly",
+      "date": "20200201",
+      "sha_length": "d120b5ea0ecb84ee2f8b49de666f3a7302e2cc93c4757c191f84ec24d3425e59",
+      "sha_gfp": "a151ffe56467f4743eabaa5f5100a080bd00e96ff209546975bce7f8cc009c9c",
+      "interval_min": 8.0,
+      "n_rows_length": 45,
+      "n_rows_gfp": 45,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 45
+    },
+    {
+      "dir": "20200212_WT_Gly_Analysis_tables",
+      "strain": "WT",
+      "media": "Gly",
+      "date": "20200212",
+      "sha_length": "502437b3d9294f44903a0c1d1067b2dec9f6a47603c77cdef4957d188c47601a",
+      "sha_gfp": "2eb74935e99c57ecf54dfc9683da3221c34488bacd431e29488152e5f97cbd90",
+      "interval_min": 8.0,
+      "n_rows_length": 247,
+      "n_rows_gfp": 247,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 247
+    },
+    {
+      "dir": "20200221_WT_Gly_Analysis_tables",
+      "strain": "WT",
+      "media": "Gly",
+      "date": "20200221",
+      "sha_length": "3b4b52af4ede062ce3624bd2e8e5ac47214c4bfba25b388f0b0a053f76064179",
+      "sha_gfp": "7fe4d433bd2c32add8c93d0f478d8366ee60e381ad4bc84edbc90e23f96999a5",
+      "interval_min": 12.0,
+      "n_rows_length": 212,
+      "n_rows_gfp": 212,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 212
+    },
+    {
+      "dir": "20200314_WT_Glu_Analysis_tables",
+      "strain": "WT",
+      "media": "Glu",
+      "date": "20200314",
+      "sha_length": "522ef786d0822aa160a4974f34773d24a73e3429065185b849f84deade0e1253",
+      "sha_gfp": "817c0138bc2998323fd6b32a77c6bdcfcf1904b99989b78938abe523623c000b",
+      "interval_min": 8.0,
+      "n_rows_length": 33,
+      "n_rows_gfp": 33,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 33
+    },
+    {
+      "dir": "20200321_WT_Gluaa_Analysis_tables",
+      "strain": "WT",
+      "media": "Gluaa",
+      "date": "20200321",
+      "sha_length": "5809e1877866138b8fd3123fa8289c70bd6413b626a54976d8b1eecad96e1b6c",
+      "sha_gfp": "bbd194aa186c8c03123b60fe8884f719b5a6854481c5436b72befffff06b7960",
+      "interval_min": 5.0,
+      "n_rows_length": 140,
+      "n_rows_gfp": 140,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 140
+    },
+    {
+      "dir": "20190818_2pal_Gluaa_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gluaa",
+      "date": "20190818",
+      "sha_length": "24d0dac999a3de11ffd6f4be0f188b2178e36c439a2a4e4323847fe3e4184e1b",
+      "sha_gfp": "5335d41ddb2135f95e379f0deed498ebfb4f125b738134361e34e08430dfbf5d",
+      "interval_min": 5.0,
+      "n_rows_length": 172,
+      "n_rows_gfp": 172,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 172
+    },
+    {
+      "dir": "20190828_2pal_Gluaa_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gluaa",
+      "date": "20190828",
+      "sha_length": "5350bea1517a1f01a2e8dd92e905a6225690518a6ce16f9011668dcb4c10d1bb",
+      "sha_gfp": "74b489b0e7aa2bf76faec89bd8ce444f9197eb6c1c5003d07f52650935d0e536",
+      "interval_min": 5.0,
+      "n_rows_length": 277,
+      "n_rows_gfp": 277,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 277
+    },
+    {
+      "dir": "20191020_2pal_Glu_Analysis_tables",
+      "strain": "2pal",
+      "media": "Glu",
+      "date": "20191020",
+      "sha_length": "b850995f2402ce54b8fc5fe4497f2ae44c517a2e42524fb48d00ac8d0800d6a7",
+      "sha_gfp": "58e8d853872bb1f337773791f1a15508c29a7e57f0894c641bad5c6e7e9f96df",
+      "interval_min": 8.0,
+      "n_rows_length": 366,
+      "n_rows_gfp": 366,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 366
+    },
+    {
+      "dir": "20191111_2pal_Glu_Analysis_tables",
+      "strain": "2pal",
+      "media": "Glu",
+      "date": "20191111",
+      "sha_length": "814122e60a3bfc47fed7c737fc23c7dd7a996dbb300409552aea81dfe9f61a94",
+      "sha_gfp": "0f83386f4d0371b13018479a7a17979ee5e4331818f02fb6a753b410fe5ac0fb",
+      "interval_min": 8.0,
+      "n_rows_length": 249,
+      "n_rows_gfp": 249,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 249
+    },
+    {
+      "dir": "20200201_2pal_Gly_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gly",
+      "date": "20200201",
+      "sha_length": "844024f0357b4eb5c2eb9be9212c7df0f372a4c0628d609653d41c1076453fe4",
+      "sha_gfp": "2fee2a99bd6739c03becc8a5be49008881b9860b7ab740331c402803ae51f42f",
+      "interval_min": 8.0,
+      "n_rows_length": 92,
+      "n_rows_gfp": 92,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 92
+    },
+    {
+      "dir": "20200212_2pal_Gly_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gly",
+      "date": "20200212",
+      "sha_length": "a870a881f03115a17655b8baf20657dc37196dd35f33efee7c4d17d186f54a35",
+      "sha_gfp": "0381f19b249abbeb4ce76d0871be669514eceb56a772ad6af4b8fe3d6288943e",
+      "interval_min": 8.0,
+      "n_rows_length": 63,
+      "n_rows_gfp": 63,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 63
+    },
+    {
+      "dir": "20200221_2pal_Gly_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gly",
+      "date": "20200221",
+      "sha_length": "67e2fce5ad2da88e87cf8e913094e6c50407f8fc1ebd7ac05ca47b9187f257c0",
+      "sha_gfp": "def5e65c080cdfc477bd50d9b13576030c3dc09a57faa4d560744bb0bdc70b43",
+      "interval_min": 12.0,
+      "n_rows_length": 448,
+      "n_rows_gfp": 448,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 448
+    },
+    {
+      "dir": "20200314_2pal_Glu_Analysis_tables",
+      "strain": "2pal",
+      "media": "Glu",
+      "date": "20200314",
+      "sha_length": "c62bf2f17c59be226c53b0473e71547a7e4305e50b6becf8f0831ade619a37ed",
+      "sha_gfp": "06263a89cd360086ce5d4e96203c842e70f5c8ac7aca4123b3b99ce9623dcce6",
+      "interval_min": 8.0,
+      "n_rows_length": 284,
+      "n_rows_gfp": 284,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 284
+    },
+    {
+      "dir": "20200321_2pal_Gluaa_Analysis_tables",
+      "strain": "2pal",
+      "media": "Gluaa",
+      "date": "20200321",
+      "sha_length": "8b1b7bd331c6fec743733571eb9ab49e94016cf375dd475e9e23509de91985cc",
+      "sha_gfp": "a164f89209d00aba239e9e738f377028d20a3f034cb022523be9b6e746b9a97b",
+      "interval_min": 5.0,
+      "n_rows_length": 160,
+      "n_rows_gfp": 160,
+      "skipped_len_mismatch": 0,
+      "skipped_short": 0,
+      "kept": 160
+    }
+  ],
+  "primary_2pal_thr5": {
+    "Gly": {
+      "alpha": 0.014530733776563193,
+      "events": 190,
+      "exposure_h": 13075.73333333334,
+      "n_repeats": 3,
+      "per_repeat": [
+        {
+          "repeat": "20200201_2pal_Gly_Analysis_tables",
+          "events": 21,
+          "exposure_h": 1807.600000000002,
+          "alpha": 0.011617614516485936
+        },
+        {
+          "repeat": "20200212_2pal_Gly_Analysis_tables",
+          "events": 16,
+          "exposure_h": 1431.7333333333333,
+          "alpha": 0.011175265412553549
+        },
+        {
+          "repeat": "20200221_2pal_Gly_Analysis_tables",
+          "events": 153,
+          "exposure_h": 9836.400000000005,
+          "alpha": 0.015554471147980961
+        }
+      ]
+    },
+    "Glu": {
+      "alpha": 0.020871985157699408,
+      "events": 285,
+      "exposure_h": 13654.66666666669,
+      "n_repeats": 3,
+      "per_repeat": [
+        {
+          "repeat": "20191020_2pal_Glu_Analysis_tables",
+          "events": 98,
+          "exposure_h": 6091.733333333335,
+          "alpha": 0.016087375240763434
+        },
+        {
+          "repeat": "20191111_2pal_Glu_Analysis_tables",
+          "events": 114,
+          "exposure_h": 4202.400000000012,
+          "alpha": 0.027127355796687527
+        },
+        {
+          "repeat": "20200314_2pal_Glu_Analysis_tables",
+          "events": 73,
+          "exposure_h": 3360.533333333341,
+          "alpha": 0.021722742421837755
+        }
+      ]
+    },
+    "Gluaa": {
+      "alpha": 0.030012629076591676,
+      "events": 202,
+      "exposure_h": 6730.499999999991,
+      "n_repeats": 3,
+      "per_repeat": [
+        {
+          "repeat": "20190818_2pal_Gluaa_Analysis_tables",
+          "events": 46,
+          "exposure_h": 1628.0000000000005,
+          "alpha": 0.028255528255528246
+        },
+        {
+          "repeat": "20190828_2pal_Gluaa_Analysis_tables",
+          "events": 93,
+          "exposure_h": 3338.333333333324,
+          "alpha": 0.02785821268097861
+        },
+        {
+          "repeat": "20200321_2pal_Gluaa_Analysis_tables",
+          "events": 63,
+          "exposure_h": 1764.166666666666,
+          "alpha": 0.03571091166745396
+        }
+      ]
+    }
+  },
+  "bootstrap": {
+    "Gly": {
+      "alpha_ci95": [
+        0.011175265412553549,
+        0.015554471147980961
+      ]
+    },
+    "Glu": {
+      "alpha_ci95": [
+        0.016087375240763434,
+        0.027127355796687527
+      ]
+    },
+    "Gluaa": {
+      "alpha_ci95": [
+        0.027858212680978614,
+        0.03571091166745396
+      ]
+    },
+    "diff_Gluaa_minus_Gly_ci95": [
+      0.012678714725586916,
+      0.022010591873317675
+    ],
+    "diff_Gluaa_minus_Glu_ci95": [
+      0.00235246464519738,
+      0.016051323838718913
+    ],
+    "diff_Glu_minus_Gly_ci95": [
+      0.0017512416672531977,
+      0.014237190758802431
+    ]
+  },
+  "criterion_ordering_Gluaa_gt_Glu_gt_Gly": true,
+  "criterion_ci_separation_Gluaa_over_Gly": true,
+  "reproduction_pass": true,
+  "sweep_secondary_2pal": {
+    "10.0": {
+      "Gly": 0.009196987986434445,
+      "Glu": 0.01175253854832642,
+      "Gluaa": 0.020291345329905768
+    },
+    "15.0": {
+      "Gly": 0.004910653389714908,
+      "Glu": 0.005848845488760037,
+      "Gluaa": 0.01385771870574139
+    },
+    "20.0": {
+      "Gly": 0.0023259213971477555,
+      "Glu": 0.003476101800124142,
+      "Gluaa": 0.009251924843952998
+    }
+  },
+  "wt_control_thr5": {
+    "Gly": {
+      "alpha": 0.0020700847906730195,
+      "events": 25,
+      "exposure_h": 12076.800000000037
+    },
+    "Glu": {
+      "alpha": 0.0015454358128992377,
+      "events": 3,
+      "exposure_h": 1941.1999999999998
+    },
+    "Gluaa": {
+      "alpha": 0.0021572064176890926,
+      "events": 12,
+      "exposure_h": 5562.75
+    }
+  },
+  "config": {
+    "boot_n": 10000,
+    "boot_seed": 20261231,
+    "primary_thr": 5.0,
+    "sweep": [
+      10.0,
+      15.0,
+      20.0
+    ],
+    "min_frames": 10,
+    "excluded_repeats": [
+      "Gly_20191222",
+      "Gluaa_20191101"
+    ]
+  },
+  "script_sha256": "035d60086f2a284c1fbd4fd5182c676fb03dfaf5817ab0d45686898d36ac36c0"
+}

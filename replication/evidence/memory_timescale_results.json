@@ -1,0 +1,382 @@
+{
+  "config": {
+    "T": 2000,
+    "burn": 100,
+    "episodes": 200,
+    "q_hidden": 0.75,
+    "alpha": 0.1,
+    "upkeep": 0.02,
+    "D_grid": [
+      2,
+      5,
+      10,
+      25,
+      50,
+      100,
+      250,
+      1000
+    ],
+    "master_seed": 20261216
+  },
+  "cells": {
+    "hid_D2": {
+      "fixed": {
+        "net_benefit": -0.17972894736840825,
+        "net_benefit_ci95": [
+          -0.18131095303199668,
+          -0.17814694170481982
+        ],
+        "gross_benefit": -0.15972894736842105,
+        "mean_net_score": 0.5713631578947497
+      },
+      "switchable": {
+        "net_benefit": -0.0029189473684208367,
+        "net_benefit_ci95": [
+          -0.003644572600375345,
+          -0.0021933221364663284
+        ],
+        "gross_benefit": -0.0025921052631578943,
+        "mean_net_score": 0.7481731578947372
+      },
+      "reactive_mean_net": 0.751092105263158,
+      "switchable_active_fraction": 0.016342105263157894
+    },
+    "hid_D5": {
+      "fixed": {
+        "net_benefit": -0.11243421052630245,
+        "net_benefit_ci95": [
+          -0.11478932645242745,
+          -0.11007909460017745
+        ],
+        "gross_benefit": -0.09243421052631579,
+        "mean_net_score": 0.6369394736842239
+      },
+      "switchable": {
+        "net_benefit": -0.002665999999999753,
+        "net_benefit_ci95": [
+          -0.003242961444101464,
+          -0.0020890385558980425
+        ],
+        "gross_benefit": -0.002239473684210529,
+        "mean_net_score": 0.7467076842105266
+      },
+      "reactive_mean_net": 0.7493736842105263,
+      "switchable_active_fraction": 0.021326315789473683
+    },
+    "hid_D10": {
+      "fixed": {
+        "net_benefit": -0.04232894736840723,
+        "net_benefit_ci95": [
+          -0.044583746269614234,
+          -0.04007414846720022
+        ],
+        "gross_benefit": -0.022328947368421056,
+        "mean_net_score": 0.7062631578947507
+      },
+      "switchable": {
+        "net_benefit": -0.0042079999999989496,
+        "net_benefit_ci95": [
+          -0.005081922541611639,
+          -0.00333407745838626
+        ],
+        "gross_benefit": -0.002628947368421054,
+        "mean_net_score": 0.7443841052631589
+      },
+      "reactive_mean_net": 0.7485921052631579,
+      "switchable_active_fraction": 0.07895263157894737
+    },
+    "hid_D25": {
+      "fixed": {
+        "net_benefit": 0.05372631578948803,
+        "net_benefit_ci95": [
+          0.05088550274027993,
+          0.05656712883869613
+        ],
+        "gross_benefit": 0.07372631578947368,
+        "mean_net_score": 0.8047368421052775
+      },
+      "switchable": {
+        "net_benefit": 0.014837947368424925,
+        "net_benefit_ci95": [
+          0.013113438102585914,
+          0.016562456634263936
+        ],
+        "gross_benefit": 0.020628947368421052,
+        "mean_net_score": 0.7658484736842144
+      },
+      "reactive_mean_net": 0.7510105263157896,
+      "switchable_active_fraction": 0.28955000000000003
+    },
+    "hid_D50": {
+      "fixed": {
+        "net_benefit": 0.11692894736843568,
+        "net_benefit_ci95": [
+          0.11434832329619354,
+          0.11950957144067781
+        ],
+        "gross_benefit": 0.13692894736842104,
+        "mean_net_score": 0.8672631578947515
+      },
+      "switchable": {
+        "net_benefit": 0.05665852631579638,
+        "net_benefit_ci95": [
+          0.053761131113001355,
+          0.05955592151859141
+        ],
+        "gross_benefit": 0.0662921052631579,
+        "mean_net_score": 0.8069927368421123
+      },
+      "reactive_mean_net": 0.7503342105263158,
+      "switchable_active_fraction": 0.4816789473684211
+    },
+    "hid_D100": {
+      "fixed": {
+        "net_benefit": 0.16145526315790953,
+        "net_benefit_ci95": [
+          0.159254174274855,
+          0.16365635204096407
+        ],
+        "gross_benefit": 0.1814552631578947,
+        "mean_net_score": 0.9116578947368569
+      },
+      "switchable": {
+        "net_benefit": 0.10225052631579871,
+        "net_benefit_ci95": [
+          0.09880485975875969,
+          0.10569619287283774
+        ],
+        "gross_benefit": 0.1149657894736842,
+        "mean_net_score": 0.8524531578947461
+      },
+      "reactive_mean_net": 0.7502026315789473,
+      "switchable_active_fraction": 0.6357631578947368
+    },
+    "hid_D250": {
+      "fixed": {
+        "net_benefit": 0.19381578947369912,
+        "net_benefit_ci95": [
+          0.1918953712764247,
+          0.19573620767097355
+        ],
+        "gross_benefit": 0.2138157894736842,
+        "mean_net_score": 0.9439552631579096
+      },
+      "switchable": {
+        "net_benefit": 0.1396900526315895,
+        "net_benefit_ci95": [
+          0.1362122728647777,
+          0.14316783239840133
+        ],
+        "gross_benefit": 0.1540842105263158,
+        "mean_net_score": 0.8898295263158
+      },
+      "reactive_mean_net": 0.7501394736842105,
+      "switchable_active_fraction": 0.719707894736842
+    },
+    "hid_D1000": {
+      "fixed": {
+        "net_benefit": 0.21325789473685705,
+        "net_benefit_ci95": [
+          0.2118199667727673,
+          0.2146958227009468
+        ],
+        "gross_benefit": 0.2332578947368421,
+        "mean_net_score": 0.9625947368421203
+      },
+      "switchable": {
+        "net_benefit": 0.16293221052632714,
+        "net_benefit_ci95": [
+          0.15981192671657676,
+          0.16605249433607752
+        ],
+        "gross_benefit": 0.17821315789473682,
+        "mean_net_score": 0.9122690526315903
+      },
+      "reactive_mean_net": 0.7493368421052631,
+      "switchable_active_fraction": 0.7640473684210527
+    },
+    "obs_D2": {
+      "fixed": {
+        "net_benefit": -0.3385342105263022,
+        "net_benefit_ci95": [
+          -0.33925416045701057,
+          -0.3378142605955939
+        ],
+        "gross_benefit": -0.3185342105263158,
+        "mean_net_score": 0.6614657894736977
+      },
+      "switchable": {
+        "net_benefit": -0.005093578947368255,
+        "net_benefit_ci95": [
+          -0.0062528149792586635,
+          -0.003934342915477846
+        ],
+        "gross_benefit": -0.004799999999999996,
+        "mean_net_score": 0.9949064210526317
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.014678947368421054
+    },
+    "obs_D5": {
+      "fixed": {
+        "net_benefit": -0.30269210526314416,
+        "net_benefit_ci95": [
+          -0.3036463505343902,
+          -0.3017378599918981
+        ],
+        "gross_benefit": -0.2826921052631579,
+        "mean_net_score": 0.697307894736856
+      },
+      "switchable": {
+        "net_benefit": -0.08618331578946961,
+        "net_benefit_ci95": [
+          -0.09028563059010565,
+          -0.08208100098883357
+        ],
+        "gross_benefit": -0.08059473684210527,
+        "mean_net_score": 0.9138166842105303
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.27942894736842105
+    },
+    "obs_D10": {
+      "fixed": {
+        "net_benefit": -0.24830263157893329,
+        "net_benefit_ci95": [
+          -0.24961906311706927,
+          -0.2469862000407973
+        ],
+        "gross_benefit": -0.22830263157894737,
+        "mean_net_score": 0.7516973684210667
+      },
+      "switchable": {
+        "net_benefit": -0.20141242105262003,
+        "net_benefit_ci95": [
+          -0.20411145810319498,
+          -0.19871338400204508
+        ],
+        "gross_benefit": -0.18525,
+        "mean_net_score": 0.7985875789473801
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.8081210526315789
+    },
+    "obs_D25": {
+      "fixed": {
+        "net_benefit": -0.1650657894736697,
+        "net_benefit_ci95": [
+          -0.16669876660832408,
+          -0.16343281233901533
+        ],
+        "gross_benefit": -0.1450657894736842,
+        "mean_net_score": 0.8349342105263302
+      },
+      "switchable": {
+        "net_benefit": -0.16219015789472255,
+        "net_benefit_ci95": [
+          -0.1637861626445683,
+          -0.1605941531448768
+        ],
+        "gross_benefit": -0.1425236842105263,
+        "mean_net_score": 0.8378098421052775
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.9833236842105264
+    },
+    "obs_D50": {
+      "fixed": {
+        "net_benefit": -0.10934736842103794,
+        "net_benefit_ci95": [
+          -0.11101128978715347,
+          -0.10768344705492242
+        ],
+        "gross_benefit": -0.08934736842105263,
+        "mean_net_score": 0.8906526315789621
+      },
+      "switchable": {
+        "net_benefit": -0.10920636842103797,
+        "net_benefit_ci95": [
+          -0.11086534740318546,
+          -0.10754738943889047
+        ],
+        "gross_benefit": -0.08923421052631579,
+        "mean_net_score": 0.8907936315789621
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.9986078947368421
+    },
+    "obs_D100": {
+      "fixed": {
+        "net_benefit": -0.07189736842103778,
+        "net_benefit_ci95": [
+          -0.07351583077135797,
+          -0.07027890607071759
+        ],
+        "gross_benefit": -0.051897368421052636,
+        "mean_net_score": 0.9281026315789621
+      },
+      "switchable": {
+        "net_benefit": -0.07189073684209041,
+        "net_benefit_ci95": [
+          -0.07350856871784492,
+          -0.0702729049663359
+        ],
+        "gross_benefit": -0.0518921052631579,
+        "mean_net_score": 0.9281092631579096
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 0.9999315789473684
+    },
+    "obs_D250": {
+      "fixed": {
+        "net_benefit": -0.0422026315789324,
+        "net_benefit_ci95": [
+          -0.043152999466637525,
+          -0.041252263691227274
+        ],
+        "gross_benefit": -0.02220263157894737,
+        "mean_net_score": 0.9577973684210676
+      },
+      "switchable": {
+        "net_benefit": -0.0422026315789324,
+        "net_benefit_ci95": [
+          -0.043152999466637525,
+          -0.041252263691227274
+        ],
+        "gross_benefit": -0.02220263157894737,
+        "mean_net_score": 0.9577973684210676
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 1.0
+    },
+    "obs_D1000": {
+      "fixed": {
+        "net_benefit": -0.02573684210524811,
+        "net_benefit_ci95": [
+          -0.0263230883612454,
+          -0.025150595849250824
+        ],
+        "gross_benefit": -0.005736842105263154,
+        "mean_net_score": 0.9742631578947518
+      },
+      "switchable": {
+        "net_benefit": -0.02573684210524811,
+        "net_benefit_ci95": [
+          -0.0263230883612454,
+          -0.025150595849250824
+        ],
+        "gross_benefit": -0.005736842105263154,
+        "mean_net_score": 0.9742631578947518
+      },
+      "reactive_mean_net": 1.0,
+      "switchable_active_fraction": 1.0
+    }
+  },
+  "criteria": {
+    "C1_middle_benefit": true,
+    "C2_stale_left_tail": true,
+    "C3_observable_redundancy": true,
+    "C4_switchable_gt_fixed_D2": true,
+    "inverted_U_verdict": true
+  }
+}

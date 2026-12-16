@@ -1,0 +1,75 @@
+# Batch-12 data follow-ups F10 (citrate permutation) + F11 (antimutator freq).
+# Registration: formula repo PREREGISTRATION_BATCH12.md
+name: Batch12 data studies (one-shot)
+
+on:
+  workflow_dispatch:
+    inputs:
+      study:
+        description: Study to run
+        required: true
+        type: choice
+        options: [F10, F11]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-batch12-data-${{ inputs.study }}
+  cancel-in-progress: false
+
+jobs:
+  data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout Barrick lab genomes at pinned commit (F11 only needs it; harmless for F10)
+        uses: actions/checkout@v4
+        with:
+          repository: barricklab/LTEE-Ecoli
+          ref: 2307710381e66f9ee9b651bb850fdb15b2002a53
+          path: genomes
+      - name: Checkout Good lab metagenomic data at pinned commit (F11 only)
+        if: inputs.study == 'F11'
+        uses: actions/checkout@v4
+        with:
+          repository: benjaminhgood/LTEE-metagenomic
+          ref: 6eec13381ccdeaa89c7651a8196c7adb6a970d4a
+          path: goodgenomes
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_citrate_permutation.py scripts/ltee_citrate_potentiation.py scripts/ltee_antimutator_freq.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+          git -C genomes rev-parse HEAD | tee evidence/genomes_commit.txt
+          if [ "${{ inputs.study }}" = "F11" ]; then git -C goodgenomes rev-parse HEAD | tee evidence/goodgenomes_commit.txt; fi
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.study }}" = "F10" ]; then python3 scripts/ltee_citrate_permutation.py --self-test evidence/selftest.json; else python3 scripts/ltee_antimutator_freq.py --self-test evidence/selftest.json; fi
+      - name: Run study ${{ inputs.study }} ONCE
+        run: |
+          set -euo pipefail
+          if [ "${{ inputs.study }}" = "F10" ]; then python3 scripts/ltee_citrate_permutation.py evidence/batch12_F10_results.json 2>&1 | tee evidence/batch12_F10.log; else python3 scripts/ltee_antimutator_freq.py goodgenomes genomes evidence/batch12_F11_results.json 2>&1 | tee evidence/batch12_F11.log; fi
+          {
+            echo "## Batch12 study ${{ inputs.study }} (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json,glob
+          p=glob.glob('evidence/batch12_${{ inputs.study }}_results.json')[0]
+          d=json.load(open(p))
+          print('verdict:', d.get('verdict'), 'criteria:', d.get('criteria'))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: batch12-data-${{ inputs.study }}-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

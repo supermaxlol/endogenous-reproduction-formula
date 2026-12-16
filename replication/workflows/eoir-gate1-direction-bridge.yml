@@ -1,0 +1,81 @@
+# Gate 1 direction Tier-B BRIDGE (counts only -- no direction outcome).
+# Registration: formula repo REAL_MEASUREMENT_GATE1_DIRECTION_BRIDGE.md
+name: EOIR direction Tier-B bridge (counts only)
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "November 2026 EOIR archive URL"
+        required: true
+        default: "https://fileshare.eoir.justice.gov/EOIR%20Case%20Data%202026-1201.zip"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-direction-bridge
+  cancel-in-progress: false
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Download November archive (US runner) + verify pin
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 \
+            -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36" \
+            -o work/nov.zip "$URL"
+          ls -lh work/nov.zip
+          sha256sum work/nov.zip | tee evidence/nov_archive_sha256.txt
+          stat -c%s work/nov.zip | tee evidence/nov_archive_bytes.txt
+          grep -q "^e584ba1f1c4338c7d957256132ca94b04e41ef1196fb652b5b003c7011697f6a" evidence/nov_archive_sha256.txt
+          grep -qx "4641362849" evidence/nov_archive_bytes.txt
+      - name: Record script hash
+        run: |
+          set -euo pipefail
+          sha256sum scripts/gate1_direction_bridge.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_direction_bridge.py --self-test evidence/selftest.json
+      - name: Bridge counts (no direction outcome)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_direction_bridge.py work/nov.zip \
+            evidence/direction_bridge_counts.json 2>&1 | tee evidence/bridge.log
+          {
+            echo "## Gate 1 direction Tier-B bridge (counts only)"
+            echo '```'
+            cat evidence/nov_archive_sha256.txt evidence/nov_archive_bytes.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/direction_bridge_counts.json'))
+          print('members', d['member_count'], 'top', d.get('top_level_folders'))
+          print('cohort proceedings 2023:', d['n_cohort_proceedings_2023_adv_fav'])
+          for k,v in d['tierb_2023_counts'].items(): print(k,v)
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: direction-bridge-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

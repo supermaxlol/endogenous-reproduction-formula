@@ -1,0 +1,256 @@
+{
+  "cohort_proceedings": 651404,
+  "n_train_proceedings": 325277,
+  "n_holdout_proceedings": 326127,
+  "n_missing_judge_label": 94,
+  "n_judges_train": 917,
+  "extremity_shrunk_mean": 0.006253800196674692,
+  "extremity_shrunk_sd": 0.06269284199231225,
+  "libraries": {
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0"
+  },
+  "arms": {
+    "respondent": {
+      "n_filed_cohort": 73562,
+      "by_year": {
+        "2020": {
+          "n_filed": 26136,
+          "n_decided_snapshot": 14868,
+          "n_within3_decided": 6600,
+          "n_not_decided_by_3y": 19536
+        },
+        "2021": {
+          "n_filed": 15948,
+          "n_decided_snapshot": 8100,
+          "n_within3_decided": 4100,
+          "n_not_decided_by_3y": 11848
+        },
+        "2022": {
+          "n_filed": 31478,
+          "n_decided_snapshot": 17049,
+          "n_within3_decided": 14528,
+          "n_not_decided_by_3y": 16950
+        }
+      },
+      "n_primaryC_decided_within3y": 25228,
+      "n_bcr_primaryC": 5,
+      "n_sensA_decided_snapshot": 40017,
+      "n_bcr_sensA": 16,
+      "primaryC": {
+        "improvement": -5.394076514856721e-05,
+        "se": 6.946531840932011e-05,
+        "z": -0.7765136097228342,
+        "p_one_sided": 0.7812771059084875,
+        "n_holdout": 12728,
+        "mean_logloss_simpler": 0.29062725585894084,
+        "mean_logloss_fuller": 0.2906811966240894,
+        "n_judge_clusters_holdout": 664,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 3266,
+            "mean_diff": 4.232203081868019e-05
+          },
+          "2021": {
+            "n_holdout": 2121,
+            "mean_diff": -4.709306528758519e-05
+          },
+          "2022": {
+            "n_holdout": 7341,
+            "mean_diff": -9.87464132938026e-05
+          }
+        },
+        "p_holm": 0.7812771059084875
+      },
+      "sensitivityA_decided_only": {
+        "improvement": -1.9533382319236522e-05,
+        "se": 5.139822326791412e-05,
+        "z": -0.38004003012747023,
+        "p_one_sided": 0.6480421496482603,
+        "n_holdout": 20085,
+        "mean_logloss_simpler": 0.2719827126395189,
+        "mean_logloss_fuller": 0.27200224602183815,
+        "n_judge_clusters_holdout": 714,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 7396,
+            "mean_diff": 8.347717132127736e-05
+          },
+          "2021": {
+            "n_holdout": 4104,
+            "mean_diff": -8.418262761467509e-05
+          },
+          "2022": {
+            "n_holdout": 8585,
+            "mean_diff": -7.73721187237515e-05
+          }
+        },
+        "p_holm": 0.9427658176021618
+      },
+      "sensitivityA_ipw_point": {
+        "improvement": 1.7533820619936234e-05,
+        "se": 3.5475404638653694e-05,
+        "z": 0.49425287177222316,
+        "p_one_sided": 0.31056380206156337,
+        "n_holdout": 20085,
+        "mean_logloss_simpler": 0.25375622278236276,
+        "mean_logloss_fuller": 0.25373868896174284,
+        "n_judge_clusters_holdout": 714,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 7396,
+            "mean_diff": -3.416521343987073e-05
+          },
+          "2021": {
+            "n_holdout": 4104,
+            "mean_diff": 4.59755859033125e-05
+          },
+          "2022": {
+            "n_holdout": 8585,
+            "mean_diff": 4.6661549235260895e-05
+          }
+        },
+        "propensity_min_train": 0.05,
+        "propensity_max_train": 0.99
+      },
+      "permutationC": {
+        "n": 200,
+        "p95": 0.0001073891339810794,
+        "median": -9.20440807586203e-06,
+        "max": 0.0002420507527497411
+      },
+      "permutationA": {
+        "n": 200,
+        "p95": 6.913101670714985e-05,
+        "median": -2.7291749323848183e-06,
+        "max": 0.00011909746047690685
+      }
+    },
+    "government": {
+      "n_filed_cohort": 3344,
+      "by_year": {
+        "2020": {
+          "n_filed": 1531,
+          "n_decided_snapshot": 1385,
+          "n_within3_decided": 1297,
+          "n_not_decided_by_3y": 234
+        },
+        "2021": {
+          "n_filed": 935,
+          "n_decided_snapshot": 708,
+          "n_within3_decided": 533,
+          "n_not_decided_by_3y": 402
+        },
+        "2022": {
+          "n_filed": 878,
+          "n_decided_snapshot": 633,
+          "n_within3_decided": 534,
+          "n_not_decided_by_3y": 344
+        }
+      },
+      "n_primaryC_decided_within3y": 2364,
+      "n_bcr_primaryC": 10,
+      "n_sensA_decided_snapshot": 2726,
+      "n_bcr_sensA": 14,
+      "primaryC": {
+        "improvement": 0.00541709194311291,
+        "se": 0.009914566395928612,
+        "z": 0.5463770907154774,
+        "p_one_sided": 0.29240337722279525,
+        "n_holdout": 1229,
+        "mean_logloss_simpler": 0.4594630546709138,
+        "mean_logloss_fuller": 0.4540459627278009,
+        "n_judge_clusters_holdout": 250,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 654,
+            "mean_diff": -0.0023428014047521023
+          },
+          "2021": {
+            "n_holdout": 290,
+            "mean_diff": 0.011241311547563007
+          },
+          "2022": {
+            "n_holdout": 285,
+            "mean_diff": 0.017297606203510067
+          }
+        },
+        "p_holm": 0.5848067544455905
+      },
+      "sensitivityA_decided_only": {
+        "improvement": 0.0005555600667877402,
+        "se": 0.0077382479468557095,
+        "z": 0.0717940379531883,
+        "p_one_sided": 0.4713829088010809,
+        "n_holdout": 1413,
+        "mean_logloss_simpler": 0.45580486213744476,
+        "mean_logloss_fuller": 0.455249302070657,
+        "n_judge_clusters_holdout": 280,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 696,
+            "mean_diff": -0.0056904262419499255
+          },
+          "2021": {
+            "n_holdout": 383,
+            "mean_diff": 0.004100115862715432
+          },
+          "2022": {
+            "n_holdout": 334,
+            "mean_diff": 0.009506582824395846
+          }
+        },
+        "p_holm": 0.9427658176021618
+      },
+      "sensitivityA_ipw_point": {
+        "improvement": 0.002416728203443442,
+        "se": 0.008187279721303401,
+        "z": 0.29518085196907173,
+        "p_one_sided": 0.3839278642828899,
+        "n_holdout": 1413,
+        "mean_logloss_simpler": 0.49575824699318616,
+        "mean_logloss_fuller": 0.49334151878974275,
+        "n_judge_clusters_holdout": 280,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 696,
+            "mean_diff": -0.0034054747749855336
+          },
+          "2021": {
+            "n_holdout": 383,
+            "mean_diff": 0.00829550724730734
+          },
+          "2022": {
+            "n_holdout": 334,
+            "mean_diff": 0.004966062741496874
+          }
+        },
+        "propensity_min_train": 0.06500621220899244,
+        "propensity_max_train": 0.99
+      },
+      "permutationC": {
+        "n": 200,
+        "p95": 0.0006838896861215888,
+        "median": -7.13869402278309e-05,
+        "max": 0.0032851808089680505
+      },
+      "permutationA": {
+        "n": 200,
+        "p95": 0.0006070871550205826,
+        "median": -5.285208887325682e-05,
+        "max": 0.003262708146934931
+      }
+    }
+  },
+  "support_primaryC": false,
+  "falsified_in_domain_primaryC": true,
+  "support": false,
+  "falsified_in_domain": true,
+  "note": "PRIMARY = C (uniform <=3y follow-up); A decided-only/IPW are pre-declared sensitivities with no verdict drawn from them. Extremity is a labelled proxy; remand/sustain/BCR is correction of process, not final relief.",
+  "load_info": {
+    "n_dup_proceeding_ids_in_cohort_scan": 0,
+    "n_cases_with_alien_court_e28": 425067
+  },
+  "n_perm": 200,
+  "script_sha256": "94486a49f198c0bf0035da6155def93bf0757296f816f9b479243c6ea8acd61a"
+}

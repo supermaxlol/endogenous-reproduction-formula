@@ -1,0 +1,56 @@
+# Dump small lookup members from the September archive (coding reference only).
+name: EOIR Gate 1 lookups
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lookups:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Download September archive and verify hash
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 -o work/sept.zip \
+            "https://huggingface.co/datasets/Nason/eoir-database/resolve/main/source-archive-2026-10-01.zip"
+          ACTUAL=$(sha256sum work/sept.zip | cut -d' ' -f1)
+          echo "$ACTUAL"
+          test "$ACTUAL" = "a1d0394d31a6b810b81ae91a676adef5d6839ead7ca33c8e3ee38653687a7d2f"
+      - name: Dump lookup members
+        run: |
+          set -euo pipefail
+          python3 - <<'PY' | tee evidence/lookups.txt
+          import zipfile
+          wanted = [
+              "tblLookupFiledBy.csv", "tblLookupCustodyStatus.csv",
+              "tblLookupBIADecision.csv", "tblLookupCourtDecision.csv",
+              "tbllookupAppealType.csv", "tbllookupCategory.csv",
+              "tblDecCode.csv", "tblResponsibleParty.csv",
+          ]
+          with zipfile.ZipFile("work/sept.zip") as zf:
+              by_base = {i.filename.rsplit("/", 1)[-1]: i.filename for i in zf.infolist()}
+              for base in wanted:
+                  full = by_base.get(base)
+                  print(f"===== {base} ({full}) =====")
+                  if not full:
+                      print("NOT FOUND"); continue
+                  print(zf.read(full).decode("utf-8", "replace"))
+          PY
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-lookups-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

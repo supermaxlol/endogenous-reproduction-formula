@@ -1,0 +1,79 @@
+{
+  "ev8": {
+    "n_samples": 30,
+    "within_class_pairs": [
+      {
+        "samples": [
+          "Lib-02",
+          "Lib-03"
+        ],
+        "class": "High osmolarity",
+        "L1": 0.271850297888,
+        "percentile_among_all_pairs": 0.08735632183908046
+      },
+      {
+        "samples": [
+          "Lib-02",
+          "Lib-04"
+        ],
+        "class": "High osmolarity",
+        "L1": 0.29672010465879,
+        "percentile_among_all_pairs": 0.10574712643678161
+      },
+      {
+        "samples": [
+          "Lib-03",
+          "Lib-04"
+        ],
+        "class": "High osmolarity",
+        "L1": 0.17177367931881,
+        "percentile_among_all_pairs": 0.011494252873563218
+      },
+      {
+        "samples": [
+          "Lib-10",
+          "Lib-16"
+        ],
+        "class": "Colony growth",
+        "L1": 0.1992969548598,
+        "percentile_among_all_pairs": 0.01839080459770115
+      }
+    ],
+    "median_all_pairs_L1": 0.50020407498704,
+    "column_sums_minmax": [
+      0.9999999779227,
+      1.0000000169433
+    ],
+    "unmapped_samples": []
+  },
+  "ev9": {
+    "n_samples": 36,
+    "groups": {
+      "A-limitation": {
+        "n_samples": 7,
+        "median_within_L1": 0.268733420505813
+      },
+      "C-limitation": {
+        "n_samples": 15,
+        "median_within_L1": 0.18969277709256
+      },
+      "EQ353 calibration samples": {
+        "n_samples": 7,
+        "median_within_L1": 0.113578966955
+      },
+      "R-limitation": {
+        "n_samples": 7,
+        "median_within_L1": 0.20943500576193
+      }
+    },
+    "mean_within_L1": 0.205824779979475,
+    "median_within_L1": 0.17734079276311449,
+    "median_between_L1": 0.41849823941196496,
+    "permutation_p_within_le_obs": 0.0,
+    "n_permutations": 2000,
+    "column_sums_minmax": [
+      0.9999999741806,
+      1.0000000252108001
+    ]
+  }
+}

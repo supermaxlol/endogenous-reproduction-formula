@@ -1,0 +1,48 @@
+{
+  "study": "F12_adaptive_alpha",
+  "cells": {
+    "D50": {
+      "fixed_benefit": 0.11749473684211986,
+      "adapt_benefit": 0.11313421052633038,
+      "adapt_minus_fixed": -0.004360526315789499,
+      "adapt_minus_fixed_ci95": [
+        -0.005448428795747749,
+        -0.003272623835831248
+      ]
+    },
+    "D100": {
+      "fixed_benefit": 0.16085526315790952,
+      "adapt_benefit": 0.15297368421054106,
+      "adapt_minus_fixed": -0.007881578947368456,
+      "adapt_minus_fixed_ci95": [
+        -0.008696291615991909,
+        -0.007066866278745005
+      ]
+    },
+    "D250": {
+      "fixed_benefit": 0.1940342105263307,
+      "adapt_benefit": 0.18991315789475174,
+      "adapt_minus_fixed": -0.004121052631578966,
+      "adapt_minus_fixed_ci95": [
+        -0.004779319200672811,
+        -0.0034627860624851215
+      ]
+    },
+    "mixed": {
+      "fixed_benefit": 0.040250000000014136,
+      "adapt_benefit": 0.05319736842106689,
+      "adapt_minus_fixed": 0.012947368421052756,
+      "adapt_minus_fixed_ci95": [
+        0.011466467129936807,
+        0.014428269712168705
+      ]
+    }
+  },
+  "criteria": {
+    "D50": false,
+    "D100": false,
+    "D250": false,
+    "mixed": true
+  },
+  "verdict": false
+}

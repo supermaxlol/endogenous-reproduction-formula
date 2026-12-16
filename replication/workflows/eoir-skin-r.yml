@@ -1,0 +1,77 @@
+# Skin-R Tier-R reproduction (Holden 2023 supplement Fig. S2 digitization).
+# Registration: formula repo PREREGISTRATION_RELAXED_GATES.md (S-R + A1).
+name: Skin-R Tier-R (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-skin-r
+  cancel-in-progress: false
+
+jobs:
+  skinr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy / pymupdf
+        run: |
+          python3 -m pip install --quiet numpy pymupdf
+          python3 -c "import numpy, pymupdf; print(numpy.__version__, pymupdf.__version__)"
+      - name: Download Holden supplement (EuropePMC) + verify PDF pin
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -sL --fail --retry 3 -o work/supp.zip "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10197877/supplementaryFiles"
+          sha256sum work/supp.zip | tee evidence/zip_sha256.txt
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('work/supp.zip') as zf:
+              name=[n for n in zf.namelist() if n.endswith('s001.pdf')][0]
+              open('work/mic-169-1296-s001.pdf','wb').write(zf.read(name))
+              print('extracted',name)
+          PY
+          sha256sum work/mic-169-1296-s001.pdf | tee evidence/pdf_sha256.txt
+          grep -q "^53b3b50fadd4c241a981a02ce61e0801e1cea9ca21a0e67be96072c4b21fb8fa" evidence/pdf_sha256.txt
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/skin_tierr.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/skin_tierr.py --self-test evidence/selftest.json
+      - name: Run Skin-R ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/skin_tierr.py work/mic-169-1296-s001.pdf \
+            evidence/skin_r_results.json 2>&1 | tee evidence/skin_r.log
+          {
+            echo "## Skin-R Tier-R (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/pdf_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/skin_r_results.json'))
+          print('criterion_pass:', d.get('criterion_pass'), 'bridge_tolerance_pass:', d.get('bridge_tolerance_pass'))
+          print('tolC_mean_untreated:', d.get('tolC_mean_ratio_untreated'), 'acrB_mean_untreated:', d.get('acrB_mean_ratio_untreated'))
+          print('agreement:', d.get('agreement_absdiff'))
+          print('panel a targets:', d['panel_data'][0].get('targets'))
+          print('panel b (+PABN) targets:', d['panel_data'][1].get('targets') if len(d['panel_data'])>1 else None)
+          print('dashed checks:', [p.get('dashed_value_check') for p in d['panel_data']])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skin-r-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

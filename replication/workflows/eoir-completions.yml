@@ -1,0 +1,81 @@
+# Study 106 completions (descriptive): Mori EV9/EV8 named classes +
+# Granados replicates/nucLocNorm. Frozen scripts; hashes recorded
+# before any run; registration in formula repo
+# REAL_MEASUREMENT_COMPLETIONS_REGISTRATION.md.
+name: EOIR completions (Mori + Granados)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-completions
+  cancel-in-progress: false
+
+jobs:
+  completions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify sources
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence supp
+          curl -L --fail --retry 3 -o work/mori_supp.zip \
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8144880/supplementaryFiles?format=json"
+          unzip -oq work/mori_supp.zip -d supp
+          sha256sum supp/MSB-17-e9536-s012.xlsx supp/MSB-17-e9536-s007.xlsx | tee evidence/mori_hashes.txt
+          grep -q "^15795fc3405735fdfb607d2344d14ca84ac0c3320c89fea0336731874b94b854" evidence/mori_hashes.txt
+          grep -q "^50efbf4a3c7f9c1bb4cb6525053d5f599bd13f1b25b296819315ca5d7d244e74" evidence/mori_hashes.txt
+          curl -L --fail --retry 3 -o work/fig2_expts.json \
+            "https://datashare.ed.ac.uk/server/api/core/bitstreams/32cf23e6-ff7c-4b41-8304-f60afca3f4a6/content"
+          curl -L --fail --retry 3 -o work/fig2_replicates.json \
+            "https://datashare.ed.ac.uk/server/api/core/bitstreams/721ef5f2-b858-4257-8cc8-5eea9a8599bb/content"
+          sha256sum work/fig2_expts.json work/fig2_replicates.json | tee evidence/granados_hashes.txt
+          md5sum work/fig2_replicates.json | tee evidence/granados_replicates_md5.txt
+          grep -q "^5d9f9fa10395b6e90729ecfdfcf75d9dbf86172a71871c59c6263c37d2badcd5" evidence/granados_hashes.txt
+          grep -q "^f6f94871541f018c38689ddb2a98996f" evidence/granados_replicates_md5.txt
+          ls -lh supp/*.xlsx work/*.json | head -n 20
+      - name: Record script hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/mori_spotlight_classes.py scripts/granados_replicates.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-tests (synthetic)
+        run: |
+          set -euo pipefail
+          python3 scripts/mori_spotlight_classes.py --self-test evidence/selftest_mori.json
+          python3 scripts/granados_replicates.py --self-test evidence/selftest_granados.json
+      - name: Run Mori named-class analysis
+        run: |
+          set -euo pipefail
+          python3 scripts/mori_spotlight_classes.py supp evidence/mori_classes_results.json \
+            2>&1 | tee evidence/mori.log
+      - name: Run Granados replicates analysis
+        run: |
+          set -euo pipefail
+          python3 scripts/granados_replicates.py work/fig2_replicates.json work/fig2_expts.json \
+            evidence/granados_replicates_results.json 2>&1 | tee evidence/granados.log
+          {
+            echo "## Completions results (descriptive)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/mori_hashes.txt evidence/granados_hashes.txt
+            python3 -c "
+          import json
+          print('MORI EV9:', json.load(open('evidence/mori_classes_results.json'))['ev9'])
+          print('MORI EV8 pairs:', json.load(open('evidence/mori_classes_results.json'))['ev8']['within_class_pairs'])
+          print('GRANADOS:', json.load(open('evidence/granados_replicates_results.json')))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: completions-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

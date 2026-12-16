@@ -186,6 +186,55 @@ controls beside primaries; bridges are not benefits.
   reread-at-every-compaction instruction, also wired into
   `~/CLAUDE.md` and the five-organ README).
 
+## T11 — Decisive prospective win: EOIR post-remand confirmatory — DRAFT CODING NOW, RUN ON NEXT EDITION
+
+- **Status:** plan set 2026-12-16 (`ADDRESS_ALL_PLAN.md` W1).
+  Coding frozen-draft from successor dictionary sets (decided-only
+  favourable-vs-adverse ≤3y, blank/other censored, respondent
+  primary + government specificity); hash + one-shot run only
+  when the next EOIR edition lands (fileshare 520 on 2026-12-16).
+  Bridge feasibility done (91%/85% linked). No tuning to bridge shares.
+
+## T12 — Join OWRV ↔ economy Lean empires — OPEN (owner-lane rules)
+
+- **Status:** plan set 2026-12-16 (W2). Work in `~/Desktop/cybernetics`
+  (OWRV) first: Nayebi↔OWRV average-case/pathwise bridge theorem
+  candidate; joint Γ + endogenous R + Schlager–Ostrom Ω bundle +
+  kernel nonempty/boundary on integrated state. Port to
+  `closure-1060` only when idle, by owner rules. No theorem claimed yet.
+
+## T13 — Gate data acquisition (Skin first) — PROTOCOL STAGE
+
+- **Status:** plan set 2026-12-16 (W1/W3). Skin prospective protocol
+  design (cheapest); Brake needs lab partner (Moore Dryad is
+  login-walled, no recovery outcome); Watcher subset-retrack
+  feasibility only. Biology lit notes pending at plan writing.
+
+## T14 — Provenance & reproducibility — PACKAGE DONE; HARNESS SEARCH OPEN
+
+- **Status:** public replication package landed 2026-12-16
+  (`replication/`: 37 scripts + 107 evidence files + workflows,
+  secret-scan clean; formula repo previously had 0 code files).
+  Open: Studies 28–100 radCAD harness not located (RC-001 harness
+  packaged separately — different study; recover or withdraw claim);
+  Study 104 code absent (F8 reconstruction disclosure permanent);
+  OWRV counts 2,039 committed vs 3,473 working-copy — build/audit
+  then commit or revert; STAGE_COMPILE_STATUS recount owner-side.
+
+## T15 — Paper A: memory-timescale paper — DRAFT FROM EXISTING ASSETS
+
+- **Status:** plan set 2026-12-16 (W5). Studies 108+112 + Julou/T3.
+  Targets *PLOS Computational Biology* / *eLife* regular article
+  (completed programme cannot be a Registered Report). Needs
+  positioning vs Lambert–Kussell/George/Moens prior art.
+
+## T16 — Paper B: specificity-falsification synthesis — GATED ON T11
+
+- **Status:** plan set 2026-12-16 (W5). EOIR×2/HMDA/SEC/payment/
+  source-switch synthesis for *PLOS Biology* Meta-Research Articles.
+  Conditioned on T14 package (done) + T11 prospective confirmatory.
+  Theory/consciousness material goes in a separate theory paper (T12).
+
 ## Blocked — stop rules in force (reopen only on qualifying data)
 
 - **Brake prediction:** needs gain+delay+adaptation **and**

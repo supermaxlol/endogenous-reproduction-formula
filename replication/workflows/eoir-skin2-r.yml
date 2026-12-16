@@ -1,0 +1,75 @@
+# Skin-R2 Tier-R (Wang-Kan 2021 Fig. S3 Panel A-right digitization).
+# Registration: formula repo PREREGISTRATION_RELAXED_GATES.md (S-R2).
+name: Skin-R2 Tier-R (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-skin2-r
+  cancel-in-progress: false
+
+jobs:
+  skin2r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy / pillow
+        run: |
+          python3 -m pip install --quiet numpy pillow
+          python3 -c "import numpy, PIL; print(numpy.__version__, PIL.__version__)"
+      - name: Download Wang-Kan supplement (EuropePMC) + verify TIF pin
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -sL --fail --retry 5 --retry-all-errors --retry-delay 15 -o work/supp.zip "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8092203/supplementaryFiles"
+          sha256sum work/supp.zip | tee evidence/zip_sha256.txt
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('work/supp.zip') as zf:
+              name=[n for n in zf.namelist() if n.endswith('sf003.tif')][0]
+              open('work/mBio.00109-21-sf003.tif','wb').write(zf.read(name))
+              print('extracted',name)
+          PY
+          sha256sum work/mBio.00109-21-sf003.tif | tee evidence/tif_sha256.txt
+          grep -q "^4bfd9ec7c137d016983d1bfad30866c4098a18255cf7aaa3447fc8b3f71711d0" evidence/tif_sha256.txt
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/skin2_tierr.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/skin2_tierr.py --self-test evidence/selftest.json
+      - name: Run Skin-R2 ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/skin2_tierr.py work/mBio.00109-21-sf003.tif \
+            evidence/skin2_r_results.json 2>&1 | tee evidence/skin2_r.log
+          {
+            echo "## Skin-R2 Tier-R (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/tif_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/skin2_r_results.json'))
+          print('criterion_pass:', d.get('criterion_pass'), 'agreement_pass:', d.get('agreement_pass'))
+          print('delta_acrB_line_fold:', d.get('delta_acrB_line_fold'))
+          print('agreement:', d.get('agreement_absdiff'))
+          print('strains:', d.get('strains'))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: skin2-r-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

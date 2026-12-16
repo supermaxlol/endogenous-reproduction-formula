@@ -1,0 +1,29 @@
+{
+  "replicates_nucLocNorm": {
+    "rep1": {
+      "origin": 49,
+      "n_cells": 211,
+      "median_peak": 14.68424146,
+      "peak_q25": 12.25125293,
+      "peak_q75": 17.32328282,
+      "frac_peak_gt1": 0.990521327014218,
+      "median_pre_origin_value": -0.0001218188187
+    },
+    "rep2": {
+      "origin": 49,
+      "n_cells": 206,
+      "median_peak": 15.07641303,
+      "peak_q25": 11.37032916,
+      "peak_q75": 18.43045107,
+      "frac_peak_gt1": 1.0,
+      "median_pre_origin_value": -0.073239934675
+    }
+  },
+  "expts_derived": {
+    "n_cells_with_peak": 210,
+    "median_peak_derived": 1.6122323635998939,
+    "peak_q25": 1.5097818262581655,
+    "peak_q75": 1.709434038571442,
+    "study106_published_median": 1.612
+  }
+}

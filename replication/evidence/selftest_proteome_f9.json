@@ -1,0 +1,38 @@
+{
+  "self_test": "PASS",
+  "info": {
+    "n_rows_sheet": 402,
+    "n_after_dedupe": 401,
+    "n_duplicate_uniprot_dropped": 1,
+    "n_complete_positive_all22": 400,
+    "dataset_counts_in_analysis_set": {
+      "2": 400
+    },
+    "conditions": [
+      "Glucose",
+      "LB",
+      "Glycerol + AA",
+      "Acetate",
+      "Fumarate",
+      "Glucosamine",
+      "Glycerol",
+      "Pyruvate",
+      "Chemostat \u00b5=0.5",
+      "Chemostat \u00b5=0.35",
+      "Chemostat \u00b5=0.20",
+      "Chemostat \u00b5=0.12",
+      "Stationary phase 1 day",
+      "Stationary phase 3 days",
+      "Osmotic-stress glucose",
+      "42\u00b0C glucose",
+      "pH6 glucose",
+      "Xylose",
+      "Mannose",
+      "Galactose",
+      "Succinate",
+      "Fructose"
+    ],
+    "copies_block_start_col": 7
+  },
+  "synthetic_family_delta": 0.06585549847859905
+}

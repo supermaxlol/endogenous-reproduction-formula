@@ -1,0 +1,57 @@
+# T1 / Study 108: memory payoff vs environmental timescale (one-shot, frozen).
+# Registration: formula repo PREREGISTRATION_MEMORY_TIMESCALE.md
+name: Memory timescale sweep (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory-timescale
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/memory_timescale_sweep.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_timescale_sweep.py --self-test evidence/selftest.json
+      - name: Run timescale sweep ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/memory_timescale_sweep.py \
+            evidence/memory_timescale_results.json 2>&1 | tee evidence/timescale.log
+          {
+            echo "## Study 108 memory timescale sweep (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory_timescale_results.json'))
+          print('criteria:', d['criteria'])
+          for k in sorted(d['cells']):
+              c=d['cells'][k]
+              print(k, 'react=%.4f'%c['reactive_mean_net'], 'fixed=%.4f'%c['fixed']['net_benefit'], 'switch=%.4f'%c['switchable']['net_benefit'], 'sw_active=%.2f'%c['switchable_active_fraction'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-timescale-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

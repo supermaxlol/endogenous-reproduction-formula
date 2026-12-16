@@ -1,0 +1,56 @@
+# Study 111 (T8): mixed-timescale environments (one-shot, frozen).
+# Registration: formula repo PREREGISTRATION_MEMORY_MIXED.md
+name: Memory mixed-timescale sweep (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory-mixed
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/memory_mixed_sweep.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_mixed_sweep.py --self-test evidence/selftest.json
+      - name: Run mixed sweep ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/memory_mixed_sweep.py \
+            evidence/memory_mixed_results.json 2>&1 | tee evidence/mixed.log
+          {
+            echo "## Study 111 mixed sweep (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory_mixed_results.json'))
+          print('criteria:', d['criteria'])
+          for k,c in sorted(d['arms'].items()):
+              print(k, 'react=%.4f'%c['reactive_mean_net'], 'single=%.4f'%c['single']['net_benefit'], 'fixeddual=%.4f'%c['fixeddual']['net_benefit'], 'adapt=%.4f'%c['adaptdual']['net_benefit'], 'w_by_block=', {kk:round(vv,3) for kk,vv in c['mean_w_slow_by_block'].items()})
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-mixed-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

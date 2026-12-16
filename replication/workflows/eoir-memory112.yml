@@ -1,0 +1,61 @@
+# Study 112: exact Bayesian filter vs fixed EMA (Study-108 generator).
+# Registration: formula repo PREREGISTRATION_MEMORY_BAYES.md
+name: Memory Study 112 Bayes (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory112
+  cancel-in-progress: false
+
+jobs:
+  bayes112:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy
+        run: |
+          python3 -m pip install --quiet numpy
+          python3 -c "import numpy; print(numpy.__version__)"
+      - name: Record script hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/memory_bayes112.py scripts/memory_timescale_sweep.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_bayes112.py --self-test evidence/selftest.json
+      - name: Run Study 112 ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/memory_bayes112.py \
+            evidence/memory112_results.json 2>&1 | tee evidence/memory112.log
+          {
+            echo "## Study 112 Bayes filter (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory112_results.json'))
+          print('criteria:', d['criteria'])
+          for k in sorted(d['cells']):
+              c=d['cells'][k]
+              print(k, 'react=%.4f fixed=%.4f bayes=%.4f gap_gross=%+.4f CI=%s' % (c['reactive_mean_net'], c['fixed_mean_net'], c['bayes_mean_net'], c['bayes_fixed_gross']['mean_diff'], [round(x,4) for x in c['bayes_fixed_gross']['ci95']]))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory112-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

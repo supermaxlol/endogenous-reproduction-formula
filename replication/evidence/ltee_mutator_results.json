@@ -1,0 +1,162 @@
+{
+  "populations": {
+    "Ara+1": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 40000,
+      "mutator_genes_hit": [
+        "dnaQ"
+      ],
+      "mutator_ever_2013file": false,
+      "rate_pre": 0.0035941176470588236,
+      "rate_post": 0.002638888888888889,
+      "rate_ratio_post_pre": 0.7342244044371704,
+      "rate_ge40000": 0.002638888888888889
+    },
+    "Ara+2": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": null,
+      "mutator_genes_hit": [],
+      "mutator_ever_2013file": false,
+      "rate_pre_median_split": 0.00425,
+      "rate_post_median_split": 0.001703030303030303,
+      "rate_ratio_post_pre": 0.40071301247771834
+    },
+    "Ara+3": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 5000,
+      "mutator_genes_hit": [
+        "dnaQ",
+        "mutH",
+        "mutM",
+        "mutS",
+        "uvrD"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.0061,
+      "rate_post": 0.038555882352941176,
+      "rate_ratio_post_pre": 6.320636451301832,
+      "rate_ge40000": 0.036555555555555556
+    },
+    "Ara+4": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": null,
+      "mutator_genes_hit": [],
+      "mutator_ever_2013file": false,
+      "rate_pre_median_split": 0.00405,
+      "rate_post_median_split": 0.001612121212121212,
+      "rate_ratio_post_pre": 0.3980546202768425
+    },
+    "Ara+5": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": null,
+      "mutator_genes_hit": [],
+      "mutator_ever_2013file": false,
+      "rate_pre_median_split": 0.0041,
+      "rate_post_median_split": 0.0017727272727272728,
+      "rate_ratio_post_pre": 0.43237250554323725
+    },
+    "Ara+6": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 20000,
+      "mutator_genes_hit": [
+        "dnaQ",
+        "mutL",
+        "mutM",
+        "mutS",
+        "mutY",
+        "uvrD"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.04857142857142857,
+      "rate_post": 0.05581428571428571,
+      "rate_ratio_post_pre": 1.1491176470588236,
+      "rate_ge40000": 0.05115
+    },
+    "Ara-1": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 30000,
+      "mutator_genes_hit": [
+        "mutH",
+        "mutM",
+        "mutY"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.0026,
+      "rate_post": 0.019616666666666668,
+      "rate_ratio_post_pre": 7.544871794871796,
+      "rate_ge40000": 0.02092222222222222
+    },
+    "Ara-2": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 5000,
+      "mutator_genes_hit": [
+        "mutL",
+        "uvrD"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.0037,
+      "rate_post": 0.026979411764705884,
+      "rate_ratio_post_pre": 7.291732909379968,
+      "rate_ge40000": 0.024038888888888887
+    },
+    "Ara-3": {
+      "n_clones": 61,
+      "first_mutator_hit_gen": 36000,
+      "mutator_genes_hit": [
+        "mutL",
+        "mutS",
+        "mutY"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.0024963059539330726,
+      "rate_post": 0.008737804878048781,
+      "rate_ratio_post_pre": 3.5002940502072155,
+      "rate_ge40000": 0.012
+    },
+    "Ara-4": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": 10000,
+      "mutator_genes_hit": [
+        "mutL",
+        "mutM",
+        "uvrD"
+      ],
+      "mutator_ever_2013file": true,
+      "rate_pre": 0.0035,
+      "rate_post": 0.029233333333333333,
+      "rate_ratio_post_pre": 8.352380952380953,
+      "rate_ge40000": 0.027688888888888888
+    },
+    "Ara-5": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": null,
+      "mutator_genes_hit": [],
+      "mutator_ever_2013file": false,
+      "rate_pre_median_split": 0.00375,
+      "rate_post_median_split": 0.002115151515151515,
+      "rate_ratio_post_pre": 0.5640404040404041
+    },
+    "Ara-6": {
+      "n_clones": 22,
+      "first_mutator_hit_gen": null,
+      "mutator_genes_hit": [],
+      "mutator_ever_2013file": false,
+      "rate_pre_median_split": 0.0035,
+      "rate_post_median_split": 0.001978787878787879,
+      "rate_ratio_post_pre": 0.5653679653679654
+    }
+  },
+  "pooled_mutator": {
+    "rate_pre": 0.004762739370334307,
+    "rate_post": 0.02728459273797841,
+    "rate_ratio_post_pre": 5.728760407912736,
+    "n_pre_clones": 127,
+    "n_post_clones": 66
+  },
+  "concordance": {
+    "mutator_ever_yes_pops_with_gene_hit": 6,
+    "n_yes": 6,
+    "nonmutator_pops_with_gene_hit": 1,
+    "n_no": 6
+  }
+}

@@ -1,0 +1,75 @@
+# Study 107 H9: population-level convergence (one-shot, frozen script).
+# Registration amendment: formula repo REAL_MEASUREMENT_LTEE_REGISTRATION.md
+name: LTEE population convergence (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-ltee-pop-convergence
+  cancel-in-progress: false
+
+jobs:
+  popconvergence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checkout Good lab metagenomic data at pinned commit
+        uses: actions/checkout@v4
+        with:
+          repository: benjaminhgood/LTEE-metagenomic
+          ref: 6eec13381ccdeaa89c7651a8196c7adb6a970d4a
+          path: goodgenomes
+      - name: Checkout Barrick lab genomes at pinned commit
+        uses: actions/checkout@v4
+        with:
+          repository: barricklab/LTEE-Ecoli
+          ref: 2307710381e66f9ee9b651bb850fdb15b2002a53
+          path: genomes
+      - name: Install numpy
+        run: python3 -m pip install --quiet numpy
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_population_convergence.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+          git -C goodgenomes rev-parse HEAD | tee evidence/goodgenomes_commit.txt
+          git -C genomes rev-parse HEAD | tee evidence/genomes_commit.txt
+          sha256sum genomes/reference/REL606.csv | tee evidence/reference_sha256.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_population_convergence.py --self-test evidence/selftest.json
+      - name: Run population convergence ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_population_convergence.py goodgenomes genomes \
+            evidence/ltee_pop_convergence_results.json 2>&1 | tee evidence/popconvergence.log
+          {
+            echo "## LTEE H9 population convergence (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/goodgenomes_commit.txt evidence/genomes_commit.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/ltee_pop_convergence_results.json'))
+          for key in ('primary_ge50','secondary_anyrow'):
+              r=d[key]
+              print(key, 'obs=', r['observed_S'], 'null_mean=', round(r['null_mean'],1), 'p95=', r['null_p95'], 'p=', r['empirical_p_ge_obs'], 'gt_p95=', r['observed_gt_null_p95'])
+              print('  counts=', r['per_population_counts'])
+              print('  top=', r['top_shared_genes'][:8])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ltee-pop-convergence-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

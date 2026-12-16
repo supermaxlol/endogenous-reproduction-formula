@@ -1,0 +1,84 @@
+# Gate 1 successor BRIDGE stage only (November archive: hash + counts).
+# No correction outcome, no extremity. See registration proposal in
+# supermaxlol/endogenous-reproduction-formula:
+# REAL_MEASUREMENT_GATE1_SUCCESSOR_PROPOSAL.md (v0.2).
+name: EOIR Gate 1 successor bridge
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "November 2026 EOIR archive URL"
+        required: true
+        default: "https://fileshare.eoir.justice.gov/EOIR%20Case%20Data%202026-1201.zip"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-successor-bridge
+  cancel-in-progress: false
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Download November archive (US runner)
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 \
+            -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36" \
+            -o work/nov.zip "$URL"
+          ls -lh work/nov.zip
+          sha256sum work/nov.zip | tee evidence/nov_archive_sha256.txt
+          stat -c%s work/nov.zip | tee evidence/nov_archive_bytes.txt
+          file work/nov.zip
+          head -c 2 work/nov.zip | od -An -tx1
+      - name: Record script hash
+        run: |
+          set -euo pipefail
+          sha256sum scripts/gate1_successor_bridge.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_successor_bridge.py --self-test evidence/selftest.json
+      - name: Bridge counts (no outcome)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_successor_bridge.py work/nov.zip \
+            evidence/successor_bridge_counts.json 2>&1 | tee evidence/bridge.log
+          {
+            echo "## Gate 1 successor bridge (counts only)"
+            echo '```'
+            cat evidence/nov_archive_sha256.txt evidence/nov_archive_bytes.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/successor_bridge_counts.json'))
+          print('members', d['member_count'], 'top', d.get('top_level_folders'))
+          print('proceedings_by_year', d['proceedings_by_year'])
+          print('cohort adv+fav 2020-24', d['n_cohort_proceedings_2020_2024_adv_fav'])
+          for k,v in d['appeals_cohort'].items(): print(k,v)
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-successor-bridge-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

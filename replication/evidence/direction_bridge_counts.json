@@ -1,0 +1,35 @@
+{
+  "members": {},
+  "tierb_2023_counts": {
+    "respondent": {
+      "filed": 27755,
+      "undecided_snapshot": 15241,
+      "not_decided_by_3y": 16134,
+      "decided_within3y": 11621,
+      "decided_notcorr_within3y": 10650,
+      "decided_after3y": 893,
+      "corrected_within3y": 971,
+      "corrected_within3y_share_of_filed": 0.03498468744370384,
+      "decided_within3y_share_of_filed": 0.4186993334534318,
+      "filed_unfiltered_2023cohort": 31836
+    },
+    "government": {
+      "filed": 1872,
+      "decided_within3y": 1282,
+      "decided_notcorr_within3y": 223,
+      "corrected_within3y": 1059,
+      "undecided_snapshot": 518,
+      "not_decided_by_3y": 590,
+      "decided_after3y": 72,
+      "corrected_within3y_share_of_filed": 0.5657051282051282,
+      "decided_within3y_share_of_filed": 0.6848290598290598,
+      "filed_unfiltered_2023cohort": 2037
+    }
+  },
+  "member_count": 103,
+  "top_level_folders": [
+    "EOIR Case Data 2026-1201"
+  ],
+  "Count.txt": "TableName\tContent\r\nA_TblCase\t12970185 rows copied.\r\nA_TblCaseIdentifier\t2749585 rows copied.\r\nB_TblProceedCharges\t19449334 rows copied.\r\nB_TblProceeding\t17056798 rows copied.\r\nD_TblAssociatedBond\t1673956 rows copied.\r\nEOIRDB_Schema\t1051 rows copied.\r\ntblAppeal\t1620470 rows copied.\r\ntblAppeal2\t1309398 rows copied.\r\ntblAppealFedCourts\t184848 rows copied.\r\ntblProBono\t68839 rows copied.\r\ntblThreeMbrReferrals\t85459 rows copied.\r\ntbl_CasePriorityHistory\t151390 rows copied.\r\ntbl_Court_Appln\t16635905 rows copied.\r\ntbl_Court_Motions\t9445727 rows copied.\r\ntbl_CustodyHistory\t10402310 rows copied.\r\ntbl_EOIR_Attorney\t414200 rows copied.\r\ntbl_JuvenileHistory\t3194097 rows copied.\r\ntbl_Lead_Rider\t2699616 rows copied.\r\ntbl_RepsAssigned\t27489677 rows copied.\r\ntbl_schedule\t49243006 rows copied.",
+  "n_cohort_proceedings_2023_adv_fav": 570886
+}

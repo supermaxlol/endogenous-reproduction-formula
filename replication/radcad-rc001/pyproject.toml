@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recursive-coherence-radcad-study-001"
+version = "1.4.0"
+description = "A radCAD simulation package for adaptive controller comparisons under resource constraints"
+license = {file = "LICENSE"}
+requires-python = ">=3.10,<3.13"
+dependencies = ["radcad==0.14.0", "typing-extensions>=4.8,<5"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

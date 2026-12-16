@@ -1,0 +1,60 @@
+# Study 107 H1: LTEE fitness-trajectory shape (one-shot, frozen script).
+# Data committed at data/ltee_fitness_2013.csv (Dryad 0hc2m file 21092).
+# Registration amendment: formula repo REAL_MEASUREMENT_LTEE_REGISTRATION.md
+name: LTEE fitness shape (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-ltee-fitness
+  cancel-in-progress: false
+
+jobs:
+  fitness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_fitness_shape.py | tee evidence/script_sha256.txt
+          sha256sum data/ltee_fitness_2013.csv | tee evidence/data_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+          grep -q "^d9a4802fcad75188a0e1b85bfae5cd3b8c3bdca4990dc3893bc5dab42df2115b" evidence/data_sha256.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_fitness_shape.py --self-test evidence/selftest.json
+      - name: Run H1 fitness-shape analysis ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_fitness_shape.py data/ltee_fitness_2013.csv \
+            evidence/ltee_fitness_results.json 2>&1 | tee evidence/fitness.log
+          {
+            echo "## LTEE H1 fitness-shape results (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/data_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/ltee_fitness_results.json'))
+          print('grand:', d['grand_mean'])
+          print('winner counts:', d['per_population_winner_counts'])
+          for p,r in d['per_population'].items():
+              print(p, r['winner_val_rmse'], 'power_rmse', r['power']['rmse_val'], 'exp_rmse', r['exp']['rmse_val'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ltee-fitness-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

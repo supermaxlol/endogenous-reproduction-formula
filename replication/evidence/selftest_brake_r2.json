@@ -1,0 +1,1 @@
+{"self_test": "PASS", "median_ratio": 0.20177048611237258, "n_symbols": 114, "n_pairs": 4, "agreement": {"frac_within_tol": 1.0, "median_abs_dact": 0.00039222440548969395, "p90_abs_dact": 0.0033290780829321243}, "aa_median_ratio": 0.5279935515147435}

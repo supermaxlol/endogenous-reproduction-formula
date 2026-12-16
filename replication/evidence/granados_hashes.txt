@@ -1,0 +1,2 @@
+5d9f9fa10395b6e90729ecfdfcf75d9dbf86172a71871c59c6263c37d2badcd5  work/fig2_expts.json
+56f00e2b39407965837f917d6e7cb43feb39f258ad360334625fcc6600ad7e27  work/fig2_replicates.json

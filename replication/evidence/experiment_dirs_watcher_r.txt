@@ -1,0 +1,17 @@
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20190818_2pal_Gluaa_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20190828_2pal_Gluaa_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20191020_2pal_Glu_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20191111_2pal_Glu_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20200201_2pal_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20200212_2pal_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20200221_2pal_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20200314_2pal_Glu_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/2pal/20200321_2pal_Gluaa_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20190818_WT_Gluaa_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20190828_WT_Gluaa_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20191020_WT_Glu_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20200201_WT_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20200212_WT_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20200221_WT_Gly_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20200314_WT_Glu_Analysis_tables
+work/extracted/growth-sos-msb-2021-53b99e672a8aede3ac3f34389d7f71b62875f9a0/mmc_segmentation-and-lineage-data/Data tables/WT/20200321_WT_Gluaa_Analysis_tables

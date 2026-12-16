@@ -1,0 +1,122 @@
+{
+  "cohort_proceedings": 959034,
+  "n_train_proceedings": 480060,
+  "n_holdout_proceedings": 478974,
+  "n_missing_judge_label": 10615,
+  "n_judges_train": 921,
+  "extremity_shrunk_mean": 0.006913785732456834,
+  "extremity_shrunk_sd": 0.055421719067807504,
+  "libraries": {
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0"
+  },
+  "arms": {
+    "respondent": {
+      "n_filed_cohort": 119025,
+      "n_decided": 113343,
+      "n_bcr_decided": 654,
+      "undecided_by_year": {
+        "2015": {
+          "n_filed_cohort": 9463,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2016": {
+          "n_filed_cohort": 12006,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2017": {
+          "n_filed_cohort": 17684,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2018": {
+          "n_filed_cohort": 30939,
+          "n_undecided": 35,
+          "undecided_share": 0.0011312582824267107
+        },
+        "2019": {
+          "n_filed_cohort": 48933,
+          "n_undecided": 5647,
+          "undecided_share": 0.11540269347883841
+        }
+      },
+      "primary": {
+        "improvement": 0.0002480399767273693,
+        "se": 0.0001969905730778302,
+        "z": 1.2591464294556354,
+        "p_one_sided": 0.10398872343590393,
+        "n_holdout": 56459,
+        "mean_logloss_simpler": 0.3499348598084063,
+        "mean_logloss_fuller": 0.3496868198316789,
+        "n_judge_clusters_holdout": 671,
+        "p_holm": 0.10744172133510908
+      },
+      "permutation": {
+        "n": 200,
+        "p95": 0.0001342960021394931,
+        "median": 6.683018883541122e-05,
+        "max": 0.00018131746517604193
+      }
+    },
+    "government": {
+      "n_filed_cohort": 15297,
+      "n_decided": 15173,
+      "n_bcr_decided": 322,
+      "undecided_by_year": {
+        "2015": {
+          "n_filed_cohort": 306,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2016": {
+          "n_filed_cohort": 395,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2017": {
+          "n_filed_cohort": 752,
+          "n_undecided": 0,
+          "undecided_share": 0.0
+        },
+        "2018": {
+          "n_filed_cohort": 5209,
+          "n_undecided": 1,
+          "undecided_share": 0.0001919754271453254
+        },
+        "2019": {
+          "n_filed_cohort": 8635,
+          "n_undecided": 123,
+          "undecided_share": 0.014244354371742906
+        }
+      },
+      "primary": {
+        "improvement": 0.0028635465162210306,
+        "se": 0.0017788222844956033,
+        "z": 1.6097991020126037,
+        "p_one_sided": 0.05372086066755454,
+        "n_holdout": 7539,
+        "mean_logloss_simpler": 0.2756741405614012,
+        "mean_logloss_fuller": 0.2728105940451802,
+        "n_judge_clusters_holdout": 425,
+        "p_holm": 0.10744172133510908
+      },
+      "permutation": {
+        "n": 200,
+        "p95": 0.00031260679329542273,
+        "median": 1.1213696646408775e-06,
+        "max": 0.0007481026863104081
+      }
+    }
+  },
+  "support": false,
+  "falsified_in_domain": true,
+  "note": "Bridge quantities 0/6 extremities etc are not outcomes; extremity is a labelled proxy, remand is correction of process.",
+  "load_info": {
+    "n_dup_proceeding_ids_in_cohort_scan": 0,
+    "n_cases_with_alien_court_e28": 488479
+  },
+  "n_perm": 200,
+  "script_sha256": "328a6d7996518246e02f5621448e402e1b35763c9f3c6d965694624d58476d91"
+}

@@ -1,0 +1,75 @@
+# F9 source-switch replication (Schmidt 2016 proteome, Study-103
+# A-P1 estimand, floor 0.034). Registration: formula repo
+# PREREGISTRATION_F9_PROTEOME.md (frozen before dispatch).
+name: Proteome F9 replication (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-proteome-f9
+  cancel-in-progress: false
+
+jobs:
+  replication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy / openpyxl
+        run: |
+          python3 -m pip install --quiet numpy openpyxl
+          python3 -c "import numpy, openpyxl; print(numpy.__version__, openpyxl.__version__)"
+      - name: Download Schmidt supplementary tables (EuropePMC) + verify pin
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -sL --fail --retry 3 -o work/schmidt_supp.zip "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4888949/supplementaryFiles"
+          sha256sum work/schmidt_supp.zip | tee evidence/zip_sha256.txt
+          python3 - <<'PY'
+          import zipfile
+          with zipfile.ZipFile('work/schmidt_supp.zip') as zf:
+              name=[n for n in zf.namelist() if n.endswith('Supplementary_tables.xlsx')][0]
+              open('work/Supplementary_tables.xlsx','wb').write(zf.read(name))
+              print('extracted',name)
+          PY
+          sha256sum work/Supplementary_tables.xlsx | tee evidence/xlsx_sha256.txt
+          grep -q "^3280a13ff67a73f25440cff6ee73fb99b5ce3ef57854213dbbf6272be241912f" evidence/xlsx_sha256.txt
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/proteome_f9.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/proteome_f9.py --self-test evidence/selftest.json
+      - name: Run F9 replication ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/proteome_f9.py work/Supplementary_tables.xlsx \
+            evidence/proteome_f9_results.json 2>&1 | tee evidence/f9.log
+          {
+            echo "## Proteome F9 replication (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/xlsx_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/proteome_f9_results.json'))
+          print('load_info:', d['load_info'])
+          r=d['result']; print('support:', r['support'], 'family_delta:', r['family_delta_mean'], 'CI:', r['bootstrap_unit_ci95'], 'perm:', r['permutation'])
+          for u in r['units']: print(u)
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proteome-f9-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

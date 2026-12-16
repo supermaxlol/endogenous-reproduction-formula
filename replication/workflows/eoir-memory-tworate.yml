@@ -1,0 +1,57 @@
+# Study 109 (T6): two-timescale vs single-timescale memory (one-shot, frozen).
+# Registration: formula repo PREREGISTRATION_MEMORY_TWORATE.md
+name: Memory tworate sweep (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory-tworate
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/memory_tworate_sweep.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_tworate_sweep.py --self-test evidence/selftest.json
+      - name: Run tworate sweep ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/memory_tworate_sweep.py \
+            evidence/memory_tworate_results.json 2>&1 | tee evidence/tworate.log
+          {
+            echo "## Study 109 tworate sweep (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory_tworate_results.json'))
+          print('criteria:', d['criteria'])
+          for k in sorted(d['cells'], key=lambda s:(s.split('_')[0], int(s.split('_D')[1]))):
+              c=d['cells'][k]
+              print(k, 'react=%.4f'%c['reactive_mean_net'], 'single=%.4f'%c['single']['net_benefit'], 'dual=%.4f'%c['dual']['net_benefit'], 'd-s=%.4f'%c['dual_minus_single_net'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-tworate-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,121 @@
+{
+  "n_panels_detected": 3,
+  "panels": [
+    {
+      "left": 81.1292495727539,
+      "right": 190.52333068847656,
+      "top": 79.32815551757812,
+      "bottom": 374.6903076171875
+    },
+    {
+      "left": 236.15133666992188,
+      "right": 345.5403137207031,
+      "top": 79.32815551757812,
+      "bottom": 374.6903381347656
+    },
+    {
+      "left": 380.9444580078125,
+      "right": 532.4891357421875,
+      "top": 75.89437866210938,
+      "bottom": 375.8426513671875
+    }
+  ],
+  "panel_data": [
+    {
+      "panel_index": 0,
+      "tick_diag": {
+        "n_tick_clusters": 7,
+        "max_resid": 0.010927026730680467
+      },
+      "n_bands": 50,
+      "tick_centres_px": [
+        402.5,
+        466.5,
+        532.5,
+        598.0,
+        662.5,
+        728.5,
+        793.5
+      ],
+      "dashed_x_pt": 112.38341522216797,
+      "dashed_value_check": 1.0161107150426245,
+      "fit": [
+        -6.1602816329245185,
+        0.015325518984338345
+      ],
+      "targets": {
+        "acrB_red": {
+          "raster_ratio": 1.8396392769000975,
+          "vector_ratio": 3.3530159779301014
+        },
+        "acrB_blue": {
+          "raster_ratio": 3.4947953272086396,
+          "vector_ratio": 3.5011611804025824
+        },
+        "tolC_red": {
+          "raster_ratio": 1.142328163112703,
+          "vector_ratio": 1.9588139377845364
+        },
+        "tolC_blue": {
+          "raster_ratio": 2.613577985609184,
+          "vector_ratio": 2.6183651641142527
+        }
+      }
+    },
+    {
+      "panel_index": 1,
+      "tick_diag": {
+        "n_tick_clusters": 7,
+        "max_resid": 0.011493234255432583
+      },
+      "n_bands": 50,
+      "tick_centres_px": [
+        1048.5,
+        1112.5,
+        1178.5,
+        1244.0,
+        1308.5,
+        1374.0,
+        1439.0
+      ],
+      "dashed_x_pt": 267.40167236328125,
+      "dashed_value_check": 1.0141912738639753,
+      "fit": [
+        -16.084521639447924,
+        0.015346542386689881
+      ],
+      "targets": {
+        "acrB_red": {
+          "raster_ratio": 0.175140019250005,
+          "vector_ratio": null
+        },
+        "acrB_blue": {
+          "raster_ratio": 0.6815759180107719,
+          "vector_ratio": 0.6466078515642231
+        },
+        "tolC_red": {
+          "raster_ratio": 1.2110316303515702,
+          "vector_ratio": 0.8945422896037378
+        },
+        "tolC_blue": {
+          "raster_ratio": 0.6815759180107719,
+          "vector_ratio": 0.7531008920002726
+        }
+      }
+    }
+  ],
+  "bridge_tolerance_pass": false,
+  "agreement_absdiff": {
+    "acrB_red": 1.5133767010300039,
+    "acrB_blue": 0.006365853193942783,
+    "tolC_red": 0.8164857746718335,
+    "tolC_blue": 0.004787178505068823
+  },
+  "tolC_mean_ratio_untreated": 1.8779530743609434,
+  "acrB_mean_ratio_untreated": 2.6672173020543686,
+  "criterion_pass": false,
+  "floor": 1.5,
+  "tolerance": 0.02,
+  "script_sha256": "b875d43de8ededbbaf2c73fc53f1c186d0919b521761f14a290a880de8e04dea",
+  "pdf_sha256": "53b3b50fadd4c241a981a02ce61e0801e1cea9ca21a0e67be96072c4b21fb8fa"
+}

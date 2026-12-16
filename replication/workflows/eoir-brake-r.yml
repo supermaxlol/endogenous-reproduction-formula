@@ -1,0 +1,68 @@
+# Brake-R Tier-R (Clausznitzer 2010 Fig.1 FRET asymmetry digitization).
+# Registration: formula repo PREREGISTRATION_RELAXED_GATES.md (B-R operationalization).
+name: Brake-R Tier-R (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-brake-r
+  cancel-in-progress: false
+
+jobs:
+  braker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy / pillow
+        run: |
+          python3 -m pip install --quiet numpy pillow
+          python3 -c "import numpy, PIL; print(numpy.__version__, PIL.__version__)"
+      - name: Download Fig.1 (PLOS large PNG) + verify pin
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -sL --fail --retry 3 -A "Mozilla/5.0" -o work/fig1_large.png "https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1000784.g001&type=large"
+          ls -lh work/fig1_large.png
+          sha256sum work/fig1_large.png | tee evidence/png_sha256.txt
+          grep -q "^e8db100cc5accbc49bfa4c78d4864d564714057b736a09de5db9307e69388358" evidence/png_sha256.txt
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/brake_tierr.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/brake_tierr.py --self-test evidence/selftest.json
+      - name: Run Brake-R ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/brake_tierr.py work/fig1_large.png \
+            evidence/brake_r_results.json 2>&1 | tee evidence/brake_r.log
+          {
+            echo "## Brake-R Tier-R (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/png_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/brake_r_results.json'))
+          print('error:', d.get('error'), 'criterion_pass:', d.get('criterion_pass'))
+          print('n_symbols:', d.get('n_symbols'), 'tracks add/rem:', d.get('n_tracks_addition'), d.get('n_tracks_removal'))
+          print('n_pairs:', d.get('n_pairs'), 'median_ratio:', d.get('median_ratio'))
+          print('agreement:', d.get('agreement'), 'pass:', d.get('agreement_pass'))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brake-r-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

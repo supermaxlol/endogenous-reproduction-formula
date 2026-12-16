@@ -1,0 +1,98 @@
+# Gate 1 Family 1 holdout — ONE evaluation, on the September bridge dataset.
+# Gate decision: GATE1_DECISION.json (hybrid a+b, outcome-blind, recorded
+# before this run). Script SHA-256 is recorded in evidence/ BEFORE the
+# self-test and outcome steps; if --self-test fails, no outcome is computed.
+# Reconstruction registration (coding choices frozen pre-outcome):
+# supermaxlol/endogenous-reproduction-formula
+#   REAL_MEASUREMENT_GATE1_HOLDOUT_RECONSTRUCTION.md
+
+name: EOIR Gate 1 holdout (one-shot)
+
+on:
+  workflow_dispatch:
+    inputs:
+      n_perm:
+        description: "Judge-label permutations (registered: 200)"
+        required: true
+        default: "200"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-holdout
+  cancel-in-progress: false
+
+jobs:
+  holdout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+
+      - name: Install numpy / scikit-learn
+        run: |
+          python3 -m pip install --quiet numpy scikit-learn scipy
+          python3 -c "import numpy, sklearn, scipy; print(numpy.__version__, sklearn.__version__, scipy.__version__)"
+
+      - name: Download September archive and verify whole hash
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 -o work/sept.zip \
+            "https://huggingface.co/datasets/Nason/eoir-database/resolve/main/source-archive-2026-10-01.zip"
+          ACTUAL=$(sha256sum work/sept.zip | cut -d' ' -f1)
+          echo "actual:   $ACTUAL" | tee evidence/sept_archive_hash.txt
+          echo "expected: a1d0394d31a6b810b81ae91a676adef5d6839ead7ca33c8e3ee38653687a7d2f" >> evidence/sept_archive_hash.txt
+          test "$ACTUAL" = "a1d0394d31a6b810b81ae91a676adef5d6839ead7ca33c8e3ee38653687a7d2f"
+
+      - name: Record script hash (pre-outcome freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/gate1_holdout.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_holdout.py --self-test evidence/selftest.json
+
+      - name: Run holdout ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_holdout.py work/sept.zip \
+            evidence/gate1_holdout_results.json '${{ inputs.n_perm }}' \
+            2>&1 | tee evidence/holdout.log
+          {
+            echo "## Gate 1 holdout results (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            cat evidence/sept_archive_hash.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/gate1_holdout_results.json'))
+          for arm in ('respondent','government'):
+              a=d['arms'][arm]
+              print(arm, a['primary'], 'perm_p95=', a['permutation'].get('p95'))
+          print('support=', d['support'], 'falsified_in_domain=', d['falsified_in_domain'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-holdout-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

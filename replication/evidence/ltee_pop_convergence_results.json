@@ -1,0 +1,175 @@
+{
+  "n_cds_genes": 4266,
+  "primary_ge50": {
+    "label": "ge50",
+    "per_population_counts": {
+      "m1": 1450,
+      "m2": 1330,
+      "m3": 1083,
+      "m4": 1393,
+      "m5": 159,
+      "m6": 120,
+      "p1": 163,
+      "p2": 83,
+      "p3": 1879,
+      "p4": 102,
+      "p5": 99,
+      "p6": 2358
+    },
+    "observed_S": 13817,
+    "null_mean": 12606.6317,
+    "null_p95": 12752,
+    "empirical_p_ge_obs": 0.0,
+    "observed_gt_null_p95": true,
+    "top_shared_genes": [
+      [
+        "pykF",
+        12
+      ],
+      [
+        "nadR",
+        12
+      ],
+      [
+        "iclR",
+        12
+      ],
+      [
+        "malT",
+        12
+      ],
+      [
+        "ECB_01992",
+        12
+      ],
+      [
+        "hslU",
+        11
+      ],
+      [
+        "thrA",
+        10
+      ],
+      [
+        "yeeF",
+        10
+      ],
+      [
+        "ybaL",
+        10
+      ],
+      [
+        "hsdS",
+        10
+      ],
+      [
+        "mntH",
+        10
+      ],
+      [
+        "argR",
+        9
+      ],
+      [
+        "yabB",
+        9
+      ],
+      [
+        "metH",
+        9
+      ],
+      [
+        "phoH",
+        9
+      ]
+    ],
+    "n_genes_in_ge2_pops": 2804,
+    "n_genes_in_all12_pops": 5
+  },
+  "secondary_anyrow": {
+    "label": "anyrow",
+    "per_population_counts": {
+      "m1": 2468,
+      "m2": 2117,
+      "m3": 2060,
+      "m4": 2555,
+      "m5": 601,
+      "m6": 378,
+      "p1": 810,
+      "p2": 367,
+      "p3": 2743,
+      "p4": 366,
+      "p5": 321,
+      "p6": 3394
+    },
+    "observed_S": 41571,
+    "null_mean": 38517.3055,
+    "null_p95": 38730,
+    "empirical_p_ge_obs": 0.0,
+    "observed_gt_null_p95": true,
+    "top_shared_genes": [
+      [
+        "yghB",
+        12
+      ],
+      [
+        "fadH",
+        12
+      ],
+      [
+        "pykF",
+        12
+      ],
+      [
+        "nadR",
+        12
+      ],
+      [
+        "hslU",
+        12
+      ],
+      [
+        "thrA",
+        12
+      ],
+      [
+        "gst",
+        12
+      ],
+      [
+        "iclR",
+        12
+      ],
+      [
+        "cynR",
+        12
+      ],
+      [
+        "ygcG",
+        12
+      ],
+      [
+        "malT",
+        12
+      ],
+      [
+        "tonB",
+        12
+      ],
+      [
+        "ECB_03723",
+        12
+      ],
+      [
+        "arcA",
+        12
+      ],
+      [
+        "rpsH",
+        12
+      ]
+    ],
+    "n_genes_in_ge2_pops": 3737,
+    "n_genes_in_all12_pops": 26
+  }
+}

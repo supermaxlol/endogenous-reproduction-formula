@@ -1,0 +1,60 @@
+# Study 107 H5: AllHands 40-60k extension test (one-shot, frozen script).
+# Registration amendment: formula repo REAL_MEASUREMENT_LTEE_REGISTRATION.md
+name: LTEE AllHands extension (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-ltee-allhands
+  cancel-in-progress: false
+
+jobs:
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_allhands_extension.py | tee evidence/script_sha256.txt
+          sha256sum data/ltee_fitness_2013.csv data/ltee_allhands.csv | tee evidence/data_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+          grep -q "^d9a4802fcad75188a0e1b85bfae5cd3b8c3bdca4990dc3893bc5dab42df2115b" evidence/data_sha256.txt
+          grep -q "^9646dea0e5e89bb36da41f5cd40e5092464c5fe17919a1d25fb39ce50e25182f" evidence/data_sha256.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_allhands_extension.py --self-test evidence/selftest.json
+      - name: Run H5 extension ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_allhands_extension.py data/ltee_fitness_2013.csv \
+            data/ltee_allhands.csv evidence/ltee_allhands_results.json \
+            2>&1 | tee evidence/allhands.log
+          {
+            echo "## LTEE H5 AllHands extension (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/data_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/ltee_allhands_results.json'))
+          print('primary ratio RMSE', d['primary_ratio_RMSE'], 'power<exp:', d['primary_power_lt_exp'])
+          print('secondary chained RMSE', d['secondary_chained_absolute_RMSE'])
+          print('sanity Ara-5@40k rel40', d['sanity_Ara-5_vs_competitor_at_40000_median_rel40'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ltee-allhands-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

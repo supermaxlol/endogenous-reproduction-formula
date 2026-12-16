@@ -1,0 +1,57 @@
+# Study 107 H2: citrate potentiation model comparison (one-shot).
+# Registration: formula repo REAL_MEASUREMENT_LTEE_REGISTRATION.md
+# (committed with this script's SHA-256 before dispatch).
+name: LTEE citrate potentiation (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-ltee-citrate
+  cancel-in-progress: false
+
+jobs:
+  citrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record script hash (pre-outcome freeze)
+        run: |
+          set -euo pipefail
+          mkdir -p evidence
+          sha256sum scripts/ltee_citrate_potentiation.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_citrate_potentiation.py --self-test evidence/selftest.json
+      - name: Run citrate potentiation analysis ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/ltee_citrate_potentiation.py \
+            evidence/ltee_citrate_results.json 2>&1 | tee evidence/citrate.log
+          {
+            echo "## LTEE citrate potentiation results (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/ltee_citrate_results.json'))
+          for e,a in d['experiments'].items():
+              print(e, 'constBIC', round(a['constant']['bic'],2), 'stepBIC', round(a['bic_step'],2), 'delta', round(a['bic_step_minus_const'],2), 'best', a['step_best'], 'fisher', a.get('fisher'))
+          print('combined', d['combined'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ltee-citrate-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

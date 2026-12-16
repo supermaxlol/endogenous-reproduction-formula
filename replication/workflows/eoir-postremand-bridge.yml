@@ -1,0 +1,76 @@
+# Post-remand linkage bridge (counts/dictionary only, no modelling).
+# Formula repo: REAL_MEASUREMENT_POSTREMAND_BRIDGE.md
+name: EOIR post-remand bridge (counts only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-postremand-bridge
+  cancel-in-progress: false
+
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+      - name: Download November archive and verify hash
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --http1.1 --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 \
+            -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36" \
+            -o work/nov.zip \
+            "https://fileshare.eoir.justice.gov/EOIR%20Case%20Data%202026-1201.zip"
+          ls -lh work/nov.zip
+          ACTUAL=$(sha256sum work/nov.zip | cut -d' ' -f1)
+          echo "actual:   $ACTUAL" | tee evidence/nov_archive_hash.txt
+          test "$ACTUAL" = "e584ba1f1c4338c7d957256132ca94b04e41ef1196fb652b5b003c7011697f6a"
+          stat -c%s work/nov.zip
+      - name: Record script hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/eoir_postremand_bridge.py scripts/gate1_successor_holdout.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; bridge not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/eoir_postremand_bridge.py --self-test evidence/selftest.json
+      - name: Run post-remand bridge ONCE (counts only)
+        run: |
+          set -euo pipefail
+          time python3 scripts/eoir_postremand_bridge.py work/nov.zip \
+            evidence/postremand_bridge_results.json 2>&1 | tee evidence/postremand_bridge.log
+          {
+            echo "## EOIR post-remand bridge (counts only)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/postremand_bridge_results.json'))
+          print('dictionary n_rmv:', d['dictionary']['n_rmv_proceeding_rows'], 'comp range:', d['dictionary']['comp_date_min'], d['dictionary']['comp_date_max'])
+          print('remand cases:', d['n_remand_cases'])
+          for arm in ('respondent','government'):
+              a=d['arms'][arm]
+              print(arm, {k:a[k] for k in ('n_remands','n_linked_any','n_linked_le_1y','n_linked_le_3y','subsequent_class_counts','gap_days_quartiles','n_same_judge','n_same_court')})
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: postremand-bridge-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

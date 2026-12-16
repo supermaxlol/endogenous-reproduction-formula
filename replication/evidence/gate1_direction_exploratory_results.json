@@ -1,0 +1,81 @@
+{
+  "exploratory": true,
+  "note": "Tier-A exploratory direction sizing only; no confirmatory verdict computed.",
+  "n_judges_train_extremity": 917,
+  "extremity_shrunk_mean": 0.006253672980707829,
+  "extremity_shrunk_sd": 0.06269293454051317,
+  "arms": {
+    "respondent": {
+      "n_corrected_within3": 2342,
+      "n_train": 1215,
+      "n_test": 1127,
+      "base_rate_train": 0.9983539094650206,
+      "base_rate_test": 0.9991126885536823,
+      "n_remandtype": 2339,
+      "n_sustain": 3,
+      "fit": {
+        "improvement_logloss": -0.0003568701066277171,
+        "se_clustered": 0.0004644326470863815,
+        "z_descriptive_only": -0.7684001304958683,
+        "mean_logloss_simpler": 0.006980463614395736,
+        "mean_logloss_fuller": 0.007337333721023454,
+        "auc_simpler": 0.9103019538188277,
+        "auc_fuller": 0.5657193605683837,
+        "n_judge_clusters_holdout": 366,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 433,
+            "mean_diff": -0.0011796518243942893
+          },
+          "2021": {
+            "n_holdout": 197,
+            "mean_diff": 3.811131385068785e-05
+          },
+          "2022": {
+            "n_holdout": 497,
+            "mean_diff": 0.00020339778866137762
+          }
+        }
+      }
+    },
+    "government": {
+      "n_corrected_within3": 1609,
+      "n_train": 774,
+      "n_test": 835,
+      "base_rate_train": 0.9599483204134367,
+      "base_rate_test": 0.9568862275449102,
+      "n_remandtype": 1542,
+      "n_sustain": 67,
+      "fit": {
+        "improvement_logloss": 6.247383370868835e-05,
+        "se_clustered": 0.00028039059632993047,
+        "z_descriptive_only": 0.22281001761976543,
+        "mean_logloss_simpler": 0.1046260860558616,
+        "mean_logloss_fuller": 0.10456361222215292,
+        "auc_simpler": 0.9444965929634265,
+        "auc_fuller": 0.9452788207481574,
+        "n_judge_clusters_holdout": 158,
+        "improvement_by_completion_year": {
+          "2020": {
+            "n_holdout": 434,
+            "mean_diff": 0.00011050877385788533
+          },
+          "2021": {
+            "n_holdout": 201,
+            "mean_diff": 0.0001652730704294475
+          },
+          "2022": {
+            "n_holdout": 200,
+            "mean_diff": -0.00014507521931943245
+          }
+        }
+      }
+    }
+  },
+  "load_info": {
+    "n_dup_proceeding_ids_in_cohort_scan": 0,
+    "n_cases_with_alien_court_e28": 425067
+  },
+  "script_sha256": "c0f9cdd77f2e7a9bae3d33c7ae73d9204360fe52163ca019debd9bb1c77379ae",
+  "successor_script_sha256": "94486a49f198c0bf0035da6155def93bf0757296f816f9b479243c6ea8acd61a"
+}

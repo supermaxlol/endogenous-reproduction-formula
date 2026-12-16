@@ -1,0 +1,70 @@
+# F8 durability replication of Study 104 (fresh states NH/ID, train
+# 2024 -> test 2025, 5,000 shuffles). Registration: formula repo
+# PREREGISTRATION_HMDA_F8.md (frozen before dispatch).
+name: HMDA F8 replication (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-hmda-f8
+  cancel-in-progress: false
+
+jobs:
+  replication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install numpy / scipy
+        run: |
+          python3 -m pip install --quiet numpy scipy
+          python3 -c "import numpy, scipy; print(numpy.__version__, scipy.__version__)"
+      - name: Download NH/ID HMDA CSVs (Data Browser API) + verify pins
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -sL --fail --retry 3 -o work/hmda_NHID_2024.csv "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=NH,ID&years=2024&actions_taken=1,3"
+          curl -sL --fail --retry 3 -o work/hmda_NHID_2025.csv "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=NH,ID&years=2025&actions_taken=1,3"
+          sha256sum work/hmda_NHID_2024.csv work/hmda_NHID_2025.csv | tee evidence/data_sha256.txt
+          grep -q "^044fdcd98e148c1abc166befee8185380b94219f91cb6d502ece71eb000fb1fa" evidence/data_sha256.txt
+          grep -q "^358a49f47d8dbea54f6ac105af3ab6f1a0fe560ceceeb39bda0dde905392c874" evidence/data_sha256.txt
+          wc -l work/hmda_NHID_2024.csv work/hmda_NHID_2025.csv
+      - name: Record script hash (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/hmda104_replication.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/hmda104_replication.py --self-test evidence/selftest.json
+      - name: Run F8 replication ONCE
+        run: |
+          set -euo pipefail
+          time python3 scripts/hmda104_replication.py work/hmda_NHID_2024.csv \
+            work/hmda_NHID_2025.csv evidence/hmda_f8_results.json 2>&1 | tee evidence/f8.log
+          {
+            echo "## HMDA F8 replication (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt evidence/data_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/hmda_f8_results.json'))
+          print('support_strong_form:', d['support_strong_form'], 'informative:', d['informative_both_strata_ge100_denials'])
+          for k,v in d['contrasts'].items(): print(k, v)
+          for s,v in d['strata_test'].items(): print(s, v)
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hmda-f8-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

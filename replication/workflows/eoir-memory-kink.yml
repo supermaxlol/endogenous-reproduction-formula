@@ -1,0 +1,67 @@
+# T3: dwell-kink derivation (one-shot, frozen script).
+# Registration: formula repo PREREGISTRATION_MEMORY_KINK.md
+name: Memory dwell kink (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory-kink
+  cancel-in-progress: false
+
+jobs:
+  kink:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Julou tar and verify hashes
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --retry 3 -o work/preproc.tar.gz \
+            "https://zenodo.org/api/records/3894719/files/Julou_2020_lacInduction_GL_Preproc.tar.gz/content"
+          ls -lh work/preproc.tar.gz
+          md5sum work/preproc.tar.gz | tee evidence/tar_md5.txt
+          sha256sum work/preproc.tar.gz | tee evidence/tar_sha256.txt
+          grep -q "^02c8ce66d2603b8dbd6211794696aedd" evidence/tar_md5.txt
+          grep -q "^4b63dfee10ad9839060186671f888178e10d3962a80481c752175fa37d23ccd6" evidence/tar_sha256.txt
+      - name: Record script hashes (pre-run freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/memory_dwell_kink.py scripts/memory_dwell_run.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_dwell_kink.py --self-test evidence/selftest.json
+      - name: Run dwell kink ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_dwell_kink.py work/preproc.tar.gz \
+            evidence/memory_kink_results.json 2>&1 | tee evidence/kink.log
+          {
+            echo "## T3 dwell kink (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory_kink_results.json'))
+          print('trainfit:', d['dilution_model_trainfit'])
+          print('test AUC dilution=', d['test']['AUC_dilution'], 'hours=', d['test']['AUC_hours_only'], 'MAE=', d['test']['short_share_MAE'])
+          print('criteria:', d['criteria'])
+          for e,v in sorted(d['test']['per_experiment'].items()): print(e, v)
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-kink-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

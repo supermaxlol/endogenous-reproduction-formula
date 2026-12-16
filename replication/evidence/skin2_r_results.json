@@ -1,0 +1,51 @@
+{
+  "panel_vx": 3716.5,
+  "panel_bottom_y": 1506.46,
+  "tick_ys": [
+    302.5,
+    538.5,
+    774.5,
+    1011.5,
+    1247.5,
+    1483.5
+  ],
+  "fit_ab": [
+    2.63988928706892,
+    -0.0021163373875351856
+  ],
+  "strains": {
+    "blue": {
+      "line_fold": -0.021404977756576127,
+      "points_mean_fold": -0.0015718215348419957,
+      "n_point_components": 3,
+      "col_centre_x_px": 4012.0
+    },
+    "green": {
+      "line_fold": 0.4695852961515872,
+      "points_mean_fold": 0.4544182115409182,
+      "n_point_components": 4,
+      "col_centre_x_px": 4603.0
+    },
+    "red": {
+      "line_fold": 0.8568750380705261,
+      "points_mean_fold": 0.8560814115502002,
+      "n_point_components": 4,
+      "col_centre_x_px": 5194.0
+    }
+  },
+  "agreement_absdiff": {
+    "blue": 0.019833156221734132,
+    "green": 0.015167084610668957
+  },
+  "agreement_pass": true,
+  "delta_acrB_line_fold": 0.4695852961515872,
+  "criterion_pass": true,
+  "floor": 0.25,
+  "agree_tol": 0.05,
+  "image_size": [
+    5646,
+    4592
+  ],
+  "script_sha256": "c79dc865889c71cc093cfb7740bd402d17aef1fd9a1df364a155b59cb7b83c4c",
+  "tif_sha256": "4bfd9ec7c137d016983d1bfad30866c4098a18255cf7aaa3447fc8b3f71711d0"
+}

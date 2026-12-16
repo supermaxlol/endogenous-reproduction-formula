@@ -1,0 +1,114 @@
+{
+  "bridge": "post-remand linkage counts only; no modelling",
+  "load_info": {
+    "n_dup_proceeding_ids_in_cohort_scan": 0,
+    "n_cases_with_alien_court_e28": 425067
+  },
+  "dictionary": {
+    "n_rmv_proceeding_rows": 14982877,
+    "comp_date_min": "1979-10-11",
+    "comp_date_max": "2026-12-01",
+    "dec_code_counter_all_rmv": {
+      "": 7003391,
+      "X": 5040147,
+      "T": 812195,
+      "V": 670529,
+      "U": 656752,
+      "Z": 3866,
+      "R": 765586,
+      "E": 7745,
+      "O": 17250,
+      "G": 1823,
+      "W": 2850,
+      "J": 727,
+      "A": 4,
+      "C": 5,
+      "D": 6,
+      "F": 1
+    }
+  },
+  "n_remand_cases": 3822,
+  "arms": {
+    "respondent": {
+      "n_remands": 2339,
+      "n_distinct_cases": 2301,
+      "n_linked_any": 2124,
+      "n_linked_le_1y": 1799,
+      "n_linked_le_3y": 2093,
+      "gap_days_quartiles": {
+        "p25": 42,
+        "median": 103,
+        "p75": 230
+      },
+      "subsequent_class_counts": {
+        "adverse": 903,
+        "other": 587,
+        "favourable": 634
+      },
+      "subsequent_dec_code_counter": {
+        "X": 824,
+        "": 525,
+        "R": 311,
+        "T": 116,
+        "U": 207,
+        "G": 46,
+        "O": 9,
+        "V": 44,
+        "E": 18,
+        "Z": 17,
+        "J": 7
+      },
+      "n_same_judge": 1477,
+      "n_same_court": 2003,
+      "candidates_per_remand_counter": {
+        "1": 1578,
+        "3": 95,
+        "2": 404,
+        "0": 215,
+        "4": 36,
+        "5": 7,
+        "6": 4
+      }
+    },
+    "government": {
+      "n_remands": 1542,
+      "n_distinct_cases": 1524,
+      "n_linked_any": 1314,
+      "n_linked_le_1y": 1077,
+      "n_linked_le_3y": 1272,
+      "gap_days_quartiles": {
+        "p25": 120,
+        "median": 226,
+        "p75": 320
+      },
+      "subsequent_class_counts": {
+        "other": 205,
+        "favourable": 906,
+        "adverse": 203
+      },
+      "subsequent_dec_code_counter": {
+        "J": 5,
+        "T": 689,
+        "U": 107,
+        "X": 183,
+        "R": 110,
+        "": 196,
+        "V": 12,
+        "E": 6,
+        "G": 4,
+        "Z": 2
+      },
+      "n_same_judge": 660,
+      "n_same_court": 1301,
+      "candidates_per_remand_counter": {
+        "1": 1102,
+        "0": 228,
+        "4": 2,
+        "2": 181,
+        "3": 29
+      }
+    }
+  },
+  "script_sha256": "b2ab71cacdf1bd3f8f774cd719ce37b60c1bc6fd4d5c25013efc0dd7f7de5663",
+  "successor_script_sha256": "94486a49f198c0bf0035da6155def93bf0757296f816f9b479243c6ea8acd61a"
+}

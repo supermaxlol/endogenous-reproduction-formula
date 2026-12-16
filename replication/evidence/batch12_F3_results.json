@@ -1,0 +1,26 @@
+{
+  "study": "F3_feedback_x_audit",
+  "means": {
+    "delta0.0_audit0": -0.47428619447572506,
+    "delta0.0_audit1": -0.4731812827635216,
+    "delta0.3_audit0": -99.8358895233223,
+    "delta0.3_audit1": -99.8358895233223,
+    "delta0.6_audit0": -100.0125,
+    "delta0.6_audit1": -100.0125
+  },
+  "audit_rescue_at_delta06": {
+    "diff": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "feedback_harm_noaudit": {
+    "diff": -99.53821380552428,
+    "ci95": [
+      -99.54558544605806,
+      -99.5308421649905
+    ]
+  },
+  "verdict": false
+}

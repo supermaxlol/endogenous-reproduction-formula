@@ -1,0 +1,745 @@
+{
+  "populations": {
+    "Ara+1": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": 40000,
+      "allele_tracks": {
+        "('dnaQ', 'SNP', 239002, ('C',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "polymorphic"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 0,
+      "frac_clones_any_mutator_hit_ge40000": 0.75
+    },
+    "Ara+2": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": null,
+      "allele_tracks": {}
+    },
+    "Ara+3": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 5000,
+      "allele_tracks": {
+        "('mutH', 'SNP', 2864346, ('G',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "fixed_in_sampled"
+        },
+        "('mutS', 'INS', 2752473, ('G',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "fixed_in_sampled"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 5,
+      "frac_clones_any_mutator_hit_ge40000": 1.0
+    },
+    "Ara+4": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": null,
+      "allele_tracks": {}
+    },
+    "Ara+5": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": null,
+      "allele_tracks": {}
+    },
+    "Ara+6": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 20000,
+      "allele_tracks": {
+        "('mutY', 'SNP', 2989642, ('G',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 0,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "lost_in_sampled"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 8,
+      "frac_clones_any_mutator_hit_ge40000": 1.0
+    },
+    "Ara-1": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 30000,
+      "allele_tracks": {
+        "('mutH', 'SNP', 2864911, ('A',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 0,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "polymorphic"
+        },
+        "('mutH', 'SNP', 2864970, ('C',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 0,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "lost_in_sampled"
+        },
+        "('mutY', 'SNP', 2988792, ('G',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 0,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "polymorphic"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 2,
+      "frac_clones_any_mutator_hit_ge40000": 1.0
+    },
+    "Ara-2": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 5000,
+      "allele_tracks": {
+        "('mutL', 'INS', 4375786, ('TGGCGC', 'repeat_length=6'))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "fixed_in_sampled"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 4,
+      "frac_clones_any_mutator_hit_ge40000": 1.0
+    },
+    "Ara-3": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 40000,
+      "allele_tracks": {
+        "('mutS', 'SNP', 2753451, ('A',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 4
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 3
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 3
+            },
+            {
+              "gen": 30000,
+              "present": 0,
+              "total": 4
+            },
+            {
+              "gen": 40000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "polymorphic"
+        },
+        "('mutS', 'SNP', 2753768, ('T',))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 0,
+              "total": 4
+            },
+            {
+              "gen": 15000,
+              "present": 0,
+              "total": 3
+            },
+            {
+              "gen": 20000,
+              "present": 0,
+              "total": 3
+            },
+            {
+              "gen": 30000,
+              "present": 0,
+              "total": 4
+            },
+            {
+              "gen": 40000,
+              "present": 1,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "polymorphic"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 2,
+      "frac_clones_any_mutator_hit_ge40000": 0.75
+    },
+    "Ara-4": {
+      "mutator_ever_2013file": true,
+      "first_hit_gen_common": 10000,
+      "allele_tracks": {
+        "('mutL', 'DEL', 4375781, ('6', 'repeat_length=6'))": {
+          "track": [
+            {
+              "gen": 500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 1500,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 2000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 5000,
+              "present": 0,
+              "total": 2
+            },
+            {
+              "gen": 10000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 15000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 20000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 30000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 40000,
+              "present": 2,
+              "total": 2
+            },
+            {
+              "gen": 50000,
+              "present": 2,
+              "total": 2
+            }
+          ],
+          "classification_ge40000": "fixed_in_sampled"
+        }
+      },
+      "n_distinct_mutator_alleles_after_first_hit": 2,
+      "frac_clones_any_mutator_hit_ge40000": 1.0
+    },
+    "Ara-5": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": null,
+      "allele_tracks": {}
+    },
+    "Ara-6": {
+      "mutator_ever_2013file": false,
+      "first_hit_gen_common": null,
+      "allele_tracks": {}
+    }
+  }
+}

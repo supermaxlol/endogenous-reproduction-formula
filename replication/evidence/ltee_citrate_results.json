@@ -1,0 +1,82 @@
+{
+  "experiments": {
+    "exp1": {
+      "n_replicates": 72,
+      "k_mutants": 4,
+      "constant": {
+        "loglik": -15.448259172701167,
+        "rate": 0.05555555555555555,
+        "bic": 35.17318446441839
+      },
+      "step_best": {
+        "breakpoint_gen": 30500,
+        "loglik": -11.780234016826565,
+        "p_pre": 0.0,
+        "p_post": 0.13333333333333333,
+        "n_pre": 42,
+        "k_pre": 0,
+        "n_post": 30,
+        "k_post": 4
+      },
+      "bic_step": 36.39046639070129,
+      "bic_step_minus_const": 1.2172819262829009,
+      "fisher": {
+        "at_20000": 0.4739888607004345,
+        "at_best": 0.026638089406001226
+      }
+    },
+    "exp2": {
+      "n_replicates": 340,
+      "k_mutants": 5,
+      "constant": {
+        "loglik": -12.269605447917701,
+        "rate": 0.014705882352941176,
+        "bic": 30.368156513445612
+      },
+      "step_best": {
+        "breakpoint_gen": 32000,
+        "loglik": -3.5966001709771693,
+        "p_pre": 0.0,
+        "p_post": 0.08333333333333333,
+        "n_pre": 280,
+        "k_pre": 0,
+        "n_post": 60,
+        "k_post": 5
+      },
+      "bic_step": 24.68003719478496,
+      "bic_step_minus_const": -5.688119318660654,
+      "fisher": {}
+    },
+    "exp3": {
+      "n_replicates": 2800,
+      "k_mutants": 8,
+      "constant": {
+        "loglik": -14.556367845163217,
+        "rate": 0.002857142857142857,
+        "bic": 37.05011038648973
+      },
+      "step_best": {
+        "breakpoint_gen": 20000,
+        "loglik": -11.864589952193512,
+        "p_pre": 0.0,
+        "p_post": 0.004,
+        "n_pre": 800,
+        "k_pre": 0,
+        "n_post": 2000,
+        "k_post": 8
+      },
+      "bic_step": 47.541303992876905,
+      "bic_step_minus_const": 10.491193606387178,
+      "fisher": {}
+    }
+  },
+  "combined": {
+    "constant_loglik": -42.274232465782084,
+    "best_shared_breakpoint": 32000,
+    "step_loglik": -32.010344062926166,
+    "bic_constant": 108.77241215676412,
+    "bic_step": 120.5432316513189,
+    "bic_step_minus_const": 11.770819494554786,
+    "note": "step params: breakpoint(1) + pre/post rates per experiment (6) = 7; constant: 1 rate per experiment (3). BIC at total-replicate N is a heuristic across mixed units; per-experiment BICs are primary."
+  }
+}

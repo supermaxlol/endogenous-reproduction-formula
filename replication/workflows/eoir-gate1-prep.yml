@@ -1,0 +1,94 @@
+# Gate 1 holdout PREP (marginal inventories only — no joins, no outcomes).
+# Downloads the September archived-original from the HF mirror, verifies its
+# whole-archive SHA-256 (not recomputed in the September exercise), and runs
+# scripts/gate1_prep_dictionary.py to inventory coding-field values so the
+# holdout coding can be frozen before any estimand is computed.
+
+name: EOIR Gate 1 prep (dictionary)
+
+on:
+  workflow_dispatch:
+    inputs:
+      sept_url:
+        description: "September archived-original URL (HF mirror)"
+        required: true
+        default: "https://huggingface.co/datasets/Nason/eoir-database/resolve/main/source-archive-2026-10-01.zip"
+        type: string
+      expected_sha256:
+        description: "September archive SHA-256"
+        required: true
+        default: "a1d0394d31a6b810b81ae91a676adef5d6839ead7ca33c8e3ee38653687a7d2f"
+        type: string
+      expected_bytes:
+        description: "September archive size bytes"
+        required: true
+        default: "4596977100"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-prep
+  cancel-in-progress: false
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+
+      - name: Download September archive and verify whole hash
+        env:
+          URL: ${{ inputs.sept_url }}
+          EXPECTED_SHA: ${{ inputs.expected_sha256 }}
+          EXPECTED_BYTES: ${{ inputs.expected_bytes }}
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --retry 5 --retry-all-errors --retry-delay 20 \
+            --connect-timeout 30 -o work/sept.zip "$URL"
+          ls -lh work/sept.zip
+          SIZE=$(stat -c%s work/sept.zip)
+          ACTUAL=$(sha256sum work/sept.zip | cut -d' ' -f1)
+          echo "bytes:    $SIZE (expected $EXPECTED_BYTES)"
+          echo "sha256:   $ACTUAL"
+          echo "expected: $EXPECTED_SHA" | tee evidence/sept_archive_hash.txt
+          echo "actual:   $ACTUAL" >> evidence/sept_archive_hash.txt
+          echo "bytes:    $SIZE (expected $EXPECTED_BYTES)" >> evidence/sept_archive_hash.txt
+          test "$SIZE" = "$EXPECTED_BYTES"
+          test "$ACTUAL" = "$EXPECTED_SHA"
+
+      - name: Marginal value inventories (no joins, no outcomes)
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_prep_dictionary.py \
+            work/sept.zip evidence/gate1_dictionary.json 2>&1 | tee evidence/prep.log
+          {
+            echo "## Gate 1 prep — marginal inventories (no outcome computed)"
+            echo '```'
+            cat evidence/sept_archive_hash.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/gate1_dictionary.json'))
+          print(json.dumps(d, indent=2)[:12000])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-prep-dictionary-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,54 @@
+{
+  "box": {
+    "left": 113,
+    "right": 957,
+    "top": 22,
+    "bottom": 656
+  },
+  "inset": [
+    113,
+    22,
+    399,
+    262
+  ],
+  "calib_diag": {
+    "y_tick_centres": [
+      22.5,
+      128.0,
+      233.5,
+      339.0,
+      444.5,
+      550.0,
+      655.5
+    ],
+    "x_major_centres": [
+      113.0,
+      272.0,
+      431.5,
+      590.5,
+      750.0,
+      909.0
+    ],
+    "y_fit_ab": [
+      3.1066350710900457,
+      -0.004739336492890992
+    ],
+    "x_fit_ab": [
+      -4.709222419682187,
+      0.006280278707792931
+    ]
+  },
+  "n_symbols": 63,
+  "agreement": {
+    "frac_within_tol": 1.0,
+    "median_abs_dact": 0.0008671117455651967,
+    "p90_abs_dact": 0.004737769405324511
+  },
+  "agreement_pass": true,
+  "n_tracks_addition": 4,
+  "n_tracks_removal": 3,
+  "error": "track count != 4",
+  "criterion_pass": false,
+  "script_sha256": "9cf4d96ec6202d8f35f6226100b83f2a039eebbe9c0c191f23c404738398c10d",
+  "png_sha256": "e8db100cc5accbc49bfa4c78d4864d564714057b736a09de5db9307e69388358"
+}

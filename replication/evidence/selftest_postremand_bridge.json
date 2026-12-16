@@ -1,0 +1,29 @@
+{
+  "self_test": "PASS",
+  "respondent": {
+    "n_remands": 3,
+    "n_distinct_cases": 3,
+    "n_linked_any": 2,
+    "n_linked_le_1y": 2,
+    "n_linked_le_3y": 2,
+    "gap_days_quartiles": {
+      "p25": 31,
+      "median": 31,
+      "p75": 137
+    },
+    "subsequent_class_counts": {
+      "favourable": 1,
+      "adverse": 1
+    },
+    "subsequent_dec_code_counter": {
+      "R": 1,
+      "X": 1
+    },
+    "n_same_judge": 1,
+    "n_same_court": 2,
+    "candidates_per_remand_counter": {
+      "1": 2,
+      "0": 1
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "load_info": {
+    "n_rows_sheet": 2359,
+    "n_after_dedupe": 2358,
+    "n_duplicate_uniprot_dropped": 1,
+    "n_complete_positive_all22": 2057,
+    "dataset_counts_in_analysis_set": {
+      "2": 2057
+    },
+    "conditions": [
+      "Glucose",
+      "LB",
+      "Glycerol + AA",
+      "Acetate",
+      "Fumarate",
+      "Glucosamine",
+      "Glycerol",
+      "Pyruvate",
+      "Chemostat \u00b5=0.5",
+      "Chemostat \u00b5=0.35",
+      "Chemostat \u00b5=0.20",
+      "Chemostat \u00b5=0.12",
+      "Stationary phase 1 day",
+      "Stationary phase 3 days",
+      "Osmotic-stress glucose",
+      "42\u00b0C glucose",
+      "pH6 glucose",
+      "Xylose",
+      "Mannose",
+      "Galactose",
+      "Succinate",
+      "Fructose"
+    ],
+    "copies_block_start_col": 7
+  },
+  "result": {
+    "n_units": 11,
+    "units": [
+      {
+        "condition": "Glucose",
+        "r_competitor": 0.9691567736535251,
+        "r_selective": 0.9702334033272102,
+        "delta": 0.0010766296736850478
+      },
+      {
+        "condition": "Acetate",
+        "r_competitor": 0.9754948665743169,
+        "r_selective": 0.9736469217876793,
+        "delta": -0.0018479447866376342
+      },
+      {
+        "condition": "Fumarate",
+        "r_competitor": 0.9807288675182287,
+        "r_selective": 0.9819707468386594,
+        "delta": 0.0012418793204306278
+      },
+      {
+        "condition": "Glucosamine",
+        "r_competitor": 0.9780053465736369,
+        "r_selective": 0.9785176057828069,
+        "delta": 0.000512259209169974
+      },
+      {
+        "condition": "Glycerol",
+        "r_competitor": 0.9805894769553898,
+        "r_selective": 0.9827135906735357,
+        "delta": 0.0021241137181459147
+      },
+      {
+        "condition": "Pyruvate",
+        "r_competitor": 0.9804087638359211,
+        "r_selective": 0.9810914696021383,
+        "delta": 0.0006827057662172065
+      },
+      {
+        "condition": "Xylose",
+        "r_competitor": 0.9581531473028941,
+        "r_selective": 0.9625933495439437,
+        "delta": 0.004440202241049573
+      },
+      {
+        "condition": "Mannose",
+        "r_competitor": 0.9777754759379819,
+        "r_selective": 0.9812491254447172,
+        "delta": 0.0034736495067353435
+      },
+      {
+        "condition": "Galactose",
+        "r_competitor": 0.9648414922007676,
+        "r_selective": 0.9678121050360563,
+        "delta": 0.002970612835288655
+      },
+      {
+        "condition": "Succinate",
+        "r_competitor": 0.978311648513536,
+        "r_selective": 0.9809544101828126,
+        "delta": 0.002642761669276572
+      },
+      {
+        "condition": "Fructose",
+        "r_competitor": 0.9694381558391357,
+        "r_selective": 0.9740379712719149,
+        "delta": 0.0045998154327792085
+      }
+    ],
+    "family_delta_mean": 0.001992425871467317,
+    "family_delta_median": 0.0021241137181459147,
+    "n_units_positive": 10,
+    "bootstrap_unit_ci95": [
+      0.0008702183942621939,
+      0.003016979554731462
+    ],
+    "bootstrap_se": 0.0005473153556067165,
+    "permutation": {
+      "n": 2000,
+      "p_one_sided": 0.0004997501249375312,
+      "median": -0.001116916385316055,
+      "p95": 0.0005119140851566517,
+      "max": 0.0019907756619939347
+    },
+    "floor": 0.034,
+    "support": false
+  },
+  "script_sha256": "8fb3d1bb4ddf00bba699c480c16f9282f00116431490b6c2976f8712cd95d20f"
+}

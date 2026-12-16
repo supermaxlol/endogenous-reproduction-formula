@@ -1,0 +1,100 @@
+# Gate 1 primary-archive reconciliation (evidence only, NO outcome).
+#
+# Reassembles the hosted EOIR zip from the Release parts (fetched from
+# fileshare.eoir.justice.gov by eoir-fetch runs 49595217655/49596181817),
+# verifies the whole-archive SHA-256, then runs scripts/gate1_reconcile.py:
+# member listing, Count.txt, member hashes/record counts, and the registered
+# bridge-filter counts (proceedings completed 2015-2024 by type; appeals
+# filed 2015-2025). September-archive bridge totals for comparison only.
+# This workflow computes NO Family 1 outcome (no correction/extremity).
+
+name: EOIR Gate 1 reconciliation
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag holding the zip parts"
+        required: true
+        default: "eoir-October-2026-20261215"
+        type: string
+      expected_sha256:
+        description: "Expected whole-zip SHA-256"
+        required: true
+        default: "e43dd93fe362bc60d0d357efdf533528a9594145e6a8012e7cce10e2bcb75ab3"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-gate1-reconcile
+  cancel-in-progress: false
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+
+      - name: Download Release parts and reassemble zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
+            --pattern "*.part-*" --pattern "*.sha256" --dir work
+          ls -lh work
+          cd work
+          # Asset names have dots (GitHub replaces spaces); glob order is
+          # part-00, part-01, part-02.
+          cat EOIR.Case.Data.October.2026.zip.part-* > "EOIR Case Data October 2026.zip"
+          ls -lh
+          sha256sum "EOIR Case Data October 2026.zip" | tee ../evidence/actual_sha256.txt
+          EXPECTED='${{ inputs.expected_sha256 }}'
+          ACTUAL=$(cut -d' ' -f1 ../evidence/actual_sha256.txt)
+          echo "expected: $EXPECTED"
+          echo "actual:   $ACTUAL"
+          test "$ACTUAL" = "$EXPECTED"
+
+      - name: Reconcile members and bridge-filter counts
+        run: |
+          set -euo pipefail
+          python3 scripts/gate1_reconcile.py \
+            "work/EOIR Case Data October 2026.zip" \
+            evidence/gate1_reconciliation_primary.json \
+            '${{ inputs.expected_sha256 }}' 2>&1 | tee evidence/reconcile.log
+          {
+            echo "## Gate 1 reconciliation (evidence only — no outcome computed)"
+            echo '```'
+            cat evidence/actual_sha256.txt
+            python3 -c "
+          import json
+          d = json.load(open('evidence/gate1_reconciliation_primary.json'))
+          print('members:', d['member_count'], 'top folders:', d.get('top_level_folders'))
+          for k, v in d['members'].items():
+              if 'error' in v: print(k, 'ERROR', v['error'])
+              else: print(k, 'records=', v['csv_records_excluding_header'], 'bytes=', v['uncompressed_bytes'], 'sha256=', v['sha256'][:16]+'…')
+          print('bridge:', json.dumps(d['bridge'], indent=2))
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate1-reconciliation-primary-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90

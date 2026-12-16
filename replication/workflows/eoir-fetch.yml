@@ -1,0 +1,197 @@
+# .github/workflows/eoir-fetch.yml
+# Fetch EOIR Case Data from a GitHub-hosted (US) runner when the
+# origin is unreachable / returns Cloudflare 520 from a local (BD) IP.
+# GitHub-hosted ubuntu-latest runners egress from the US.
+#
+# Usage:
+#   1. Copy this file to <your-repo>/.github/workflows/eoir-fetch.yml
+#   2. Push to GitHub
+#   3. Actions tab -> "Fetch EOIR Case Data" -> Run workflow
+#   4. Download the zip + .sha256 from the completed run's Artifacts
+#      (or, if create_release=true, from the created GitHub Release)
+
+name: Fetch EOIR Case Data
+
+on:
+  workflow_dispatch:
+    inputs:
+      label:
+        description: "Label, e.g. October 2026"
+        required: true
+        default: "October 2026"
+        type: string
+      url:
+        description: "EOIR zip URL"
+        required: true
+        default: "https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip"
+        type: string
+      create_release:
+        description: "Also upload to a GitHub Release (permanent, 2 GB/asset limit)"
+        required: false
+        default: false
+        type: boolean
+  # Monthly on the 5th at 06:00 UTC (EOIR publishes ~monthly).
+  # Remove this block if you only want manual runs.
+  schedule:
+    - cron: "0 6 5 * *"
+
+permissions:
+  contents: write   # needed only for the optional Release step
+
+concurrency:
+  group: eoir-fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest   # GitHub-hosted, US egress
+    timeout-minutes: 180
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set filenames / slug
+        id: meta
+        env:
+          INPUT_LABEL: ${{ inputs.label }}
+        run: |
+          set -euo pipefail
+          # Manual runs use the label typed in. Scheduled runs have no
+          # inputs, so name the file after the month before the run date
+          # (the run on 5 December fetches the November data).
+          if [ -n "${INPUT_LABEL:-}" ]; then
+            LABEL="${INPUT_LABEL}"
+          else
+            LABEL=$(date -u -d "$(date -u +%Y-%m-01) -1 day" +'%B %Y')
+          fi
+          echo "Label: ${LABEL}"
+          OUT="EOIR Case Data ${LABEL}.zip"
+          SLUG=$(echo "${LABEL}" | tr ' ' '-')
+          {
+            echo "label=${LABEL}"
+            echo "out=${OUT}"
+            echo "slug=${SLUG}"
+            echo "tag=eoir-${SLUG}-$(date -u +%Y%m%d)"
+          } >> "$GITHUB_OUTPUT"
+
+      - name: Show runner egress (prove US IP) + probe origin
+        env:
+          URL: ${{ inputs.url || 'https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip' }}
+        run: |
+          set -x
+          curl -s --max-time 30 https://ipinfo.io/json || true
+          echo "--- origin HEAD ---"
+          curl -sI --max-time 60 -A "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/140.0.0.0 Safari/537.36" "$URL" || true
+
+      - name: Free disk space (large zip)
+        run: |
+          df -h
+          sudo rm -rf /usr/local/lib/android /usr/share/dotnet /opt/ghc /opt/hostedtoolcache || true
+          df -h
+
+      - name: Download EOIR zip (retry / resume / reject 16-byte 520 body)
+        env:
+          URL: ${{ inputs.url || 'https://fileshare.eoir.justice.gov/EOIR%20Case%20Data.zip' }}
+          OUT: ${{ steps.meta.outputs.out }}
+        run: |
+          set -uo pipefail
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+
+          is_valid_zip() {
+            # Real zip starts with PK\x03\x04; the Cloudflare 520 body is
+            # the 16-byte text "error code: 520\n" and must be rejected.
+            [ -s "$OUT" ] || return 1
+            [ "$(head -c 2 "$OUT" | od -An -tx1 | tr -d ' \n')" = "504b" ] || return 1
+            file "$OUT" | grep -qi zip || return 1
+            return 0
+          }
+
+          for attempt in 1 2 3 4 5; do
+            echo "=== Attempt ${attempt}/5 $(date -u) ==="
+            # --fail: non-2xx (e.g. 520) is an error, body is not a valid zip.
+            # -C -  : resume a partial download from a dropped connection.
+            # --retry-all-errors: also retry 520/429/5xx, not just transient net errors.
+            curl -L --fail --http1.1 \
+              --retry 5 --retry-all-errors --retry-delay 20 \
+              --connect-timeout 30 --speed-limit 1000 --speed-time 120 \
+              -A "$UA" -C - -o "$OUT" "$URL" || true
+
+            if is_valid_zip; then
+              echo "Valid zip received."
+              break
+            fi
+
+            echo "Invalid/partial file (size: $(stat -c%s "$OUT" 2>/dev/null || echo 0) bytes)"
+            head -c 200 "$OUT" 2>/dev/null || true; echo
+            # Do NOT resume onto a poisoned 520 body — restart clean.
+            rm -f "$OUT"
+            if [ "$attempt" = 5 ]; then
+              echo "::error::EOIR origin still unreachable after 5 attempts (likely Cloudflare 520 origin outage, not geo-block)."
+              exit 1
+            fi
+            sleep $(( attempt * 30 ))
+          done
+
+      - name: Verify + checksum
+        env:
+          OUT: ${{ steps.meta.outputs.out }}
+        run: |
+          set -euo pipefail
+          ls -lh "$OUT"
+          file "$OUT"
+          sha256sum "$OUT" | tee "${OUT}.sha256"
+          unzip -l "$OUT" | head -n 30
+          {
+            echo "## EOIR Case Data — ${{ steps.meta.outputs.out }}"
+            echo '```'
+            ls -lh "$OUT"
+            cat "${OUT}.sha256"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # Default delivery: run artifact (90-day retention, compression off
+      # because the zip is already compressed).
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EOIR-Case-Data-${{ steps.meta.outputs.slug }}
+          path: |
+            ${{ steps.meta.outputs.out }}
+            ${{ steps.meta.outputs.out }}.sha256
+          if-no-files-found: error
+          retention-days: 90
+          compression-level: 0
+
+      # Optional permanent delivery: GitHub Release assets (max 2 GiB per asset).
+      # Files over the limit (EOIR zip is ~4.4 GiB) are split into 1800 MiB
+      # parts; reassemble with: cat "<zip>.part-"* > "<zip>"
+      # then verify against the .sha256 asset.
+      # Scheduled runs always create the Release. A failed Release upload
+      # fails the run (the artifact above is still kept).
+      - name: Upload to GitHub Release
+        if: ${{ inputs.create_release || github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OUT: ${{ steps.meta.outputs.out }}
+          TAG: ${{ steps.meta.outputs.tag }}
+        run: |
+          set -euo pipefail
+          ASSETS=("${OUT}.sha256")
+          SIZE=$(stat -c%s "$OUT")
+          if [ "$SIZE" -lt 2147483648 ]; then
+            ASSETS=("$OUT" "${ASSETS[@]}")
+            NOTES="Fetched by GitHub Actions (US runner) from fileshare.eoir.justice.gov. SHA256 in the .sha256 asset."
+          else
+            echo "$OUT is $SIZE bytes (>2 GiB Release limit) — splitting into 1800 MiB parts."
+            split -b 1800M -d -a 2 "$OUT" "${OUT}.part-"
+            ls -lh "${OUT}".part-*
+            ASSETS=("${OUT}".part-* "${ASSETS[@]}")
+            NOTES="Fetched by GitHub Actions (US runner) from fileshare.eoir.justice.gov. Zip exceeds the 2 GiB asset limit, so it is split into .part-* assets (GitHub replaces spaces in asset names with dots). Reassemble the downloaded parts in order: cat \"<dots-version-of-zip>.part-\"* > \"<zip>\" then verify against the .sha256 asset."
+          fi
+          # Create the Release first (no assets), so a failed asset upload
+          # cannot roll the whole Release back; then upload assets.
+          gh release create "$TAG" \
+            --title "EOIR Case Data (${{ steps.meta.outputs.label }})" \
+            --notes "$NOTES" || true
+          gh release upload "$TAG" "${ASSETS[@]}" --clobber
+          gh release view "$TAG" --json assets --jq '.assets[] | .name + " " + (.size|tostring) + " bytes"'

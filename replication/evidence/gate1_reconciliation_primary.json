@@ -1,0 +1,897 @@
+{
+  "archive": "work/EOIR Case Data October 2026.zip",
+  "expected_sha256": "e43dd93fe362bc60d0d357efdf533528a9594145e6a8012e7cce10e2bcb75ab3",
+  "members": {
+    "B_TblProceeding.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv",
+      "uncompressed_bytes": 3558940187,
+      "sha256": "8095423330c2db91bd29382fd95e54eae40f981714fa7158c9464505adc9210a",
+      "csv_records_excluding_header": 16977771,
+      "header": [
+        "IDNPROCEEDING",
+        "IDNCASE",
+        "OSC_DATE",
+        "INPUT_DATE",
+        "BASE_CITY_CODE",
+        "HEARING_LOC_CODE",
+        "IJ_CODE",
+        "TRANS_IN_DATE",
+        "PREV_HEARING_LOC",
+        "PREV_HEARING_BASE",
+        "PREV_IJ_CODE",
+        "TRANS_NBR",
+        "HEARING_DATE",
+        "HEARING_TIME",
+        "DEC_TYPE",
+        "DEC_CODE",
+        "DEPORTED_1",
+        "DEPORTED_2",
+        "OTHER_COMP",
+        "APPEAL_RSVD",
+        "APPEAL_NOT_FILED",
+        "COMP_DATE",
+        "ABSENTIA",
+        "VENUE_CHG_GRANTED",
+        "TRANSFER_TO",
+        "DATE_APPEAL_DUE_STATUS",
+        "TRANSFER_STATUS",
+        "CUSTODY",
+        "CASE_TYPE",
+        "NAT",
+        "LANG",
+        "SCHEDULED_HEAR_LOC",
+        "CORRECTIONAL_FAC",
+        "CRIM_IND",
+        "IHP",
+        "AGGRAVATE_FELON",
+        "DATE_DETAINED",
+        "DATE_RELEASED"
+      ]
+    },
+    "tblAppeal.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv",
+      "uncompressed_bytes": 193704417,
+      "sha256": "f42fc3088e2496afb045d506a5a032c32f02353f8008f67d0c0d68582e9af074",
+      "csv_records_excluding_header": 1599713,
+      "header": [
+        "idnAppeal",
+        "idncase",
+        "idnProceeding",
+        "strAppealCategory",
+        "strAppealType",
+        "datAppealFiled",
+        "strFiledBy",
+        "datAttorneyE27",
+        "datBIADecision",
+        "strBIADecision",
+        "strBIADecisionType",
+        "strCaseType",
+        "strLang",
+        "strNat",
+        "strProceedingIHP",
+        "strCustody",
+        "strProbono"
+      ]
+    },
+    "A_TblCase.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv",
+      "uncompressed_bytes": 1914465551,
+      "sha256": "37ecf0190bdc74ef82371dfd6010418c634500b06e36796154da5fc7a5425339",
+      "csv_records_excluding_header": 12539523,
+      "header": [
+        "IDNCASE",
+        "ALIEN_CITY",
+        "ALIEN_STATE",
+        "ALIEN_ZIPCODE",
+        "UPDATED_ZIPCODE",
+        "UPDATED_CITY",
+        "NAT",
+        "LANG",
+        "CUSTODY",
+        "SITE_TYPE",
+        "E_28_DATE",
+        "ATTY_NBR",
+        "CASE_TYPE",
+        "UPDATE_SITE",
+        "LATEST_HEARING",
+        "LATEST_TIME",
+        "LATEST_CAL_TYPE",
+        "UP_BOND_DATE",
+        "UP_BOND_RSN",
+        "CORRECTIONAL_FAC",
+        "RELEASE_MONTH",
+        "RELEASE_YEAR",
+        "INMATE_HOUSING",
+        "DATE_OF_ENTRY",
+        "C_ASY_TYPE",
+        "C_BIRTHDATE",
+        "C_RELEASE_DATE",
+        "UPDATED_STATE",
+        "ADDRESS_CHANGEDON",
+        "ZBOND_MRG_FLAG",
+        "Sex",
+        "DATE_DETAINED",
+        "DATE_RELEASED",
+        "LPR",
+        "DETENTION_DATE",
+        "DETENTION_LOCATION",
+        "DCO_LOCATION",
+        "DETENTION_FACILITY_TYPE",
+        "CASEPRIORITY_CODE"
+      ]
+    },
+    "tbl_RepsAssigned.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv",
+      "uncompressed_bytes": 2274067028,
+      "sha256": "375ab93ffbde102c353f2eefa17b415a2382298ba7a52b1bd509016b8b286e3c",
+      "csv_records_excluding_header": 27312598,
+      "header": [
+        "IDNREPSASSIGNED",
+        "IDNCASE",
+        "STRATTYLEVEL",
+        "STRATTYTYPE",
+        "PARENT_TABLE",
+        "PARENT_IDN",
+        "BASE_CITY_CODE",
+        "INS_TA_DATE_ASSIGNED",
+        "E_27_DATE",
+        "E_28_DATE",
+        "BLNPRIMEATTY"
+      ]
+    },
+    "B_TblProceedCharges.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv",
+      "uncompressed_bytes": 751021560,
+      "sha256": "8ec65115763991d9d19e36949b9dbd8727efd2f540b4f8b18f20b4aa6b572d64",
+      "csv_records_excluding_header": 19360297,
+      "header": [
+        "IDNPRCDCHG",
+        "IDNCASE",
+        "IDNPROCEEDING",
+        "CHARGE",
+        "CHG_STATUS"
+      ]
+    },
+    "tbl_Court_Appln.csv": {
+      "member": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv",
+      "uncompressed_bytes": 938381885,
+      "sha256": "2713be9023c93f6311ccdcc09c331c8affa59cf9c375c38e5ff7a84881f24469",
+      "csv_records_excluding_header": 16550335,
+      "header": [
+        "IDNPROCEEDINGAPPLN",
+        "IDNPROCEEDING",
+        "IDNCASE",
+        "APPL_CODE",
+        "APPL_RECD_DATE",
+        "APPL_DEC"
+      ]
+    },
+    "tblLookUp_Appln.csv": {
+      "member": "EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv",
+      "uncompressed_bytes": 4703,
+      "sha256": "c58533c456cb8ce70469b003af07a9b14f68df1bea591cc2302c3859935d4d6c",
+      "csv_records_excluding_header": 40,
+      "header": [
+        "idnAppln",
+        "strcode",
+        "strdescription",
+        "strAllowedCaseTypes",
+        "strAllowedDecisionCodes",
+        "APL_casetype_1",
+        "APL_casetype_2",
+        "APL_casetype_3",
+        "APL_casetype_4",
+        "APL_casetype_5",
+        "APL_casetype_6",
+        "APL_casetype_7",
+        "datCreatedOn",
+        "datModifiedOn",
+        "blnActive"
+      ]
+    },
+    "tbllookupCharges.csv": {
+      "member": "EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv",
+      "uncompressed_bytes": 30193,
+      "sha256": "105287ff68e0a35080c8aee76d5fa8cf9bde9f8366c726aa66cf2c616b5a02ef",
+      "csv_records_excluding_header": 252,
+      "header": [
+        "idnCharges",
+        "strCode",
+        "strCodeString",
+        "strCodeDescription",
+        "applicable_case_type1",
+        "applicable_case_type2",
+        "applicable_case_type3",
+        "criminal_flag",
+        "aggravate_felon",
+        "DatCreatedOn",
+        "DatModifiedOn",
+        "blnActive"
+      ]
+    },
+    "tblLookupCaseType.csv": {
+      "member": "EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv",
+      "uncompressed_bytes": 904,
+      "sha256": "bef09a444291dd64285495d98397b55f965c81d8811098329d11ddd97c8473a0",
+      "csv_records_excluding_header": 13,
+      "header": [
+        "idnCaseType",
+        "strCode",
+        "strDescription",
+        "blnActive",
+        "datCreatedOn",
+        "datModifiedOn",
+        "strAnsirCode"
+      ]
+    }
+  },
+  "bridge": {
+    "proceedings": {
+      "columns": {
+        "completion_date": "COMP_DATE",
+        "case_type": "CASE_TYPE",
+        "proceeding_id": "IDNPROCEEDING",
+        "case_id": "IDNCASE"
+      },
+      "bridge_total": 5239406,
+      "by_type": {
+        "AOC": 5261,
+        "CFR": 183936,
+        "CSR": 87,
+        "RFR": 28945,
+        "RMV": 4980206,
+        "WHO": 40971
+      },
+      "september_archive_total": 5239370,
+      "september_archive_by_type": {
+        "RMV": 4980170,
+        "CFR": 183936,
+        "WHO": 40971,
+        "RFR": 28945,
+        "AOC": 5261,
+        "CSR": 87
+      },
+      "delta_vs_september_total": 36,
+      "distinct_proceeding_ids_in_bridge": 5239406,
+      "distinct_case_ids_in_bridge": 4171950
+    },
+    "appeals": {
+      "columns": {
+        "filed_date": "datAppealFiled",
+        "proceeding_id": "IDNPROCEEDING"
+      },
+      "bridge_total": 554478,
+      "with_proceeding_id": 522141,
+      "september_archive_total": 554332,
+      "september_archive_with_proceeding_id": 522139,
+      "delta_vs_september_total": 146,
+      "delta_vs_september_with_proceeding_id": 2
+    }
+  },
+  "member_count": 103,
+  "member_listing": [
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/",
+      "uncompressed": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/A_TblCase.csv",
+      "uncompressed": 1914465551,
+      "compressed": 402874314,
+      "crc32": "ae79cfbe"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/A_TblCaseIdentifier.csv",
+      "uncompressed": 54968711,
+      "compressed": 16442699,
+      "crc32": "376fa9cb"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceedCharges.csv",
+      "uncompressed": 751021560,
+      "compressed": 161700616,
+      "crc32": "66583b50"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/B_TblProceeding.csv",
+      "uncompressed": 3558940187,
+      "compressed": 602552235,
+      "crc32": "fdf2d32c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/D_TblAssociatedBond.csv",
+      "uncompressed": 377508462,
+      "compressed": 68961482,
+      "crc32": "ca8997d4"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_CasePriorityHistory.csv",
+      "uncompressed": 10505975,
+      "compressed": 2083731,
+      "crc32": "ebae303e"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Appln.csv",
+      "uncompressed": 938381885,
+      "compressed": 187868051,
+      "crc32": "ba20d39c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_Court_Motions.csv",
+      "uncompressed": 2161547509,
+      "compressed": 348468310,
+      "crc32": "8a7afa66"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_CustodyHistory.csv",
+      "uncompressed": 300125738,
+      "compressed": 64286334,
+      "crc32": "5fe7611c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_EOIR_Attorney.csv",
+      "uncompressed": 42021307,
+      "compressed": 9476508,
+      "crc32": "f2aa3b68"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_JuvenileHistory.csv",
+      "uncompressed": 193409537,
+      "compressed": 47866677,
+      "crc32": "1592b4cc"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_Lead_Rider.csv",
+      "uncompressed": 270406363,
+      "compressed": 59354804,
+      "crc32": "b1fea2e1"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_RepsAssigned.csv",
+      "uncompressed": 2274067028,
+      "compressed": 359299452,
+      "crc32": "7852ff6e"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tbl_schedule.csv",
+      "uncompressed": 10126412203,
+      "compressed": 2254116108,
+      "crc32": "5b7be111"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal.csv",
+      "uncompressed": 193704417,
+      "compressed": 36545577,
+      "crc32": "96344920"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tblAppeal2.csv",
+      "uncompressed": 31409926,
+      "compressed": 12932860,
+      "crc32": "0c3f50d6"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tblAppealFedCourts.csv",
+      "uncompressed": 7384942,
+      "compressed": 1503932,
+      "crc32": "687d5428"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tblProBono.csv",
+      "uncompressed": 15275531,
+      "compressed": 2121162,
+      "crc32": "bc1b968f"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/EOIR Case Data/tblThreeMbrReferrals.csv",
+      "uncompressed": 3658192,
+      "compressed": 603875,
+      "crc32": "d4486732"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/",
+      "uncompressed": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbl_br_DeductCodes.csv",
+      "uncompressed": 909,
+      "compressed": 421,
+      "crc32": "38e2dd52"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblAdjournmentcodes.csv",
+      "uncompressed": 11027,
+      "compressed": 3743,
+      "crc32": "0f96e715"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblBarCodeType.csv",
+      "uncompressed": 10784,
+      "compressed": 1993,
+      "crc32": "c9b329c4"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblDecCode.csv",
+      "uncompressed": 655,
+      "compressed": 277,
+      "crc32": "56b3a9e4"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblInmateHousing.csv",
+      "uncompressed": 392972,
+      "compressed": 59201,
+      "crc32": "b689e238"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblINSoffice.csv",
+      "uncompressed": 6406,
+      "compressed": 2207,
+      "crc32": "8fdb9a47"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLanguage.csv",
+      "uncompressed": 52330,
+      "compressed": 14484,
+      "crc32": "2169f035"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookUp_Appln.csv",
+      "uncompressed": 4703,
+      "compressed": 1327,
+      "crc32": "be396a3d"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookup_BIACluster.csv",
+      "uncompressed": 12763,
+      "compressed": 1634,
+      "crc32": "1cd8aac3"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookup_CasePriority.csv",
+      "uncompressed": 624,
+      "compressed": 309,
+      "crc32": "da589ba7"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbllookup_Category.csv",
+      "uncompressed": 465,
+      "compressed": 227,
+      "crc32": "b04221f6"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookup_INS_Clock_Entry_Status.csv",
+      "uncompressed": 777,
+      "compressed": 357,
+      "crc32": "24054bb7"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookup_Juvenile.csv",
+      "uncompressed": 547,
+      "compressed": 254,
+      "crc32": "ecb65883"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookup3MbrReferredReason.csv",
+      "uncompressed": 636,
+      "compressed": 334,
+      "crc32": "eba4ca00"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupAlienNat.csv",
+      "uncompressed": 18138,
+      "compressed": 3636,
+      "crc32": "73e83304"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookUpAllegationStmt.csv",
+      "uncompressed": 367,
+      "compressed": 210,
+      "crc32": "1b7a7598"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupAppealIssues.csv",
+      "uncompressed": 19201,
+      "compressed": 5920,
+      "crc32": "fbfe9925"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbllookupAppealType.csv",
+      "uncompressed": 1642,
+      "compressed": 476,
+      "crc32": "2df10d11"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupBaseCity.csv",
+      "uncompressed": 23708,
+      "compressed": 5706,
+      "crc32": "d829a44b"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupBIA.csv",
+      "uncompressed": 61704,
+      "compressed": 18722,
+      "crc32": "466dd92f"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupBIADecision.csv",
+      "uncompressed": 4484,
+      "compressed": 1821,
+      "crc32": "5ad13cc5"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupBIADecisionType.csv",
+      "uncompressed": 364,
+      "compressed": 203,
+      "crc32": "afb30948"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupBoardMotions.csv",
+      "uncompressed": 2012,
+      "compressed": 663,
+      "crc32": "25c37485"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbllookupCal_Type.csv",
+      "uncompressed": 1526,
+      "compressed": 499,
+      "crc32": "66dd673a"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCallup_Reasons.csv",
+      "uncompressed": 3091,
+      "compressed": 1144,
+      "crc32": "5f2d14eb"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookUpCaseIdentifier.csv",
+      "uncompressed": 9970,
+      "compressed": 3467,
+      "crc32": "a1f2dac9"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCaseType.csv",
+      "uncompressed": 904,
+      "compressed": 410,
+      "crc32": "73afe8d5"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbllookupCharges.csv",
+      "uncompressed": 30193,
+      "compressed": 6705,
+      "crc32": "3a410dfb"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupClaimedIssue.csv",
+      "uncompressed": 236,
+      "compressed": 148,
+      "crc32": "d3829f1c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCommentTypeBoard.csv",
+      "uncompressed": 540,
+      "compressed": 223,
+      "crc32": "70709e0c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupComponents.csv",
+      "uncompressed": 228,
+      "compressed": 142,
+      "crc32": "4d3ccf54"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupConsultedWith.csv",
+      "uncompressed": 280,
+      "compressed": 174,
+      "crc32": "5a8fc3eb"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupContactChange.csv",
+      "uncompressed": 863,
+      "compressed": 360,
+      "crc32": "d89650ed"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCountry.csv",
+      "uncompressed": 17646,
+      "compressed": 3687,
+      "crc32": "196dd8a3"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCourtAppDecisions.csv",
+      "uncompressed": 990,
+      "compressed": 511,
+      "crc32": "bde80dbe"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCourtDecision.csv",
+      "uncompressed": 15057,
+      "compressed": 2468,
+      "crc32": "53a321c3"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupCustodyStatus.csv",
+      "uncompressed": 182,
+      "compressed": 140,
+      "crc32": "58d60da9"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookUpDDDecisionTypes.csv",
+      "uncompressed": 1603,
+      "compressed": 615,
+      "crc32": "d5bb36d4"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupDistrictLocation.csv",
+      "uncompressed": 26881,
+      "compressed": 7643,
+      "crc32": "bac8f2ac"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtDecision.csv",
+      "uncompressed": 350,
+      "compressed": 203,
+      "crc32": "28ed6871"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFedCourtRemandTo.csv",
+      "uncompressed": 193,
+      "compressed": 141,
+      "crc32": "f36fa218"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFeeStatus.csv",
+      "uncompressed": 386,
+      "compressed": 210,
+      "crc32": "35fb35db"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFeeType.csv",
+      "uncompressed": 297,
+      "compressed": 152,
+      "crc32": "d126a8ef"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFiledBy.csv",
+      "uncompressed": 578,
+      "compressed": 273,
+      "crc32": "409bd816"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method.csv",
+      "uncompressed": 305,
+      "compressed": 147,
+      "crc32": "4b9bd56a"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFiling_Method_Party.csv",
+      "uncompressed": 595,
+      "compressed": 326,
+      "crc32": "10301752"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupFinalDisposition.csv",
+      "uncompressed": 339,
+      "compressed": 206,
+      "crc32": "224159bd"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupHloc.csv",
+      "uncompressed": 278806,
+      "compressed": 62674,
+      "crc32": "5b8ced4d"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupHoldReason.csv",
+      "uncompressed": 3090,
+      "compressed": 1343,
+      "crc32": "e04a776e"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupHolidays.csv",
+      "uncompressed": 47462,
+      "compressed": 5521,
+      "crc32": "c5a80a14"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupInmate.csv",
+      "uncompressed": 836145,
+      "compressed": 147736,
+      "crc32": "d20a09fa"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookUpINSAddress.csv",
+      "uncompressed": 208078,
+      "compressed": 42413,
+      "crc32": "f4f742fe"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupINSLOC.csv",
+      "uncompressed": 76018,
+      "compressed": 15270,
+      "crc32": "3bd7d568"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupINSTA.csv",
+      "uncompressed": 584043,
+      "compressed": 113149,
+      "crc32": "118b6283"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupInTrPr.csv",
+      "uncompressed": 4931,
+      "compressed": 1205,
+      "crc32": "9a27da95"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrAgenda.csv",
+      "uncompressed": 603,
+      "compressed": 288,
+      "crc32": "5ee83451"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupIntrPrLang.csv",
+      "uncompressed": 970,
+      "compressed": 310,
+      "crc32": "524d4480"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupInTrPrLangGroup.csv",
+      "uncompressed": 226,
+      "compressed": 142,
+      "crc32": "b04be96e"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupJudge.csv",
+      "uncompressed": 178611,
+      "compressed": 56398,
+      "crc32": "090d56cc"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupJudgeBaseCity.csv",
+      "uncompressed": 1635094,
+      "compressed": 378660,
+      "crc32": "596e2fbf"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupMotionType.csv",
+      "uncompressed": 7712,
+      "compressed": 2234,
+      "crc32": "75bcd576"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupNationality.csv",
+      "uncompressed": 15319,
+      "compressed": 3663,
+      "crc32": "ddd3540c"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupNOTICE.csv",
+      "uncompressed": 38021,
+      "compressed": 10233,
+      "crc32": "798d3025"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupOAResponse.csv",
+      "uncompressed": 292,
+      "compressed": 171,
+      "crc32": "febf8737"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupOfficeLocation.csv",
+      "uncompressed": 23886,
+      "compressed": 7278,
+      "crc32": "13546224"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupPriority.csv",
+      "uncompressed": 1301,
+      "compressed": 602,
+      "crc32": "1fa32ca5"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupRegion.csv",
+      "uncompressed": 163,
+      "compressed": 114,
+      "crc32": "ca5759f8"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tbllookupSchedule_Type.csv",
+      "uncompressed": 2002,
+      "compressed": 707,
+      "crc32": "98201b62"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupService_Method.csv",
+      "uncompressed": 413,
+      "compressed": 199,
+      "crc32": "bc2f668d"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupSex.csv",
+      "uncompressed": 144,
+      "compressed": 104,
+      "crc32": "5b0ed2bd"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupSpecialIssue.csv",
+      "uncompressed": 3360,
+      "compressed": 1354,
+      "crc32": "24c38f24"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupState.csv",
+      "uncompressed": 2686,
+      "compressed": 771,
+      "crc32": "9109ccc1"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupTranscribers.csv",
+      "uncompressed": 1248,
+      "compressed": 337,
+      "crc32": "b5279ff3"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblLookupVote.csv",
+      "uncompressed": 448,
+      "compressed": 205,
+      "crc32": "40aff979"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblPanels.csv",
+      "uncompressed": 1182,
+      "compressed": 552,
+      "crc32": "6635c5d0"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblResponsibleParty.csv",
+      "uncompressed": 223118,
+      "compressed": 50999,
+      "crc32": "f2abf442"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblTeams.csv",
+      "uncompressed": 2374,
+      "compressed": 912,
+      "crc32": "6991073d"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Lookup/tblTortureConvID.csv",
+      "uncompressed": 475,
+      "compressed": 205,
+      "crc32": "767c3d6b"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Readme.txt",
+      "uncompressed": 3422,
+      "compressed": 1569,
+      "crc32": "bb562157"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Schema_Related/",
+      "uncompressed": 0,
+      "compressed": 0,
+      "crc32": "00000000"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Schema_Related/Count.txt",
+      "uncompressed": 786,
+      "compressed": 350,
+      "crc32": "80fe53e5"
+    },
+    {
+      "name": "EOIR Case Data 2026-1101/Schema_Related/EOIRDB_Schema.csv",
+      "uncompressed": 44959,
+      "compressed": 6713,
+      "crc32": "1e2b385b"
+    }
+  ],
+  "top_level_folders": [
+    "EOIR Case Data 2026-1101"
+  ],
+  "Count.txt": "TableName\tContent\r\nA_TblCase\t12917289 rows copied.\r\nA_TblCaseIdentifier\t2712739 rows copied.\r\nB_TblProceedCharges\t19360286 rows copied.\r\nB_TblProceeding\t16977748 rows copied.\r\nD_TblAssociatedBond\t1664929 rows copied.\r\nEOIRDB_Schema\t1051 rows copied.\r\ntblAppeal\t1599713 rows copied.\r\ntblAppeal2\t1294454 rows copied.\r\ntblAppealFedCourts\t184372 rows copied.\r\ntblProBono\t68736 rows copied.\r\ntblThreeMbrReferrals\t85206 rows copied.\r\ntbl_CasePriorityHistory\t151293 rows copied.\r\ntbl_Court_Appln\t16550326 rows copied.\r\ntbl_Court_Motions\t9323787 rows copied.\r\ntbl_CustodyHistory\t10338874 rows copied.\r\ntbl_EOIR_Attorney\t413071 rows copied.\r\ntbl_JuvenileHistory\t3189164 rows copied.\r\ntbl_Lead_Rider\t2688803 rows copied.\r\ntbl_RepsAssigned\t27312598 rows copied.\r\ntbl_schedule\t48896348 rows copied.",
+  "Readme_head": "EOIR Case Data Read Me Text File Details \nUpdated: Friday, April 30, 2025\n\nOverview\nThe Executive Office for Immigration Review (EOIR) uses a Visual Studio solution (along with Microsoft SQL Server) to\nextract and export the CASE data and supporting lookup files into specific folders (see folder details below) into a\n.zip file. \nTo create the Comma-Separated Values (.csv) files containing schemas of all EOIR database tables, we took\nan existing spreadsheet that contained this information and saved it in .csv format.  CPU usage, I/O usage, disk\nusage, run times, etc. were not recorded, as the process simply involved saving an existing spreadsheet in a new\nformat. \n\nEOIR is providing the following information about the files contained in the folders:\n\nEOIR Case Data - Complete copies of all CASE tables, including all records and fields of information contained in them.\nThis information is provided as �cvs-formatted� with one file per separate lookup table.\n\nLookup Folder � The set of individual lookup files with complete copies of all CASE lookup tables in .csv format. \n\nSchema_Related Folder � includes two files:"
+}

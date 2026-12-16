@@ -1,0 +1,68 @@
+# Memory dwell successor run — ONE evaluation under the frozen registration
+# (formula repo: REAL_MEASUREMENT_MEMORY_DWELL_REGISTRATION.md, committed
+# with this script's SHA-256 before this workflow was dispatched).
+name: EOIR Memory dwell (one-shot)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: eoir-memory-dwell
+  cancel-in-progress: false
+
+jobs:
+  dwell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Julou tar and verify hashes
+        run: |
+          set -euo pipefail
+          mkdir -p work evidence
+          curl -L --fail --retry 3 -o work/preproc.tar.gz \
+            "https://zenodo.org/api/records/3894719/files/Julou_2020_lacInduction_GL_Preproc.tar.gz/content"
+          ls -lh work/preproc.tar.gz
+          md5sum work/preproc.tar.gz | tee evidence/tar_md5.txt
+          sha256sum work/preproc.tar.gz | tee evidence/tar_sha256.txt
+          grep -q "^02c8ce66d2603b8dbd6211794696aedd" evidence/tar_md5.txt
+          grep -q "^4b63dfee10ad9839060186671f888178e10d3962a80481c752175fa37d23ccd6" evidence/tar_sha256.txt
+      - name: Record script hash (pre-outcome freeze)
+        run: |
+          set -euo pipefail
+          sha256sum scripts/memory_dwell_run.py | tee evidence/script_sha256.txt
+          git rev-parse HEAD | tee evidence/code_commit.txt
+      - name: Self-test (synthetic; outcome not computed if this fails)
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_dwell_run.py --self-test evidence/selftest.json
+      - name: Run dwell successor ONCE
+        run: |
+          set -euo pipefail
+          python3 scripts/memory_dwell_run.py work/preproc.tar.gz \
+            evidence/memory_dwell_results.json 2>&1 | tee evidence/dwell.log
+          {
+            echo "## Memory dwell results (one-shot)"
+            echo '```'
+            cat evidence/script_sha256.txt
+            python3 -c "
+          import json
+          d=json.load(open('evidence/memory_dwell_results.json'))
+          for date,s in d['experiments'].items():
+              print(date, s['condition'], 'dwell', s['dwell_hours'], 'primed', s['primed'], 'present', s['n_present_at_switch'], 'notNA', s['n_notNA'], 'median', s['median_finite_min'], 'short_share', s['short_share_notNA'])
+          print(d['primed_spearman_dwell_vs_median_lag'])
+          print(d['priming_contrast_descriptive'])
+          "
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: memory-dwell-${{ github.run_id }}
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 90
