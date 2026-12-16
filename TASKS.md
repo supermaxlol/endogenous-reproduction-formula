@@ -188,7 +188,9 @@ controls beside primaries; bridges are not benefits.
 
 ## T11 — Decisive prospective win: EOIR post-remand confirmatory — DRAFT CODING NOW, RUN ON NEXT EDITION
 
-- **Status:** plan set 2026-12-16 (`ADDRESS_ALL_PLAN.md` W1).
+- **Status:** plan set 2026-12-16 (`ADDRESS_ALL_PLAN.md` W1);
+  coding draft written (`REAL_MEASUREMENT_POSTREMAND_CONFIRMATORY_DRAFT.md`),
+  hash/run gated on next edition.
   Coding frozen-draft from successor dictionary sets (decided-only
   favourable-vs-adverse ≤3y, blank/other censored, respondent
   primary + government specificity); hash + one-shot run only
@@ -223,7 +225,9 @@ controls beside primaries; bridges are not benefits.
 
 ## T15 — Paper A: memory-timescale paper — DRAFT FROM EXISTING ASSETS
 
-- **Status:** plan set 2026-12-16 (W5). Studies 108+112 + Julou/T3.
+- **Status:** draft written 2026-12-16 (`PAPER_A_DRAFT.md`, numbers
+  verified from evidence JSONs); positioning vs Lambert–Kussell/
+  George/Moens included. Studies 108+112 + Julou/T3.
   Targets *PLOS Computational Biology* / *eLife* regular article
   (completed programme cannot be a Registered Report). Needs
   positioning vs Lambert–Kussell/George/Moens prior art.
