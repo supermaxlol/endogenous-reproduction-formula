@@ -1,0 +1,118 @@
+# Preregistration — Tier-R relaxed-gate registrations (owner decision 2026-12-16)
+
+Owner decision (2026-12-16): option 3 — relax the blocked-gate
+standards under new registrations naming adjacent quantities.
+Original checklists in `MECHANISM_EXPANSION.md` §3 remain the
+confirmatory standard and are **not** retroactively met by any
+Tier-R run. Each Tier-R study below is a reproduction/bridge:
+it verifies a pinned deposit supports the named adjacent quantity
+at its published size, with frozen processing. Scripts for each
+study are SHA-256-frozen before that study's outcome run (per-gate
+trigger, below); no Tier-R outcome has been computed at this
+freeze. Websearch note: built-in search was credit-exhausted
+(HTTP 402); deposits below were located via Firecrawl search and
+verified at primary sources (PMC full text, BioImage Archive API,
+GitLab API) on 2026-12-16.
+
+## W-R — Watcher adjacent: author-tracked SOS first-crossing rates
+
+**Substrate (verified bridge, counts/structure only):**
+Jaramillo-Riveri et al. 2022 (Mol Syst Biol 18:e10441, PMC9136515;
+CC BY 4.0). Deposit: GitLab `MEKlab/growth-sos-msb-2021` pinned at
+commit `53b99e672a8aede3ac3f34389d7f71b62875f9a0` (2022-05-27),
+`mmc_segmentation-and-lineage-data/Data tables/{WT,2pal}/<date>_<media>_Analysis_tables/`
+per-experiment CSV matrices (`*_gfpmat_scaled`, `*_lengthmats`,
+`*_divframemats`, `*_mchmats`, `*_areamats`, `interval = N min.txt`).
+Bridge sample: one 2pal/Gluaa GFP matrix = 171 lineage-rows ×
+139 frames, 167,722 bytes. Raw images (BioImage Archive
+S-BSST833; MotherMachine_Timelapse.zip 179 GB) are **not** used.
+
+**Adjacent quantity (named):** first-crossing time to high-SOS
+state per *author-tracked* (BACMMAN) mother-machine lineage, and
+the exponential switching rate α per growth medium — not
+independently re-tracked latency, and no repair-outcome claim.
+
+**Frozen processing (from authors' `mmc_postanalysis` semantics):**
+rows = lineages; valid entries = finite values of the length
+matrix row (authors' `getvalids`); time = frame × interval/60 h;
+GFP smoothed with 5-point moving average (authors' mmc6);
+primary threshold 5.0 on `gfpmat_scaled` (authors' primary),
+sweep 5–20 secondary; lineages starting below threshold only;
+minimal filters frozen here (≥10 valid frames; no author
+mmc2/mmc4 discards re-applied — stated divergence); excluded
+repeats per authors' `mmc0_aux.m` rmvsets {Gly_20191222,
+Gluaa_20191101} if present.
+
+**Estimand/criterion (reproduction):** α (events/exposure-hour,
+first crossing) for 2pal at thr 5 ordered **Gluaa > Glu > Gly**
+(day/repeat-pooled, repeat-cluster bootstrap CI reported);
+WT strain as specificity control (α near zero). Pass = ordering
+holds with pooled-α CI separation Gluaa>Gly. Sweep ordering
+reported descriptively. **Limits:** author segmentation/tracking
+taken as given; scaled-GFP units as deposited; chronic
+replication-dependent damage (2pal), not acute event latency.
+
+## S-R — Skin adjacent: published relative-accumulation ratios
+
+**Substrate:** Holden et al. 2023 (Microbiology 169:001296,
+PMC10197877, CC BY): resazurin accumulation AUC (60 min, ≥3
+biological replicates, ±PAβN) for Keio single-gene deletions vs
+WT (Fig. 3; supplement Fig. S2). No raw traces deposited
+(ArrayExpress E-MTAB-12353 covers only the TraDIS sequences).
+Secondary cross-check substrate: Wang-Kan et al. 2021 (mBio)
+Fig. S3 Hoechst-accumulation/supplement — bridge-gated (below).
+
+**Adjacent quantity (named):** published *relative accumulation
+ratio* (mutant/WT AUC, pooled replicates) — net accumulation
+disadvantage, **not** influx rate, not paired traces, no
+cell-size normalisation available.
+
+**Bridge trigger (must pass before any S-R run):** figure-value
+extraction protocol frozen in the S-R script (vector-path
+extraction if the supplement PDF is vector; else raster point
+extraction performed twice independently, agreement tolerance
+±0.02 ratio units on the tolC/acrB points, both extractions
+logged). Bridge must confirm a **tolC** deletion point is plotted
+in Fig. 3a; if absent, S-R fails its bridge and is void (no
+silent substitution).
+
+**Estimand/criterion (reproduction):** tolC and acrB relative
+accumulation without PAβN > 1.5 (efflux-deficient disadvantage
+at published size); PAβN attenuation reported descriptively.
+**Limits:** pooled replicates as published; dye-accumulation
+adjacency only — Skin paired-trace gate remains closed.
+
+## B-R — Brake adjacent: published FRET adaptation asymmetry
+
+**Substrate:** Clausznitzer et al. 2010 (PLoS Comput Biol 6:
+e1000784, PMC2873904, CC BY): in-vivo FRET (Sourjik–Berg data)
+dose-response amplitudes (Fig. 1: ambient MeAsp 0/0.1/0.5/2 mM,
+addition & removal) and adaptation time courses (Figs. 2–3).
+No raw-trace deposit (supplement = Text S1 PDF).
+
+**Adjacent quantity (named):** published mean initial response
+amplitudes to addition vs removal steps — adaptation *asymmetry*
+at matched step sizes. No downstream recovery outcome exists in
+this deposit; the Brake *prediction* gate remains closed.
+
+**Bridge trigger:** Fig. 1 symbol digitization (double
+extraction, tolerance ±5% of full-scale amplitude, logged);
+bridge must recover the four ambient curves' addition/removal
+arms as plotted.
+
+**Estimand/criterion (reproduction):** at ambient ≥0.5 mM,
+removal amplitude at matched |ΔMeAsp| < addition amplitude
+(paper's asymmetry, quantified as median removal/addition ratio
+< 1 across matched steps ≥0.1 mM). **Limits:** population-mean
+curves from 2002-era FRET; gain/delay refit beyond digitization
+tolerance is not claimed.
+
+## Order and language rules
+
+Run order W-R → S-R → B-R (deposit strength descending). Each
+study: script SHA-256 + registration addendum committed before
+its run; synthetic self-test gates the outcome computation.
+Tier-R verdicts are stated only as "deposit reproduces adjacent
+quantity X at published size" or failure thereof — never as
+organ-benefit/prediction evidence. Original gates reopen only
+on full-checklist deposits or prospective collection.

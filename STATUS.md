@@ -474,6 +474,18 @@ Supersedes the “next” items above where they conflict. Full records:
   +0.0082 (Holm 0.025, below 0.01 floor), calibration ≈0 (fail),
   local + shuffled-grouping pass. Direction replicates at ~¼ size;
   reconstruction caveat declared. `EMPIRICAL_RESULTS_HMDA_F8.md`.
+- **Blocked gates reopened at Tier-R (owner decision 2026-12-16,
+  option 3 = relax):** original checklists unchanged for
+  confirmatory claims; new registrations measure named adjacent
+  quantities on partial deposits (`PREREGISTRATION_RELAXED_GATES.md`,
+  amendment in `MECHANISM_EXPANSION.md` §3). Substrates verified:
+  Watcher-R — Jaramillo-Riveri 2022 GitLab matrices (commit
+  `53b99e6…`, author BACMMAN lineages; 179 GB raw images not used);
+  Skin-R — Holden 2023 Fig. 3 relative-accumulation ratios
+  (bridge-gated on tolC point + double digitization); Brake-R —
+  Clausznitzer 2010 Fig. 1 FRET amplitudes (bridge-gated double
+  digitization). Tier-R = reproduction bridges only; original
+  prediction gates stay closed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);

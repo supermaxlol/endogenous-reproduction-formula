@@ -130,6 +130,19 @@ the relevant checklist present in one obtained, hash-pinnable
 deposit (or a prospectively collected equivalent). Partial deposits
 do not reopen a gate.
 
+**Amendment (2026-12-16, owner decision — option 3, relax):** the
+owner elected to reopen the three gates at a relaxed *Tier-R*
+standard under new registrations that honestly name the adjacent
+quantity measured. Tier-R runs may use partial deposits (published
+figures, author-processed tracks) and are labelled **reproduction/
+bridge studies**: they verify that a deposit supports a named
+adjacent quantity at published sizes. Tier-R results cannot
+confirm the original gate predictions (Brake recovery prediction,
+Skin paired-trace influx, Watcher lineage-recovered latency) —
+those remain gated on the full checklists above or prospective
+collection. The original checklists are unchanged; Tier-R is a
+separate, weaker tier, frozen in `PREREGISTRATION_RELAXED_GATES.md`.
+
 ### Brake prediction gate
 Required, per biological replicate (≥3 replicates/condition):
 - Identified pathway readout with gain + delay + adaptation
