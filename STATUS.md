@@ -446,6 +446,12 @@ Supersedes the “next” items above where they conflict. Full records:
   F11 PASS (sweep timing p=0.0001); F2/F3/F4/F12 registered fails with
   refined root causes; F5/F6/F7/F8/F9 designs frozen, runs deferred
   pending data triggers. Registration `PREREGISTRATION_BATCH12.md`.
+- **EOIR direction Tier-B bridge done:** 2023 cohort corrected-within-3y
+  counts respondent 971 / government 1,059 (`REAL_MEASUREMENT_GATE1_DIRECTION_BRIDGE.md`,
+  run 49678410265) — underpowered standalone at Gate-1 scales;
+  confirmatory direction deferred to multi-cohort next-edition
+  registration; Tier A exploratory direction is the recommended
+  effect-sizing step. No direction outcomes computed.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
