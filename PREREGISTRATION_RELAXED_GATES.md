@@ -32,6 +32,15 @@ state per *author-tracked* (BACMMAN) mother-machine lineage, and
 the exponential switching rate α per growth medium — not
 independently re-tracked latency, and no repair-outcome claim.
 
+Script (frozen 2026-12-16): `eoir-data/scripts/watcher_tierr.py`
+SHA-256 `035d60086f2a284c1fbd4fd5182c676fb03dfaf5817ab0d45686898d36ac36c0`
+(commit `626dec7`); workflow `eoir-watcher-r.yml` downloads the
+pinned-commit archive in-run (archive hash recorded, not asserted
+— GitLab archives regenerate; per-file SHA-256 of every used CSV
+is recorded by the script), extracts only the Data-tables subtree,
+and gates on a synthetic self-test (planted ordering recovered,
+WT events = 0; passed locally).
+
 **Frozen processing (from authors' `mmc_postanalysis` semantics):**
 rows = lineages; valid entries = finite values of the length
 matrix row (authors' `getvalids`); time = frame × interval/60 h;
