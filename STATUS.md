@@ -502,6 +502,18 @@ Supersedes the “next” items above where they conflict. Full records:
   one-rerun amendment. Tier-R complete: W-R/S-R2 pass,
   S-R/B-R bridge failures, B-R2 reproduction failure; original
   gates stay closed.
+- **Omni archive 21 + Part XVII:** three pasted essays (three-body
+  reflexivity levels; Aharonov–Bohm gauge; geometric tensor
+  pricing) extracted to `sources/omni/` with unverified-claims
+  flags, mapped intuition-only in Part XVII of the canonical
+  Full Formula doc (§§38–40: coupled/reflexive/recursive levels,
+  representation-vs-invariant, pricing monotones vs viability
+  predecessor). Playwright data hunt (2026-12-16) confirmed:
+  F5 still no panel; F6/F7 next edition not yet released
+  (fileshare 520); Brake raw FRET deposit exists (Moore 2024
+  Dryad, login-walled, no recovery outcome — checklist still
+  fails); Skin no paired-trace deposit; Watcher no new SOS
+  lineage deposit.
 - **Mechanism expansion:** `MECHANISM_EXPANSION.md` — EOIR direction
   can use older data in tiers (2023 cohort Tier B confirmatory-
   eligible after counts bridge; 2020–22 Tier A exploratory only);
