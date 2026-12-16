@@ -154,3 +154,45 @@ own verdict discipline (several self-falsifications above).
 It is the empirical root of the Formula's Watcher/Memory/
 Spotlight hypotheses and should be cited as such, with the
 audit chapter's boundaries attached.
+
+## 7. Addendum — llmsimulate / dissociation / EMMS lineage (Desktop, verified 2026-12-16)
+
+- **`~/Desktop/llmsimulate`** (780 files): LLM-agent crowd
+  simulation for macro theses. Finding (post-audit): synthetic
+  crowds cannot forecast direction (first moment) but can read
+  fragility (second moment) — MiniMax-M3 swarm IC +0.571 p=0.029
+  vs crude positioning at n=28, single asset class; small-model
+  swarm null. Docs: `SOURCE_OF_TRUTH.md` (F1–F5/L1–L5/P1–P6),
+  `FINDINGS.md`, `RESULTS.md`, `PREREG_PATH_A.md`, `REPRODUCE.sh`.
+- **`~/Desktop/dissociation-experiments`** (34 files): EMMS
+  identity experiment suite (MiMo V2.5 Pro, EMMS v0.27.0 engine);
+  paper *The Dissociation of Self in a Memory-Augmented Agent*
+  (escalating-threat protocol, betrayal asymmetry), `paper/main.pdf`.
+- **`~/Desktop/dissociation-study-v3`** (334 files): pre-registered
+  Study v3 COMPLETE (480/480 cells): answering-model tier dominates
+  memory architecture by 37× on Cohen's d (|d_tier|=3.76 vs
+  |d_arch|=0.10); strong-vs-weak accuracy gap ~0.41 reproduces
+  across three third-party memory systems. Docs: `PREREGISTRATION_v3*`,
+  `RESULTS_v3*.md`, `HANDOFF.md`, `PLAN.md`.
+- **`~/Desktop/mem0-dissociation-study`** (169 files): *Identity
+  Dissociation Under Escalating Threat in Memory-Scaffolded LLM
+  Agents* — pre-registered (S1–S11 preregs), Mem0 substrate not
+  author-built; validation: judge CDI reliability ρ=0.824 passes,
+  rubric-vs-judge Spearman 0.025 fails (ceiling effect diagnosed);
+  scaffold→coherence reproduces in 4/4 models under judge scores.
+- **`~/Desktop/emms2`** (149 files; project = "v3"): EMMS arc —
+  v1 SDK + rejected papers (0.07/0.87 finding), v2 pretrained-
+  ego-pathway architecture paper (`paper_emms_arch/main_v2.pdf`),
+  v3 dissociation instrument (idem/ipse dissociation frame);
+  `dissociation_paper_draft.md`, `MASTER_PLAN.md`, BRIEF_01–09.
+- **`~/Desktop/emms-v2`** (18 files): `emms-harness` 2.0.0 Python
+  package (src/emms_harness: core, lanes, hooks, subagent,
+  compaction, safety) — the production runtime packaging of EMMS.
+  (`emms_complete_20250713.tar.gz`, `emms2.zip` also on Desktop.)
+
+Lineage: EMMS engine/sdk (v1–v2) → dissociation experiments
+(Mem0/v3/escalating-threat identity protocols) → MindHarness
+witness/ledger harness → consciousness prereg series (§6) →
+five-organ falsification programme. LLMSimulate is the parallel
+crowd-simulation branch (second-moment thesis), feeding the
+options/market papers in the 2026-11-20 inventory.
