@@ -246,9 +246,11 @@ controls beside primaries; bridges are not benefits.
 - **Status:** set 2026-12-16 (`MASTER_PLAN.md` D). DONE: consciousness
   corpus copied off the intermittent backup volume to Desktop hub
   `sources/consciousness/` (775 files, while mounted). OPEN (owner):
-  LLMSimulate git-history API keys — revoke at providers +
-  `git filter-repo` before sharing/pushing that repo (its own P1,
-  unresolved). Never reproduce key values in docs/commits.
+  LLMSimulate git-history API keys — cleaned mirror prepared +
+  verified 2026-12-17 (`/tmp/llmsimulate-clean`, 0 token-pattern
+  hits; runbook `KEY_REVOCATION_RUNBOOK.md`); owner must revoke
+  at provider consoles first, then force-push mirror. Never
+  reproduce key values in docs/commits.
 
 ## T18 — Documentation & provenance hygiene — ONGOING
 
