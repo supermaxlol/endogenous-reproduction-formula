@@ -77,11 +77,13 @@ the new edition's direction outcomes).
 1. **OWRV freeze (user steps 1–2, in progress).** Baseline
    **tagged and pushed 2026-12-16**: `baseline-2039` →
    `adacdd4` (2,039 statements, CI green) on
-   OpenWorldRecursiveViabilityLib. Local expansion (3,473
-   `#print axioms` lines in working-copy Audit.lean; new
-   modules incl. `InfiniteSurvivalSharp`, bridges, `Upstream/`,
-   untracked `paper/`) builds/audits separately and lands as
-   the *next* commit only if green — otherwise revert.
+   OpenWorldRecursiveViabilityLib. Local expansion **landed
+   2026-12-16**: commit `60820eb` (403 files; build green
+   9,312 jobs; audit 3,465 entries parsed, 0 `sorryAx`,
+   axiom universe = standard three; paper compiles +
+   cross-refs verified) tagged `expansion-3473`, pushed;
+   CI on the new head in progress at writing. Yeast bulk
+   data excluded via `.gitignore`.
    **No new theorem-count expansion until that freeze lands.**
    Central-theorem map adopted 2026-12-16:
    `cybernetics/CENTRAL_THEOREMS.md` (canonical survival
