@@ -28,6 +28,9 @@ the frozen registrations and results docs in this repo.
 - `fund-price-test/` (added 2026-12-24): the detailed plan,
   amendment, script and result behind `REAL_DATA_RESULTS.md`.
   Not in the Zenodo version 1.0.0.
+- `farm-tenancy-test/` (added 2026-12-24): the script and result
+  behind `REAL_MEASUREMENT_GATE2_PAYMENT.md`. Not in the Zenodo
+  version 1.0.0.
 - `radcad-rc001/` — the RC-001 radCAD study harness located
   locally (2026-11-16): `src_rc_study001/`
   (model/analysis/sweeps), `tests/`, `scripts/`, README,
