@@ -108,11 +108,11 @@ Lambert–Kussell (2014), George (2023), Moens (2019, RL not
 bacteria — corrected). Done = submission-ready draft using
 the public package; no new runs needed.
 
-## T16 — Paper B: meta-research synthesis (gated on T11)
+## T16 — Paper B: meta-research synthesis (draft written 24 December 2026)
 
 Specificity-falsification synthesis (EOIR×2, HMDA, SEC,
 payment, source-switch×2) → *PLOS Biology* Meta-Research /
-eLife Reviewed Preprint. Conditioned on T11 outcome + T14.
+eLife Reviewed Preprint. No longer waits for T11; T14 is done.
 Theory material goes in a separate later paper (with T12),
 never mixed into A or B. LTEE cited as replication
 (Wiser 2015), HMDA 104 as reconstruction — disclosed.
@@ -141,7 +141,8 @@ never mixed into A or B. LTEE cited as replication
 1. **Now:** T12 build verdict → freeze commit/tag/push;
    T14 DOI mint; T15 Paper A draft; T11 coding draft;
    T17a owner key revocation.
-2. **On EOIR edition:** T11 run → unlocks T16.
+2. **On EOIR edition:** T11 run (on hold since 23 December 2026;
+   T16 no longer waits for it).
 3. **On lab partner:** T13 Skin collection.
 4. **On owner-lane idle:** T12 port to `closure-1060`;
    STAGE_COMPILE_STATUS recount.

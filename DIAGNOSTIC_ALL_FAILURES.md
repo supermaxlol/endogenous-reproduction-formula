@@ -222,7 +222,7 @@ registration. The line as run is closed; no tuning descent.
 
 | Cause class | Failures | Signature in the data |
 |---|---|---|
-| Wrong level of attribution (system pattern credited to an actor/module) | F1, F6, F7 | Specificity arm ≥ primary arm (gov 11×/100× respondent; owned-arm ≈ share arm) |
+| Wrong level of attribution (system pattern credited to an actor/module) | F1, F6, F7 | Rival arm as large as the primary arm or larger (government point estimate about 11× respondent in Gate 1; owned arm close to share arm). The differences between arms are not statistically clear |
 | Present state already sufficient (memory redundant) | F2 | Memory benefit ≈ 0/harmful exactly where reporting aggregates carry the past; Study 108 observable arm reproduces the condition deliberately |
 | Timescale mismatch (stale or diluted) | F2 (part), F12 | Benefit sign flips across D/dwell; transient-window errors dominate |
 | Unaccounted costs (upkeep, gain tradeoff, feedback excursions) | F12 (−0.02 exact), F4 (sign flips with mismatch cost), F3 (feedback harm grows) | Gross/net decomposition; dose–response harm |

@@ -172,7 +172,8 @@ Nature/Science/PNAS/Econometrica. Split:
 - **Paper B — specificity-falsification synthesis** (EOIR×2,
   HMDA, SEC/audit-lag, payment, source-switch×2): *PLOS
   Biology* Meta-Research Articles / eLife Reviewed Preprint.
-  Gated on T11's prospective confirmatory (T16).
+  No longer waits for T11 (changed 23 December 2026). First full
+  draft written 24 December 2026, not yet published (T16).
 - **Paper C — theory** (OWRV freeze + foundational paper +
   join M1–M5): later, separate; consciousness flagged open.
 - LTEE is cited as replication (Wiser 2015 anticipated the
@@ -183,7 +184,7 @@ Nature/Science/PNAS/Econometrica. Split:
 | When | Work |
 |---|---|
 | Now | C1 build/audit → commit/tag freeze; T11 coding draft; Skin protocol design; T14 harness recovery search; Paper A draft; T17a owner key revocation |
-| On EOIR next edition | T11 hash + one-shot run → Paper B confirmatory arm |
+| On EOIR next edition | **On hold (23 December 2026):** T11 hash + one-shot run. Paper B no longer waits for it |
 | On lab partner | Skin collection; Brake design → collection |
 | Owner lane idle | C5 port to `closure-1060`; STAGE_COMPILE_STATUS recount |
 

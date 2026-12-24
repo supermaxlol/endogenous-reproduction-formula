@@ -10,7 +10,7 @@ would have been reported, as registered in advance.
 Implements the public-data fallback in REAL_DATA_PREDICTION.md;
 operator trading logs were not available to this run.
 Preregistration frozen and SHA-256 hashed before outcome data were
-fetched (`f4b99754...`). The registered source (Stooq) returned a
+fetched (`f4b99754...`; files in `replication/fund-price-test/`). The registered source (Stooq) returned a
 browser-verification page and no prices; Amendment 1, hashed before
 any price data were obtained (`25579722...`), substituted exactly
 one source and nothing else: Yahoo Finance chart API, public, no

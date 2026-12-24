@@ -1,5 +1,9 @@
 # Empirical Synthesis (2026-12-15): what the registered programme has established
 
+Corrected 24 December 2026: the mortgage row in 2.2 (it gave Study 102's
+crossover as its global gain), the reading of the court tests in 2.3, and
+item 1 of section 3. No result changed.
+
 **Status: synthesis draft.** This document consolidates completed,
 registered empirical work only. It introduces no new analysis and no
 new claims. Every number below appears in the cited results document;
@@ -70,7 +74,7 @@ evidence about any real system.
 | Domain | Finding | Verdict / status |
 |---|---|---|
 | SEC filings (101, 105) | Correction linkage beats shuffled (2.82% vs 1.662%); audit-lag AUC gain +0.0221 (101, coefficient fails multiplicity) and **+0.0492 on fresh cohort (105, Holm passes)**; latency↔value-change ρ = +0.363 | **Supported** (fresh-cohort replication; 75 events caveat in 105) |
-| HMDA reporting (102, 104) | Crossover: nested wins global (+0.0326/+0.0357 AUC), flat wins local (−0.0171); all five registered terms pass on fresh holdout (104) | **Supported** (ranking/crossover only, that substrate) |
+| HMDA reporting (102, 104) | Crossover +0.0326 (102) / +0.0528 (104) AUC; nested gain in global +0.0175 (102, fails correction) / +0.0357 (104); flat gain in local +0.0151 / +0.0171; all five registered terms pass on fresh holdout (104) | 102 partial, 104 **supported** (ranking/crossover only, that substrate); a third test (F8) was partial. Intervals treat applications as independent, with no grouping by lender or county, so they are probably too narrow |
 | Stress/source-switch (103) | Stress selective impairment +0.303 pass; source-switch +0.034 vs 0.05 floor fail | Mixed, as registered |
 | Spotlight allocation (106 + Mori completion) | Reallocation L1 0.456 vs 1.804 shuffled (p = 0.001); named classes within-L1 0.177 vs between 0.418 (permutation p = 0/2000) | **Measured** (bridge; batch caveat, no cross-file claim) |
 | Brake gain (106 + Granados completion) | Hog1 peak 1.61× vs 1.07× control (Holm p = 0.0002); replicates 14.68 vs 15.08 (publisher scale); derived 1.6122 reproduced exactly | **Measured** (n = 2 replicates; prediction gate blocked, §4) |
@@ -84,9 +88,14 @@ evidence about any real system.
 | Gate 1 (2015–19 cohorts) | +0.000248 log-loss improvement (Holm p = 0.107) | +0.002864 (≈11× larger, same direction) | **Falsified in domain** (specificity + multiplicity terms failed) |
 | Successor (2020–22, uniform ≤3y follow-up C-primary) | −0.000054 (Holm p = 0.781) | +0.005417 | **Falsified again under C**; A/IPW sensitivities also null on respondent arm |
 
-Judge-extremity predicts *timely/eventual correction regardless of
-appellant* in both cohorts. Respondent-specific contestability power
-is falsified in this domain under both frozen reconstructions.
+In Gate 1, judge-extremity beat shuffled labels in both arms, but
+neither arm passed the clustered test after correction (Holm p =
+0.107 for each). In the successor test the respondent arm showed
+nothing (−0.000054), and the government arm was too imprecise to
+read (+0.005417, SE 0.0099). The respondent-specific claim is not
+supported under either frozen reconstruction. The two arms were
+never shown to differ from each other: the government estimate was
+larger, but its standard error was about nine times larger too.
 Further EOIR work requires a new mechanism and registration (e.g.
 predicting correction direction), not estimand variants.
 
@@ -197,7 +206,9 @@ Study 104 code was recovered on 2026-12-24). Details: `EMPIRICAL_RESULTS_HMDA_F8
    (correction responding to extremity; allocation geometry;
    fitness growth) was initially narrated as a component trait
    (respondent gatekeeper power; a Spotlight organ; a plateau).
-   Specificity arms falsified each such attribution.
+   The rival comparison did not support any of these
+   attributions. In the court and payment tests the two arms
+   were too imprecise to show that they differ.
 2. **Timescale mismatch.** Memory/retention evaluated at the wrong
    rate: stale (fast switching), redundant (observable present),
    or diluted past threshold (dwell ≥16h). Study 108 + T3 + dwell

@@ -274,13 +274,13 @@ controls beside primaries; bridges are not benefits.
 - [ ] T12: central theorems + foundational paper published with freeze
 - [ ] T12: independent review commissioned; generality list executed in order
 - [ ] T12: M1–M5 join (correspondence Γ, robust Pre, endogenous economy, kernel, OWRV-in-economy)
-- [ ] T11: post-remand coding draft frozen; hash+run on next EOIR edition
+- [ ] T11: post-remand coding draft frozen; run on next EOIR edition is ON HOLD (2026-12-23)
 - [ ] T13: Skin protocol costed + partner search (owner go/no-go)
 - [ ] T13: Watcher subset lineage-recovery feasibility test
 - [ ] T13: Brake design only until lab partner exists
 - [x] T14: DOI minted for replication package, `10.5281/zenodo.25603800` (original code for Studies 1 to 106 recovered 2026-12-24)
 - [ ] T15: Paper A (memory) draft → PLOS Comput Biol / eLife
-- [ ] T16: Paper B (meta-research) draft after T11
+- [ ] T16: Paper B (meta-research): first full draft written 2026-12-24; author review, then submission
 - [ ] T17: LLMSimulate keys revoked + history filtered (owner); consciousness re-copy on remount
 - [ ] T18: counts/docs synchronized after freeze; hub INDEX current
 

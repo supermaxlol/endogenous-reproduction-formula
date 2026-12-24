@@ -25,6 +25,9 @@ the frozen registrations and results docs in this repo.
 - `studies-001-106/` (added 2026-12-24): the original code and
   raw output for Studies 1 to 106, 200 files with a fingerprint
   for each. Its own README says what was checked and how to rerun.
+- `fund-price-test/` (added 2026-12-24): the detailed plan,
+  amendment, script and result behind `REAL_DATA_RESULTS.md`.
+  Not in the Zenodo version 1.0.0.
 - `radcad-rc001/` — the RC-001 radCAD study harness located
   locally (2026-11-16): `src_rc_study001/`
   (model/analysis/sweeps), `tests/`, `scripts/`, README,
