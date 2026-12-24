@@ -90,8 +90,8 @@ searches without a new candidate class.
 
 - [x] Public replication package (`replication/`: 37 scripts,
   107 evidence files, secret-scan clean).
-- [ ] Mint a permanent DOI (Zenodo) for the package — journals
-  require it; git alone does not count.
+- [x] Permanent DOI (Zenodo) for the package, published
+  2026-12-24: `10.5281/zenodo.25603800`.
 - [x] Original code and raw output for Studies 1 to 106
   recovered 2026-12-24 and added in
   `replication/studies-001-106/`. (RC-001 is packaged

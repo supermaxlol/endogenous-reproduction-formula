@@ -1,5 +1,8 @@
 # Public replication package (added 2026-12-16)
 
+**Permanent copy:** version 1.0.0 is on Zenodo,
+[10.5281/zenodo.25603800](https://doi.org/10.5281/zenodo.25603800).
+
 Purpose: close the Q1-reproducibility gap identified in the
 2026-12-16 literature/Q1 review (public repo previously held
 results documents but **zero code**). This directory makes the

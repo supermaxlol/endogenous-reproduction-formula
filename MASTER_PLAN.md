@@ -145,7 +145,7 @@ the new edition's direction outcomes).
 - **T14 (done):** public replication package
   (`replication/`: 37 scripts + 107 evidence files + workflows,
   secret-scan clean) closes the “zero public code” finding.
-  Still needs a permanent DOI deposit for journal compliance.
+  Permanent DOI published 2026-12-24: `10.5281/zenodo.25603800`.
 - **T14 (done 2026-12-24):** original code and raw output for
   Studies 1 to 106 recovered and added in
   `replication/studies-001-106/`. RC-001 is a different study
