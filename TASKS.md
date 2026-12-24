@@ -214,14 +214,15 @@ controls beside primaries; bridges are not benefits.
   login-walled, no recovery outcome); Watcher subset-retrack
   feasibility only. Biology lit notes landed 2026-12-16.
 
-## T14 — Provenance & reproducibility — PACKAGE DONE; HARNESS SEARCH OPEN
+## T14 — Provenance & reproducibility — PACKAGE AND ORIGINAL CODE DONE; DOI OPEN
 
 - **Status:** public replication package landed 2026-12-16
   (`replication/`: 37 scripts + 107 evidence files + workflows,
   secret-scan clean; formula repo previously had 0 code files).
-  Open: Studies 28–100 radCAD harness not located (RC-001 harness
-  packaged separately — different study; recover or withdraw claim);
-  Study 104 code absent (F8 reconstruction disclosure permanent);
+  Original code and raw output for Studies 1 to 106 recovered
+  2026-12-24 and added in `replication/studies-001-106/` (RC-001 is a
+  different study, packaged separately; F8 is still described as a
+  reconstruction). Open: permanent DOI;
   OWRV counts 2,039 committed vs 3,473 working-copy — build/audit
   then commit or revert; STAGE_COMPILE_STATUS recount owner-side.
 
@@ -273,7 +274,7 @@ controls beside primaries; bridges are not benefits.
 - [ ] T13: Skin protocol costed + partner search (owner go/no-go)
 - [ ] T13: Watcher subset lineage-recovery feasibility test
 - [ ] T13: Brake design only until lab partner exists
-- [ ] T14: DOI minted for replication package; 28–100 harness recovered or claims amended
+- [ ] T14: DOI minted for replication package (original code for Studies 1 to 106 recovered 2026-12-24)
 - [ ] T15: Paper A (memory) draft → PLOS Comput Biol / eLife
 - [ ] T16: Paper B (meta-research) draft after T11
 - [ ] T17: LLMSimulate keys revoked + history filtered (owner); consciousness re-copy on remount

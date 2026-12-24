@@ -103,15 +103,15 @@ The Formula needs a risky prediction on untouched data.
   private execution repo; secret-scan clean; README maps
   script→study and discloses limits. (Closes the Q1-review
   finding “public clone: 0 code”.)
-- [ ] **Studies 28–100 radCAD harness:** not located in any
-  repo (results docs only). RC-001 harness located locally
-  and packaged (`replication/radcad-rc001/`) — it is a
-  *different* study; do not conflate. Action: search Codex
-  session outputs by study name; if unrecoverable, amend
-  synthesis/code-availability statements to “results docs
-  only” for 28–100.
-- [ ] **Study 104 code:** absent; F8 reconstruction disclosure
-  is permanent in any manuscript. No silent substitution.
+- [x] **Studies 1 to 106 original code and raw output:**
+  recovered 2026-12-24 and added in
+  `replication/studies-001-106/`. The RC-001 harness
+  (`replication/radcad-rc001/`) is a *different* study; do not
+  conflate.
+- [x] **Study 104 code:** original recovered 2026-12-24
+  (`replication/studies-001-106/run104/`). F8 was written before
+  that, so any manuscript still describes F8 as a
+  reconstruction. No silent substitution.
 - [ ] **OWRV folder counts:** committed HEAD `adacdd4`
   (2,039) vs working-copy claim (3,473) with uncommitted
   expansion. Action (owner folder): build + audit, then
@@ -175,7 +175,7 @@ Nature/Science/PNAS/Econometrica. Viable split:
   edits while active.
 - T13: gate checklist gap table per organ (biology notes);
   no new searches without new candidate classes.
-- T14: public package live (done); 28–100 harness recovered
-  or claim withdrawn in writing; OWRV counts reconciled.
+- T14: public package live (done); original code for Studies 1
+  to 106 added (done 2026-12-24); OWRV counts reconciled.
 - T15/T16: Paper A submitted-ready draft; Paper B draft
   gated on T11 outcome.

@@ -146,11 +146,12 @@ the new edition's direction outcomes).
   (`replication/`: 37 scripts + 107 evidence files + workflows,
   secret-scan clean) closes the “zero public code” finding.
   Still needs a permanent DOI deposit for journal compliance.
-- **T14 (open):** Studies 28–100 radCAD harness unlocated
-  (RC-001 packaged separately — different study). Recover from
-  Codex session outputs or amend code-availability claims to
-  “results docs only” for 28–100. Study 104 original code
-  absent — F8 reconstruction disclosure is permanent.
+- **T14 (done 2026-12-24):** original code and raw output for
+  Studies 1 to 106 recovered and added in
+  `replication/studies-001-106/`. RC-001 is a different study
+  and stays packaged separately. F8 was written before the
+  original Study 104 code was recovered, so it is still
+  described as a reconstruction.
 - **T18:** OWRV count reconciliation (2,039 committed vs
   3,473 working copy) resolved by the C1 freeze; Lean
   `STAGE_COMPILE_STATUS.md` recount owner-side when

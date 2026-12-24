@@ -92,10 +92,10 @@ searches without a new candidate class.
   107 evidence files, secret-scan clean).
 - [ ] Mint a permanent DOI (Zenodo) for the package — journals
   require it; git alone does not count.
-- [ ] Studies 28–100 harness: search Codex session outputs;
-  if unrecovered, amend all code-availability statements to
-  “results docs only” for 28–100. (RC-001 is packaged
-  separately and must not be conflated with it.)
+- [x] Original code and raw output for Studies 1 to 106
+  recovered 2026-12-24 and added in
+  `replication/studies-001-106/`. (RC-001 is packaged
+  separately and must not be conflated with Studies 28–100.)
 - [ ] OWRV counts: never cite 3,473 as discoveries; report
   baseline 2,039 (tagged) + expansion scope separately.
 - [ ] `STAGE_COMPILE_STATUS` recount when `closure-1060` idles.

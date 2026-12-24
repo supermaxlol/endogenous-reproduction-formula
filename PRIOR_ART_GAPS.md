@@ -121,9 +121,9 @@ when a claim is forced to survive a specificity arm. Itemised:
   vs flat, stratum crossover, shuffled-grouping term): HMDA
   denial/disparity/fairness prediction is crowded, but this
   exact geometry was not located. Caveat stands: F8 is a
-  declared reconstruction (Study 104 code absent), so novelty
-  attaches to the registered estimand, not to a recovered
-  original pipeline.
+  declared reconstruction, written before the original Study 104
+  code was recovered on 2026-12-24, so novelty attaches to the
+  registered estimand, not to the original pipeline.
 - **The cross-domain failure taxonomy itself** (wrong level /
   wrong timescale / uncounted upkeep / imagined headroom /
   evidence-quality floors), produced by running one frozen

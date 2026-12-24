@@ -186,8 +186,8 @@ censoring rule owed before any confirmatory coding). Tier-R is
 the owner-decided relaxed tier (2026-12-16): reproduction of
 named adjacent quantities on partial deposits only; original
 full-checklist gates remain closed. F8's attenuation carries the
-declared reconstruction caveat (Study 104 code absent from both
-repos). Details: `EMPIRICAL_RESULTS_HMDA_F8.md`,
+declared reconstruction caveat (it was written before the original
+Study 104 code was recovered on 2026-12-24). Details: `EMPIRICAL_RESULTS_HMDA_F8.md`,
 `EMPIRICAL_RESULTS_F9.md`, `EMPIRICAL_RESULTS_TIER_R.md`,
 `REAL_MEASUREMENT_POSTREMAND_BRIDGE.md`.
 
