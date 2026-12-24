@@ -18,7 +18,7 @@ controls beside primaries; bridges are not benefits.
   `EMPIRICAL_RESULTS_MEMORY_TIMESCALE.md` (full Q1-style methods,
   controls, limitations, reproducibility); evidence
   `eoir-data@fbcfd08`, run 49670128122. Harness note: the Studies
-  28–100 radCAD code is not in any repo and the coupled harness has
+  28–100 radCAD code was not in any repo then (added 2026-12-24) and the coupled harness has
   no observation channel, so a purpose-built minimal cue-task sim
   was registered instead (justification in the registration).
 - **Decision:** on user “continue”.

@@ -23,7 +23,7 @@ the frozen registrations and results docs in this repo.
   raw output for Studies 1 to 106, 200 files with a fingerprint
   for each. Its own README says what was checked and how to rerun.
 - `radcad-rc001/` — the RC-001 radCAD study harness located
-  locally (Codex outputs, 2026-11-16): `src_rc_study001/`
+  locally (2026-11-16): `src_rc_study001/`
   (model/analysis/sweeps), `tests/`, `scripts/`, README,
   pyproject, requirements-lock. **Provenance honesty:** this
   is the RC-001 recursive-coherence study, *not* the
