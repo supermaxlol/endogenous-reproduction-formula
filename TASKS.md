@@ -236,11 +236,14 @@ controls beside primaries; bridges are not benefits.
   (completed programme cannot be a Registered Report). Needs
   positioning vs Lambert–Kussell/George/Moens prior art.
 
-## T16 — Paper B: specificity-falsification synthesis — GATED ON T11
+## T16 — Paper B: specificity-falsification synthesis — READY TO DRAFT
 
 - **Status:** plan set 2026-12-16 (W5). EOIR×2/HMDA/SEC/payment/
   source-switch synthesis for *PLOS Biology* Meta-Research Articles.
-  Conditioned on T14 package (done) + T11 prospective confirmatory.
+  Conditioned on T14 only, which is done (DOI
+  `10.5281/zenodo.25603800`). No longer waits for T11 (changed
+  2026-12-23): the post-remand question is reported as unresolved
+  for lack of data.
   Theory/consciousness material goes in a separate theory paper (T12).
 
 ## T17 — Security + preservation (owner actions) — PARTLY DONE
