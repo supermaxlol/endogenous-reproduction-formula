@@ -28,6 +28,9 @@ the frozen registrations and results docs in this repo.
 - `fund-price-test/` (added 2026-12-24): the detailed plan,
   amendment, script and result behind `REAL_DATA_RESULTS.md`.
   Not in the Zenodo version 1.0.0.
+- `mortgage-grouped-check/` (added 2026-12-25): the plan and script
+  for redoing the error ranges of the three mortgage tests by whole
+  lender and county. The plan was saved here before any result.
 - `farm-tenancy-test/` (added 2026-12-24): the script and result
   behind `REAL_MEASUREMENT_GATE2_PAYMENT.md`. Not in the Zenodo
   version 1.0.0.

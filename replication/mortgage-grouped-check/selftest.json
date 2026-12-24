@@ -1,0 +1,17 @@
+{
+ "made_up_data_only": true,
+ "checks": {
+  "weighted_auc": true,
+  "102_fit": true,
+  "104_fit": true,
+  "F8_fit": true,
+  "row_groups_match_row_bootstrap": true,
+  "known_group_effect": true,
+  "known_two_way_effect": true,
+  "never_narrower": true,
+  "holm": true,
+  "all": true
+ },
+ "row_group_ratio": 0.9601812232586788,
+ "two_way_ratio": 0.9735788248705992
+}
