@@ -1,0 +1,198 @@
+{
+  "split_mode": "primary temporal: train 2023, test 2024",
+  "train_file": "data/hmda_me_mt_2023_actions13.csv",
+  "test_file": "data/hmda_me_mt_2024_actions13.csv",
+  "n_columns_train": 99,
+  "n_columns_test": 99,
+  "n_raw_rows_train": 58728,
+  "n_raw_rows_test": 65363,
+  "n_excluded_missing_county_or_lei_train": 193,
+  "n_excluded_missing_county_or_lei_test": 157,
+  "train": {
+    "n": 58535,
+    "positives": 12506,
+    "denial_rate": 0.21364995301956094,
+    "counties": 72,
+    "leis": 703,
+    "by_state": {
+      "ME": 36503,
+      "MT": 22032
+    },
+    "denials_by_state": {
+      "ME": 7909,
+      "MT": 4597
+    }
+  },
+  "test": {
+    "n": 65206,
+    "positives": 14056,
+    "denial_rate": 0.21556298500138024,
+    "counties": 72,
+    "leis": 746,
+    "by_state": {
+      "ME": 40500,
+      "MT": 24706
+    },
+    "denials_by_state": {
+      "ME": 8753,
+      "MT": 5303
+    },
+    "unseen_lei_share": 0.009738367634880226,
+    "unseen_county_share": 0.0
+  },
+  "missing_core_train": {
+    "log_income": 0.046895020073460324,
+    "log_loan_amount": 0.0,
+    "log_property_value": 0.08863073374903904,
+    "ltv": 0.11107884171862988,
+    "dti": 0.11381224908174596,
+    "age_mid": 0.025779448193388572,
+    "log_loan_term": 0.0868369351669941,
+    "state_mt": 0.0
+  },
+  "missing_core_test": {
+    "log_income": 0.0662515719412324,
+    "log_loan_amount": 0.0,
+    "log_property_value": 0.09736834033677882,
+    "ltv": 0.11876207710946846,
+    "dti": 0.13599975462380762,
+    "age_mid": 0.024062202864767047,
+    "log_loan_term": 0.08345857743152471,
+    "state_mt": 0.0
+  },
+  "strata_medians_train": {
+    "global_score": 0.19444754243579998,
+    "local_score": 0.6717354510338741
+  },
+  "summaries": {
+    "global": {
+      "n": 16621,
+      "positives": 2363,
+      "denial_rate": 0.14216954455207267,
+      "auc_flat": 0.6887970534186301,
+      "auc_nested": 0.7244713928262471,
+      "auc_nested_minus_flat": 0.035674339407616995,
+      "logloss_flat": 0.39001665525294615,
+      "logloss_nested": 0.3797871136022257,
+      "logloss_nested_minus_flat": -0.01022954165072043,
+      "mean_pred_flat": 0.19574800424861233,
+      "mean_pred_nested": 0.19696723359145007
+    },
+    "local": {
+      "n": 16302,
+      "positives": 4304,
+      "denial_rate": 0.26401668506931664,
+      "auc_flat": 0.7893009371605305,
+      "auc_nested": 0.7721760260074325,
+      "auc_nested_minus_flat": -0.017124911153098,
+      "logloss_flat": 0.4617193711938165,
+      "logloss_nested": 0.48572529704426926,
+      "logloss_nested_minus_flat": 0.024005925850452747,
+      "mean_pred_flat": 0.22082807015975323,
+      "mean_pred_nested": 0.20428509594144936
+    },
+    "both_high": {
+      "n": 15875,
+      "positives": 4906,
+      "denial_rate": 0.30903937007874016,
+      "auc_flat": 0.8040385707681474,
+      "auc_nested": 0.8094545399541093,
+      "auc_nested_minus_flat": 0.0054159691859618775,
+      "logloss_flat": 0.4982923939530652,
+      "logloss_nested": 0.48554543668595374,
+      "logloss_nested_minus_flat": -0.012746957267111447,
+      "mean_pred_flat": 0.2312788703284686,
+      "mean_pred_nested": 0.24672844783887715
+    },
+    "both_low": {
+      "n": 16408,
+      "positives": 2483,
+      "denial_rate": 0.1513286201852755,
+      "auc_flat": 0.6484216767375424,
+      "auc_nested": 0.6344692635233773,
+      "auc_nested_minus_flat": -0.013952413214165071,
+      "logloss_flat": 0.41904660589634823,
+      "logloss_nested": 0.4120263260067177,
+      "logloss_nested_minus_flat": -0.007020279889630554,
+      "mean_pred_flat": 0.20305089702229576,
+      "mean_pred_nested": 0.17290289405192638
+    },
+    "overall": {
+      "n": 65206,
+      "positives": 14056,
+      "denial_rate": 0.21556298500138024,
+      "auc_flat": 0.74670114820706,
+      "auc_nested": 0.7503926237516072,
+      "auc_nested_minus_flat": 0.0036914755445471847,
+      "logloss_flat": 0.44160850964195025,
+      "logloss_nested": 0.44013276649550676,
+      "logloss_nested_minus_flat": -0.0014757431464434978,
+      "mean_pred_flat": 0.2125061798479703,
+      "mean_pred_nested": 0.20485619143341383
+    },
+    "sparse_missing_ge2": {
+      "n": 8595,
+      "positives": 2062,
+      "denial_rate": 0.23990692262943572,
+      "auc_flat": 0.6191080113600681,
+      "auc_nested": 0.6609592157876976,
+      "auc_nested_minus_flat": 0.04185120442762946,
+      "logloss_flat": 0.5406689321028995,
+      "logloss_nested": 0.5144158786102001,
+      "logloss_nested_minus_flat": -0.026253053492699352,
+      "mean_pred_flat": 0.22256543867229323,
+      "mean_pred_nested": 0.19381256126169213
+    }
+  },
+  "primary_contrasts_holm_family_alpha_0.01": [
+    {
+      "name": "crossover_global_minus_local",
+      "estimate": 0.052799250560714994,
+      "boot_sd": 0.0054806099072235055,
+      "z": 9.633827521846609,
+      "p_one_sided": 0.0,
+      "ci95": [
+        0.04181744358497241,
+        0.06340929184800764
+      ],
+      "boot_frac_le_zero": 0.0,
+      "p_holm": 0.0,
+      "passes_holm_alpha_0.01": true
+    },
+    {
+      "name": "global_nested_minus_flat",
+      "estimate": 0.035674339407616995,
+      "boot_sd": 0.00511312437444787,
+      "z": 6.977013816815127,
+      "p_one_sided": 1.5075718451385e-12,
+      "ci95": [
+        0.02541197815394362,
+        0.04517207282204438
+      ],
+      "boot_frac_le_zero": 0.0,
+      "p_holm": 4.5227155354155e-12,
+      "passes_holm_alpha_0.01": true
+    },
+    {
+      "name": "local_flat_minus_nested",
+      "estimate": 0.017124911153098,
+      "boot_sd": 0.0020875120754043647,
+      "z": 8.203502798794968,
+      "p_one_sided": 1.1102230246251565e-16,
+      "ci95": [
+        0.013336453709539346,
+        0.021567858320580037
+      ],
+      "boot_frac_le_zero": 0.0,
+      "p_holm": 4.440892098500626e-16,
+      "passes_holm_alpha_0.01": true
+    },
+    {
+      "name": "true_grouping_beats_shuffled_global",
+      "estimate": 0.08276984561221001,
+      "boot_sd": null,
+      "z": null,
+      "p_one_sided": 0.000999000999000999,
+      "ci95": null,
+      "bo
+WROTE /home/hatch/workspace/empirical-design/run104/results_104.json

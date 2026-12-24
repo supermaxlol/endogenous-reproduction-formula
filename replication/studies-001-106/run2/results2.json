@@ -1,0 +1,2946 @@
+{
+ "seed": 20261216,
+ "n": 600,
+ "horizon": 300,
+ "cells": {
+  "switchable:00000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7837262035832167,
+    "upkeep": 0.0,
+    "final_reserve": 23.489106744793432
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.02666666666666667,
+    "regret": 1.023577451801863,
+    "upkeep": 0.0,
+    "final_reserve": 17.82075623477586
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.3388877802685446,
+    "upkeep": 0.0,
+    "final_reserve": 27.271121526443704
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0052051689057437,
+    "upkeep": 0.0,
+    "final_reserve": 16.765624506756097
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.955,
+    "regret": 0.5930709934945714,
+    "upkeep": 0.0,
+    "final_reserve": 21.337985316018656
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.0584605378727456,
+    "upkeep": 0.0,
+    "final_reserve": 17.26276721789586
+   }
+  },
+  "switchable:00001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7873218544065796,
+    "upkeep": 0.23232580190090232,
+    "final_reserve": 17.677640659252784
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.02666666666666667,
+    "regret": 1.023577451801863,
+    "upkeep": 1.1609378314779668,
+    "final_reserve": 9.039593641848372
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.33645500683063,
+    "upkeep": 0.23625,
+    "final_reserve": 16.440818535200616
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.9874349942774296,
+    "upkeep": 0.20841923142105367,
+    "final_reserve": 10.365088923252115
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.4288180503828342,
+    "upkeep": 8.869131010842883,
+    "final_reserve": 12.152939620730736
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.0584605378727456,
+    "upkeep": 0.22019951790586625,
+    "final_reserve": 16.476051620882636
+   }
+  },
+  "switchable:00010": {
+   "drift_lying_delay": {
+    "survival": 0.8,
+    "regret": 0.8102396581152139,
+    "upkeep": 7.967446484333676,
+    "final_reserve": 22.30177036412619
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.09166666666666666,
+    "regret": 0.7063493359270023,
+    "upkeep": 1.1536054171793988,
+    "final_reserve": 10.821364828140366
+   },
+   "regime_delay_lying": {
+    "survival": 0.49666666666666665,
+    "regret": 0.8404773453541653,
+    "upkeep": 6.527349999999999,
+    "final_reserve": 21.60185503046892
+   },
+   "all_hostile": {
+    "survival": 0.0016666666666666668,
+    "regret": 1.5661243330619485,
+    "upkeep": 1.5007219741970952,
+    "final_reserve": 11.583069760892492
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.2675991355220747,
+    "upkeep": 8.885009273788471,
+    "final_reserve": 12.910794616362075
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.6660991911331111,
+    "upkeep": 1.0500961125071457,
+    "final_reserve": 15.410230006766085
+   }
+  },
+  "switchable:00011": {
+   "drift_lying_delay": {
+    "survival": 0.8916666666666667,
+    "regret": 0.6946916427063364,
+    "upkeep": 16.373195306724604,
+    "final_reserve": 13.085576742810577
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.09166666666666666,
+    "regret": 0.7063493359270023,
+    "upkeep": 2.3072108343587976,
+    "final_reserve": 2.9247085198289615
+   },
+   "regime_delay_lying": {
+    "survival": 0.5,
+    "regret": 1.1357924308402754,
+    "upkeep": 13.1453,
+    "final_reserve": 10.723668960749235
+   },
+   "all_hostile": {
+    "survival": 0.006666666666666667,
+    "regret": 1.5763729803916502,
+    "upkeep": 3.105295009101865,
+    "final_reserve": 1.8525541368434657
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.24676276589659768,
+    "upkeep": 17.769888150168164,
+    "final_reserve": 3.119679403297143
+   },
+   "delayed_shock_lying": {
+    "survival": 0.011666666666666667,
+    "regret": 1.6221377352672637,
+    "upkeep": 2.8068530017230664,
+    "final_reserve": 9.217102956867647
+   }
+  },
+  "switchable:00100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.5941355211543144,
+    "upkeep": 0.2524001249476828,
+    "final_reserve": 13.646550550544694
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.16833333333333333,
+    "regret": 0.6042578271363385,
+    "upkeep": 1.1109606940849976,
+    "final_reserve": 13.039326433743193
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.187199215488415,
+    "upkeep": 0.22429999999999997,
+    "final_reserve": 18.606223875224497
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.8491951962154776,
+    "upkeep": 0.23197777737744663,
+    "final_reserve": 8.042998255700724
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.3291536822599763,
+    "upkeep": 8.869593998914844,
+    "final_reserve": 12.649214430915142
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.82286238002472,
+    "upkeep": 0.23085092643945265,
+    "final_reserve": 9.327490882016576
+   }
+  },
+  "switchable:00101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.5939273335615813,
+    "upkeep": 0.5035060037360358,
+    "final_reserve": 9.03887429796213
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.16833333333333333,
+    "regret": 0.6042578271363385,
+    "upkeep": 2.2219213881699953,
+    "final_reserve": 6.050959067380697
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.186124761350381,
+    "upkeep": 0.4876,
+    "final_reserve": 7.749238720468036
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.856173046883528,
+    "upkeep": 0.4641633274657001,
+    "final_reserve": 1.485737939817079
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.1653868923760584,
+    "upkeep": 17.73966064706822,
+    "final_reserve": 3.5160983372395216
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.82286238002472,
+    "upkeep": 0.4617018528789053,
+    "final_reserve": 8.030876731883334
+   }
+  },
+  "switchable:00110": {
+   "drift_lying_delay": {
+    "survival": 1.0,
+    "regret": 0.44170481108295917,
+    "upkeep": 17.735406447154578,
+    "final_reserve": 14.276921902972044
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.3516666666666667,
+    "regret": 0.5117989255303235,
+    "upkeep": 2.30193857337658,
+    "final_reserve": 9.039043732537198
+   },
+   "regime_delay_lying": {
+    "survival": 0.9416666666666667,
+    "regret": 0.555619917631185,
+    "upkeep": 17.474800000000002,
+    "final_reserve": 13.416639567746271
+   },
+   "all_hostile": {
+    "survival": 0.0033333333333333335,
+    "regret": 1.3203087938554836,
+    "upkeep": 3.6379049882964365,
+    "final_reserve": 2.55701419716065
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.21358971506399607,
+    "upkeep": 17.741199093388797,
+    "final_reserve": 3.29764718882322
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0016666666666666668,
+    "regret": 1.5170876987175768,
+    "upkeep": 2.8510203241235637,
+    "final_reserve": 5.2880163197588805
+   }
+  },
+  "switchable:00111": {
+   "drift_lying_delay": {
+    "survival": 0.9983333333333333,
+    "regret": 0.29540319227366524,
+    "upkeep": 26.560730703558722,
+    "final_reserve": 5.068275264594347
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.3516666666666667,
+    "regret": 0.5117989255303235,
+    "upkeep": 3.45290786006487,
+    "final_reserve": 3.3748369636573154
+   },
+   "regime_delay_lying": {
+    "survival": 0.9966666666666667,
+    "regret": 0.8122281137068418,
+    "upkeep": 26.969099999999965,
+    "final_reserve": 2.342987041668419
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.3130432830686483,
+    "upkeep": 5.4434711401415505,
+    "final_reserve": -7.243148738262588
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.1869640723304713,
+    "upkeep": 15.659381745977647,
+    "final_reserve": -6.488170353193911
+   },
+   "delayed_shock_lying": {
+    "survival": 0.06833333333333333,
+    "regret": 1.4058009204759472,
+    "upkeep": 6.392876809385575,
+    "final_reserve": 0.0719042348766247
+   }
+  },
+  "switchable:01000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.798158146996918,
+    "upkeep": 0.2278548687493217,
+    "final_reserve": 13.466201733522537
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.028333333333333332,
+    "regret": 1.0457988346042892,
+    "upkeep": 1.1758885829964025,
+    "final_reserve": 8.84106291090087
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.4726414266653745,
+    "upkeep": 0.20725,
+    "final_reserve": 16.115751141055256
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0224826129152635,
+    "upkeep": 0.20640696750050208,
+    "final_reserve": 6.85757128907414
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.8833333333333333,
+    "regret": 0.678949340135955,
+    "upkeep": 8.463212386401548,
+    "final_reserve": 11.089251607762966
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.077844622881947,
+    "upkeep": 0.2153677258777878,
+    "final_reserve": 7.458657145347791
+   }
+  },
+  "switchable:01001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7944828620839073,
+    "upkeep": 0.455641055763614,
+    "final_reserve": 7.833336448336063
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.028333333333333332,
+    "regret": 1.0457988346042892,
+    "upkeep": 2.351777165992805,
+    "final_reserve": 0.040885405550027155
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.352789265433498,
+    "upkeep": 0.43929999999999997,
+    "final_reserve": 7.18635655621485
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0240729879809667,
+    "upkeep": 0.4133489956743858,
+    "final_reserve": 0.38949622281399543
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.4395481460225285,
+    "upkeep": 17.715865554639795,
+    "final_reserve": 2.1891199672354005
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.077844622881947,
+    "upkeep": 0.4307354517555756,
+    "final_reserve": 6.550451288955611
+   }
+  },
+  "switchable:01010": {
+   "drift_lying_delay": {
+    "survival": 0.5133333333333333,
+    "regret": 1.065844720104834,
+    "upkeep": 13.324836177006663,
+    "final_reserve": 10.213058929931655
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.08666666666666667,
+    "regret": 0.6983510071142311,
+    "upkeep": 2.278129150254021,
+    "final_reserve": 2.9849072285488205
+   },
+   "regime_delay_lying": {
+    "survival": 0.11166666666666666,
+    "regret": 0.9542502871987809,
+    "upkeep": 7.894899999999999,
+    "final_reserve": 10.457212802835278
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.7087730156896082,
+    "upkeep": 2.3055774129961213,
+    "final_reserve": 1.9168861311928678
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.3616617430347849,
+    "upkeep": 17.762290377211034,
+    "final_reserve": 2.6102317791324268
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.7739640305010438,
+    "upkeep": 1.826160239201464,
+    "final_reserve": 6.259748860101729
+   }
+  },
+  "switchable:01011": {
+   "drift_lying_delay": {
+    "survival": 0.895,
+    "regret": 0.7012388877636407,
+    "upkeep": 24.64092477508582,
+    "final_reserve": 3.3046146903607263
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.08666666666666667,
+    "regret": 0.6983510071142311,
+    "upkeep": 3.417193725381032,
+    "final_reserve": -4.879836371897531
+   },
+   "regime_delay_lying": {
+    "survival": 0.37666666666666665,
+    "regret": 0.9594051323635432,
+    "upkeep": 17.51819999999998,
+    "final_reserve": 1.0941043791589478
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.6760047210997635,
+    "upkeep": 3.8266991876268714,
+    "final_reserve": -7.6252143408854955
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.19123001713631452,
+    "upkeep": 15.616936303682168,
+    "final_reserve": -6.537940790800703
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0016666666666666668,
+    "regret": 1.7544051984681481,
+    "upkeep": 3.2442905701500733,
+    "final_reserve": -0.8714428026078459
+   }
+  },
+  "switchable:01100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6602595236321345,
+    "upkeep": 0.4973930066104153,
+    "final_reserve": 3.0833407722016917
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.15666666666666668,
+    "regret": 0.6420679845853786,
+    "upkeep": 2.2096684732964444,
+    "final_reserve": 5.616120190335726
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.2105559194973057,
+    "upkeep": 0.40469999999999995,
+    "final_reserve": 7.935551038632778
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.8992512083421875,
+    "upkeep": 0.45627462706702543,
+    "final_reserve": -1.9994981902326345
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.41568315308856635,
+    "upkeep": 17.744559386008,
+    "final_reserve": 2.384866425093449
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.8674861180698725,
+    "upkeep": 0.45106992264702667,
+    "final_reserve": -0.5949154185670122
+   }
+  },
+  "switchable:01101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.654398361496832,
+    "upkeep": 0.7450575605882247,
+    "final_reserve": -1.2035192116020854
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.15666666666666668,
+    "regret": 0.6420679845853786,
+    "upkeep": 3.314502709944667,
+    "final_reserve": -1.4767955785432842
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.2440363519052346,
+    "upkeep": 0.6773999999999999,
+    "final_reserve": -1.5662983548061165
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.9059650297928767,
+    "upkeep": 0.685997706683986,
+    "final_reserve": -8.570979758590092
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.1764974421342425,
+    "upkeep": 15.704031369764426,
+    "final_reserve": -6.389759320766149
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.8674861180698725,
+    "upkeep": 0.6766048839705397,
+    "final_reserve": -1.9516170239044686
+   }
+  },
+  "switchable:01110": {
+   "drift_lying_delay": {
+    "survival": 0.9933333333333333,
+    "regret": 0.7504036226307346,
+    "upkeep": 26.591473723421398,
+    "final_reserve": 2.987131116458778
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.32166666666666666,
+    "regret": 0.5094267881797647,
+    "upkeep": 3.273412149888849,
+    "final_reserve": 3.165347555702174
+   },
+   "regime_delay_lying": {
+    "survival": 0.3333333333333333,
+    "regret": 0.7439337469769889,
+    "upkeep": 16.72784999999998,
+    "final_reserve": 1.6918456448810166
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.4654448202870034,
+    "upkeep": 3.915962710126723,
+    "final_reserve": -7.225328451049533
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.28604872265415937,
+    "upkeep": 15.23804029996275,
+    "final_reserve": -7.030758376356213
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.6771189885174878,
+    "upkeep": 3.3430532014939076,
+    "final_reserve": -4.206796400590127
+   }
+  },
+  "switchable:01111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.3149042822828595,
+    "upkeep": 22.38233834383545,
+    "final_reserve": -4.526524124361058
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.32166666666666666,
+    "regret": 0.5094267881797647,
+    "upkeep": 4.364549533185133,
+    "final_reserve": -2.557834557475344
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.7029329727998914,
+    "upkeep": 18.41339999999998,
+    "final_reserve": -6.541067496646603
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.440355048007397,
+    "upkeep": 5.563544208700978,
+    "final_reserve": -16.48704579263727
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.13707766986045225,
+    "upkeep": 12.010730163378252,
+    "final_reserve": -16.119957299767357
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.623885393732999,
+    "upkeep": 5.5310651538652795,
+    "final_reserve": -10.042750475975186
+   }
+  },
+  "switchable:10000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6868286776008623,
+    "upkeep": 0.23762189550328996,
+    "final_reserve": 13.107211110937127
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.7833333333333333,
+    "regret": 0.43896029361833094,
+    "upkeep": 3.811329838563703,
+    "final_reserve": 15.77017437221529
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0911583454438616,
+    "upkeep": 0.245,
+    "final_reserve": 16.802418011607756
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.76430260858714,
+    "upkeep": 0.22131450300224387,
+    "final_reserve": 7.7229892747891
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.5401501867392288,
+    "upkeep": 8.871496114614983,
+    "final_reserve": 11.674609247464733
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.7943172205304654,
+    "upkeep": 0.23319877177840823,
+    "final_reserve": 8.587338945521497
+   }
+  },
+  "switchable:10001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.697091532043424,
+    "upkeep": 0.47605196064048216,
+    "final_reserve": 7.783799204927172
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.7833333333333333,
+    "regret": 0.43896029361833094,
+    "upkeep": 7.622659677127406,
+    "final_reserve": 9.904462843043254
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 2.9614563781423024,
+    "upkeep": 0.5139,
+    "final_reserve": 7.352542059214302
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.7555243383747827,
+    "upkeep": 0.4427466312022929,
+    "final_reserve": 1.2912688270920258
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.32686646895918336,
+    "upkeep": 17.79225591078026,
+    "final_reserve": 2.736844978903414
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.7943172205304654,
+    "upkeep": 0.46639754355681645,
+    "final_reserve": 7.263789319447199
+   }
+  },
+  "switchable:10010": {
+   "drift_lying_delay": {
+    "survival": 0.89,
+    "regret": 0.8142956949332482,
+    "upkeep": 16.7895045007245,
+    "final_reserve": 12.38076526449739
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.915,
+    "regret": 0.282035961722439,
+    "upkeep": 5.852720465865477,
+    "final_reserve": 13.882138205076547
+   },
+   "regime_delay_lying": {
+    "survival": 0.9333333333333333,
+    "regret": 0.5476974161385935,
+    "upkeep": 17.461000000000002,
+    "final_reserve": 13.474964654481116
+   },
+   "all_hostile": {
+    "survival": 0.105,
+    "regret": 1.1579513668880166,
+    "upkeep": 8.474490943835471,
+    "final_reserve": 3.758327425565309
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.2320464413364986,
+    "upkeep": 17.729561189689644,
+    "final_reserve": 3.2262298242961105
+   },
+   "delayed_shock_lying": {
+    "survival": 0.028333333333333332,
+    "regret": 1.4273363441180278,
+    "upkeep": 3.9663609160590463,
+    "final_reserve": 5.23029858010979
+   }
+  },
+  "switchable:10011": {
+   "drift_lying_delay": {
+    "survival": 0.975,
+    "regret": 0.4894892174696683,
+    "upkeep": 26.029677948804782,
+    "final_reserve": 4.222181010897208
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.915,
+    "regret": 0.282035961722439,
+    "upkeep": 8.779080698798214,
+    "final_reserve": 9.560119706312138
+   },
+   "regime_delay_lying": {
+    "survival": 0.9233333333333333,
+    "regret": 0.6163371174089932,
+    "upkeep": 26.21339999999997,
+    "final_reserve": 3.181236371612284
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.0243227703630338,
+    "upkeep": 12.468923173324411,
+    "final_reserve": -4.915811291932777
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.11415054034400972,
+    "upkeep": 16.008361459460932,
+    "final_reserve": -6.116374454351108
+   },
+   "delayed_shock_lying": {
+    "survival": 0.3466666666666667,
+    "regret": 1.173429856487819,
+    "upkeep": 12.091977172761826,
+    "final_reserve": 1.5310082360028552
+   }
+  },
+  "switchable:10100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.471752586086125,
+    "upkeep": 0.5195755924202471,
+    "final_reserve": 4.484115300496086
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9216666666666666,
+    "regret": 0.22456165455312183,
+    "upkeep": 4.2632531308580655,
+    "final_reserve": 15.836433403480218
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0146225443251224,
+    "upkeep": 0.5253000000000001,
+    "final_reserve": 7.932938311516986
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.51159164079406,
+    "upkeep": 0.48470626155750723,
+    "final_reserve": -0.9421389877007116
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.27705517804422525,
+    "upkeep": 17.692533767461015,
+    "final_reserve": 3.0607179313399677
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.5461487844870128,
+    "upkeep": 0.4953961393221683,
+    "final_reserve": 0.6103909646422696
+   }
+  },
+  "switchable:10101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.447867690190539,
+    "upkeep": 0.7757911795639688,
+    "final_reserve": -0.8825094360577085
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9216666666666666,
+    "regret": 0.22456165455312183,
+    "upkeep": 6.3948796962870995,
+    "final_reserve": 12.335165907920098
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 2.8934074743507083,
+    "upkeep": 0.8324999999999999,
+    "final_reserve": -1.7097473071593154
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.51203943650861,
+    "upkeep": 0.7277658440075925,
+    "final_reserve": -7.426458221275459
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.06469027819694866,
+    "upkeep": 16.288985864612613,
+    "final_reserve": -5.829024153787774
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.5461487844870128,
+    "upkeep": 0.7430942089832524,
+    "final_reserve": -1.1589601293963065
+   }
+  },
+  "switchable:10110": {
+   "drift_lying_delay": {
+    "survival": 1.0,
+    "regret": 0.467690428133299,
+    "upkeep": 26.55696578777773,
+    "final_reserve": 4.338427285622443
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.91,
+    "regret": 0.1952139906984944,
+    "upkeep": 4.938371943157636,
+    "final_reserve": 13.75704228859932
+   },
+   "regime_delay_lying": {
+    "survival": 1.0,
+    "regret": 0.2345011008407587,
+    "upkeep": 26.999999999999964,
+    "final_reserve": 4.94474504621665
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.8729637301026063,
+    "upkeep": 15.121576551431062,
+    "final_reserve": -4.796295115125636
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.163793031190885,
+    "upkeep": 15.827086014465042,
+    "final_reserve": -6.327245788644699
+   },
+   "delayed_shock_lying": {
+    "survival": 0.22166666666666668,
+    "regret": 1.239346564979815,
+    "upkeep": 11.395957731634859,
+    "final_reserve": -3.0980736673585736
+   }
+  },
+  "switchable:10111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.13512351242658766,
+    "upkeep": 24.00497892649033,
+    "final_reserve": -3.8977292072692746
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.91,
+    "regret": 0.1952139906984944,
+    "upkeep": 6.584495924210181,
+    "final_reserve": 10.709471267411503
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.3028791290584438,
+    "upkeep": 21.621000000000002,
+    "final_reserve": -5.041727887730527
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.6168376617923101,
+    "upkeep": 13.405857411371402,
+    "final_reserve": -11.546717882809372
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.05693678165059237,
+    "upkeep": 12.240344303028266,
+    "final_reserve": -15.638343988527255
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 0.8034844632306786,
+    "upkeep": 15.484680831612252,
+    "final_reserve": -6.097169988452194
+   }
+  },
+  "switchable:11000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.707274219709607,
+    "upkeep": 0.4723877956047505,
+    "final_reserve": 2.3853627420672145
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.7566666666666667,
+    "regret": 0.4664719456442248,
+    "upkeep": 7.598671819566729,
+    "final_reserve": 9.426623773822634
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.1713941689370517,
+    "upkeep": 0.4567,
+    "final_reserve": 5.416862930249559
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.777462885678428,
+    "upkeep": 0.43484739812074896,
+    "final_reserve": -2.1447590816393007
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9766666666666667,
+    "regret": 0.6283793461915665,
+    "upkeep": 17.61935452600358,
+    "final_reserve": 1.3900327516317845
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.837957182471001,
+    "upkeep": 0.4593555740468963,
+    "final_reserve": -1.2414115584026701
+   }
+  },
+  "switchable:11001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7132504133770072,
+    "upkeep": 0.7093114732547943,
+    "final_reserve": -2.1347683806413276
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.7566666666666667,
+    "regret": 0.4664719456442248,
+    "upkeep": 11.398007729350095,
+    "final_reserve": 3.4162885511274044
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0678876300727036,
+    "upkeep": 0.72795,
+    "final_reserve": -2.6881822894710523
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.787972422173197,
+    "upkeep": 0.652976556763733,
+    "final_reserve": -8.736247195647733
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.3405444655038834,
+    "upkeep": 14.941896372920086,
+    "final_reserve": -7.218866356869121
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.837957182471001,
+    "upkeep": 0.6890333610703444,
+    "final_reserve": -2.7758034405696996
+   }
+  },
+  "switchable:11010": {
+   "drift_lying_delay": {
+    "survival": 0.6466666666666666,
+    "regret": 1.1088435885479515,
+    "upkeep": 22.256951982693064,
+    "final_reserve": 0.2778890490024462
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.28260195608742605,
+    "upkeep": 8.726714261244094,
+    "final_reserve": 9.563584248031836
+   },
+   "regime_delay_lying": {
+    "survival": 0.5566666666666666,
+    "regret": 0.9858761304772956,
+    "upkeep": 20.722349999999974,
+    "final_reserve": 1.3064785613984111
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.3791464397258397,
+    "upkeep": 6.977345198532686,
+    "final_reserve": -6.023885835949789
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.3390454460113845,
+    "upkeep": 15.01173689609422,
+    "final_reserve": -7.286957477047335
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.5165179267801239,
+    "upkeep": 4.21737123836913,
+    "final_reserve": -4.215946388878477
+   }
+  },
+  "switchable:11011": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.5563633588506476,
+    "upkeep": 20.46410615866948,
+    "final_reserve": -5.2532072350049175
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.28260195608742605,
+    "upkeep": 11.635619014992125,
+    "final_reserve": 5.24189706350548
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.6791876865287868,
+    "upkeep": 18.465399999999985,
+    "final_reserve": -6.441393017404859
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.2444099203697185,
+    "upkeep": 8.829857881044823,
+    "final_reserve": -14.195868594485828
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.11135390272524885,
+    "upkeep": 12.07340050534452,
+    "final_reserve": -15.946472454375272
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.4141040649056837,
+    "upkeep": 7.627409249267577,
+    "final_reserve": -8.747392251570584
+   }
+  },
+  "switchable:11100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.484638508162264,
+    "upkeep": 0.7676461555585458,
+    "final_reserve": -6.402123281279846
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.24398244965007612,
+    "upkeep": 6.771087453660738,
+    "final_reserve": 11.695415123393667
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.165202302696205,
+    "upkeep": 0.72195,
+    "final_reserve": -3.333234686349649
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.554107528509704,
+    "upkeep": 0.7133186254035305,
+    "final_reserve": -10.846672956825177
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.33257864436525364,
+    "upkeep": 15.063319051557952,
+    "final_reserve": -7.166592662237769
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.601132495658084,
+    "upkeep": 0.7340343869181977,
+    "final_reserve": -9.936544965275576
+   }
+  },
+  "switchable:11101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.48654234658165,
+    "upkeep": 1.023394503731981,
+    "final_reserve": -10.912344567217774
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.24398244965007612,
+    "upkeep": 9.028116604880985,
+    "final_reserve": 8.017829169148943
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.025640634199924,
+    "upkeep": 1.0388000000000002,
+    "final_reserve": -11.582163937702884
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.570062534962801,
+    "upkeep": 0.9531739993589857,
+    "final_reserve": -17.44269834643701
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.08128483564782518,
+    "upkeep": 12.167449126117136,
+    "final_reserve": -15.725153123495215
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.601132495658084,
+    "upkeep": 0.9787125158909303,
+    "final_reserve": -11.313329947416827
+   }
+  },
+  "switchable:11110": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.6866680817878209,
+    "upkeep": 19.92413840140747,
+    "final_reserve": -6.963581582890617
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.1941606604307042,
+    "upkeep": 6.580681864782959,
+    "final_reserve": 10.777728323141385
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.693645451382756,
+    "upkeep": 19.10799999999998,
+    "final_reserve": -6.3210057476216095
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.1092801852434957,
+    "upkeep": 9.175512149734956,
+    "final_reserve": -13.999031409959546
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.2363444515885999,
+    "upkeep": 11.830401021964674,
+    "final_reserve": -16.81633543879879
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.3408333614681465,
+    "upkeep": 7.577486644957024,
+    "final_reserve": -13.541538958385402
+   }
+  },
+  "switchable:11111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.2206498677801623,
+    "upkeep": 15.13264890862951,
+    "final_reserve": -13.747621075907134
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.1941606604307042,
+    "upkeep": 8.225852330978698,
+    "final_reserve": 7.743892081395821
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.33793974179015873,
+    "upkeep": 14.068750000000025,
+    "final_reserve": -14.65139632544653
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.9471661759661282,
+    "upkeep": 8.937088081110852,
+    "final_reserve": -22.263335191298115
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.05867546733213135,
+    "upkeep": 9.832822508037083,
+    "final_reserve": -25.45244891789061
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.1521099473413101,
+    "upkeep": 9.529702866065024,
+    "final_reserve": -16.684431922547148
+   }
+  },
+  "fixed:00000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7837262035832167,
+    "upkeep": 0.0,
+    "final_reserve": 23.489106744793432
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.02666666666666667,
+    "regret": 1.023577451801863,
+    "upkeep": 0.0,
+    "final_reserve": 17.82075623477586
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.3388877802685446,
+    "upkeep": 0.0,
+    "final_reserve": 27.271121526443704
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0052051689057437,
+    "upkeep": 0.0,
+    "final_reserve": 16.765624506756097
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.955,
+    "regret": 0.5930709934945714,
+    "upkeep": 0.0,
+    "final_reserve": 21.337985316018656
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.0584605378727456,
+    "upkeep": 0.0,
+    "final_reserve": 17.26276721789586
+   }
+  },
+  "fixed:00001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7790752430452472,
+    "upkeep": 0.29335000000000006,
+    "final_reserve": 17.652499950787853
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.02666666666666667,
+    "regret": 1.023577451801863,
+    "upkeep": 2.3561499999999995,
+    "final_reserve": 7.820756234776051
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.33645500683063,
+    "upkeep": 0.23625,
+    "final_reserve": 16.440818535200616
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.9861694495821056,
+    "upkeep": 0.26915000000000006,
+    "final_reserve": 10.308048850117359
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.4288245560929022,
+    "upkeep": 8.96265,
+    "final_reserve": 12.05939175153923
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.0584605378727456,
+    "upkeep": 0.27205,
+    "final_reserve": 16.416208203986763
+   }
+  },
+  "fixed:00010": {
+   "drift_lying_delay": {
+    "survival": 0.8333333333333334,
+    "regret": 0.7310709775021187,
+    "upkeep": 8.39145,
+    "final_reserve": 22.33774459891096
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.16666666666666666,
+    "regret": 0.6376504707378591,
+    "upkeep": 3.9128000000000003,
+    "final_reserve": 9.19221822041601
+   },
+   "regime_delay_lying": {
+    "survival": 0.49666666666666665,
+    "regret": 0.8404773453541653,
+    "upkeep": 6.527349999999999,
+    "final_reserve": 21.60185503046892
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.3715948867589132,
+    "upkeep": 1.813249999999999,
+    "final_reserve": 11.829342910978918
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.2669374738750089,
+    "upkeep": 9.0,
+    "final_reserve": 12.798781367562398
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.3794460704998306,
+    "upkeep": 1.6959,
+    "final_reserve": 14.129973191067997
+   }
+  },
+  "fixed:00011": {
+   "drift_lying_delay": {
+    "survival": 0.94,
+    "regret": 0.5985372391650096,
+    "upkeep": 17.4243,
+    "final_reserve": 13.212938508463901
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.16666666666666666,
+    "regret": 0.6376504707378591,
+    "upkeep": 7.8256000000000006,
+    "final_reserve": -0.8077817795839751
+   },
+   "regime_delay_lying": {
+    "survival": 0.5,
+    "regret": 1.1357924308402754,
+    "upkeep": 13.1453,
+    "final_reserve": 10.723668960749235
+   },
+   "all_hostile": {
+    "survival": 0.005,
+    "regret": 1.3649678787426784,
+    "upkeep": 3.7165999999999983,
+    "final_reserve": 1.9516571510669314
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.2462213362563083,
+    "upkeep": 18.0,
+    "final_reserve": 2.8920039868465675
+   },
+   "delayed_shock_lying": {
+    "survival": 0.04,
+    "regret": 1.301136018368026,
+    "upkeep": 5.0749,
+    "final_reserve": 9.274262430743226
+   }
+  },
+  "fixed:00100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.570254997944554,
+    "upkeep": 0.3191500000000001,
+    "final_reserve": 13.697243925848646
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.265,
+    "regret": 0.5519468419347912,
+    "upkeep": 4.834350000000001,
+    "final_reserve": 10.459999047387821
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.187199215488415,
+    "upkeep": 0.22429999999999997,
+    "final_reserve": 18.606223875224497
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.8172982185058704,
+    "upkeep": 0.30400000000000005,
+    "final_reserve": 7.953562670458099
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.3286609245939883,
+    "upkeep": 9.0,
+    "final_reserve": 12.521025839326988
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.819990702017802,
+    "upkeep": 0.2876500000000001,
+    "final_reserve": 9.409404075740474
+   }
+  },
+  "fixed:00101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.56680751807218,
+    "upkeep": 0.6362000000000001,
+    "final_reserve": 9.00603897406543
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.265,
+    "regret": 0.5519468419347912,
+    "upkeep": 9.668700000000001,
+    "final_reserve": 0.459999047387837
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.186124761350381,
+    "upkeep": 0.4876,
+    "final_reserve": 7.749238720468036
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.813553579711343,
+    "upkeep": 0.6077000000000002,
+    "final_reserve": 1.4060521283285254
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.16490896051317586,
+    "upkeep": 18.0,
+    "final_reserve": 3.257909677690663
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.819990702017802,
+    "upkeep": 0.5753000000000001,
+    "final_reserve": 7.928180679977261
+   }
+  },
+  "fixed:00110": {
+   "drift_lying_delay": {
+    "survival": 1.0,
+    "regret": 0.42023277430006784,
+    "upkeep": 18.0,
+    "final_reserve": 14.108952515649568
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.35333333333333333,
+    "regret": 0.5265414615969976,
+    "upkeep": 10.9514,
+    "final_reserve": 0.21868181815736354
+   },
+   "regime_delay_lying": {
+    "survival": 0.9416666666666667,
+    "regret": 0.555619917631185,
+    "upkeep": 17.474800000000002,
+    "final_reserve": 13.416639567746271
+   },
+   "all_hostile": {
+    "survival": 0.0033333333333333335,
+    "regret": 1.2294630854489224,
+    "upkeep": 4.389699999999998,
+    "final_reserve": 2.54121469462137
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.21414244300913785,
+    "upkeep": 18.0,
+    "final_reserve": 3.0363590064588326
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.2712279119020227,
+    "upkeep": 4.151499999999999,
+    "final_reserve": 4.2741255365524005
+   }
+  },
+  "fixed:00111": {
+   "drift_lying_delay": {
+    "survival": 1.0,
+    "regret": 0.2724461254040225,
+    "upkeep": 26.999999999999964,
+    "final_reserve": 4.773992435681962
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.5178905450503845,
+    "upkeep": 11.131949999999987,
+    "final_reserve": -9.549330327935314
+   },
+   "regime_delay_lying": {
+    "survival": 0.9966666666666667,
+    "regret": 0.8122281137068418,
+    "upkeep": 26.969099999999965,
+    "final_reserve": 2.342987041668419
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.2096940992489345,
+    "upkeep": 6.636299999999994,
+    "final_reserve": -7.470562064247882
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.18778300925781263,
+    "upkeep": 15.38324999999998,
+    "final_reserve": -6.8781031488876305
+   },
+   "delayed_shock_lying": {
+    "survival": 0.105,
+    "regret": 1.1166822907476712,
+    "upkeep": 10.09829999999999,
+    "final_reserve": -0.10316969310162735
+   }
+  },
+  "fixed:01000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.8035438213321866,
+    "upkeep": 0.28935,
+    "final_reserve": 13.39771608264536
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.028333333333333332,
+    "regret": 1.0533593659301994,
+    "upkeep": 2.342949999999999,
+    "final_reserve": 7.608359948986987
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.4726414266653745,
+    "upkeep": 0.20725,
+    "final_reserve": 16.115751141055256
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0327244053270856,
+    "upkeep": 0.267,
+    "final_reserve": 6.763359662266032
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.8833333333333333,
+    "regret": 0.6791593780781721,
+    "upkeep": 8.5562,
+    "final_reserve": 10.99544189687641
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.086213577367305,
+    "upkeep": 0.2664,
+    "final_reserve": 7.479299027322827
+   }
+  },
+  "fixed:01001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.801804427961099,
+    "upkeep": 0.5781000000000001,
+    "final_reserve": 7.629792758388036
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.028333333333333332,
+    "regret": 1.0533593659301994,
+    "upkeep": 4.685899999999998,
+    "final_reserve": -2.3916400510129887
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.352789265433498,
+    "upkeep": 0.43929999999999997,
+    "final_reserve": 7.18635655621485
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0231717059015066,
+    "upkeep": 0.5338000000000002,
+    "final_reserve": 0.24972281229682486
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.43970293711056474,
+    "upkeep": 17.9023,
+    "final_reserve": 2.0020165409287203
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.086213577367305,
+    "upkeep": 0.5328,
+    "final_reserve": 6.4031262411406535
+   }
+  },
+  "fixed:01010": {
+   "drift_lying_delay": {
+    "survival": 0.54,
+    "regret": 0.9687703953139581,
+    "upkeep": 14.280800000000003,
+    "final_reserve": 10.144023677735373
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.16666666666666666,
+    "regret": 0.6162555599141353,
+    "upkeep": 7.852599999999999,
+    "final_reserve": -0.7217691838533139
+   },
+   "regime_delay_lying": {
+    "survival": 0.11166666666666666,
+    "regret": 0.9542502871987809,
+    "upkeep": 7.894899999999999,
+    "final_reserve": 10.457212802835278
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.5028087362288067,
+    "upkeep": 2.8132999999999995,
+    "final_reserve": 1.9616883147354391
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.3604222181385282,
+    "upkeep": 18.0,
+    "final_reserve": 2.3781000183765757
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.5328665202517326,
+    "upkeep": 2.8705000000000003,
+    "final_reserve": 4.415088919421324
+   }
+  },
+  "fixed:01011": {
+   "drift_lying_delay": {
+    "survival": 0.9433333333333334,
+    "regret": 0.5948449694367928,
+    "upkeep": 26.23844999999997,
+    "final_reserve": 3.280335197944741
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.6091371817889378,
+    "upkeep": 8.936699999999991,
+    "final_reserve": -10.514261936296283
+   },
+   "regime_delay_lying": {
+    "survival": 0.37666666666666665,
+    "regret": 0.9594051323635432,
+    "upkeep": 17.51819999999998,
+    "final_reserve": 1.0941043791589478
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.495070686326858,
+    "upkeep": 4.620299999999997,
+    "final_reserve": -7.7960590093791975
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.18893393197169292,
+    "upkeep": 15.377249999999982,
+    "final_reserve": -6.882560987862153
+   },
+   "delayed_shock_lying": {
+    "survival": 0.006666666666666667,
+    "regret": 1.5012676066485302,
+    "upkeep": 5.525849999999996,
+    "final_reserve": -1.1578591627474433
+   }
+  },
+  "fixed:01100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6349918318982994,
+    "upkeep": 0.6273000000000002,
+    "final_reserve": 3.1652148813345384
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.23333333333333334,
+    "regret": 0.5965214709328511,
+    "upkeep": 9.445000000000002,
+    "final_reserve": 0.139570908168933
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.2105559194973057,
+    "upkeep": 0.40469999999999995,
+    "final_reserve": 7.935551038632778
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.8766899984042626,
+    "upkeep": 0.5958,
+    "final_reserve": -2.094207668501971
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.4154447943636986,
+    "upkeep": 18.0,
+    "final_reserve": 2.1304984253633084
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.855100497615817,
+    "upkeep": 0.5597000000000001,
+    "final_reserve": -0.5310404603084615
+   }
+  },
+  "fixed:01101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6590540010781494,
+    "upkeep": 0.9438,
+    "final_reserve": -1.4041208288931752
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.589450473013104,
+    "upkeep": 10.136099999999988,
+    "final_reserve": -9.661016528529863
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.2440363519052346,
+    "upkeep": 0.6773999999999999,
+    "final_reserve": -1.5662983548061165
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.8708755797359853,
+    "upkeep": 0.8927999999999999,
+    "final_reserve": -8.678032893413826
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.17599762869341182,
+    "upkeep": 15.43349999999998,
+    "final_reserve": -6.7728775643626005
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.855100497615817,
+    "upkeep": 0.8395499999999998,
+    "final_reserve": -2.125333155870854
+   }
+  },
+  "fixed:01110": {
+   "drift_lying_delay": {
+    "survival": 0.9933333333333333,
+    "regret": 0.7249649624793183,
+    "upkeep": 26.966699999999964,
+    "final_reserve": 2.7262751480811143
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.4714349940396892,
+    "upkeep": 11.831549999999986,
+    "final_reserve": -9.19036621177233
+   },
+   "regime_delay_lying": {
+    "survival": 0.3333333333333333,
+    "regret": 0.7439337469769889,
+    "upkeep": 16.72784999999998,
+    "final_reserve": 1.6918456448810166
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.3674713095002418,
+    "upkeep": 4.630199999999997,
+    "final_reserve": -7.431148828147639
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.2837396617709396,
+    "upkeep": 14.975549999999982,
+    "final_reserve": -7.426243922069648
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.44447050602159,
+    "upkeep": 4.9271999999999965,
+    "final_reserve": -5.655021221744369
+   }
+  },
+  "fixed:01111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.27248872388690937,
+    "upkeep": 21.8564,
+    "final_reserve": -4.882155530828397
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.45852410980607783,
+    "upkeep": 9.942399999999987,
+    "final_reserve": -18.750814188102655
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.7029329727998914,
+    "upkeep": 18.41339999999998,
+    "final_reserve": -6.541067496646603
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.335911206899543,
+    "upkeep": 6.464399999999995,
+    "final_reserve": -16.700603470052332
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.13638638465983768,
+    "upkeep": 11.76019999999998,
+    "final_reserve": -16.677109996958297
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.3713352510876888,
+    "upkeep": 8.177999999999992,
+    "final_reserve": -10.406030130061566
+   }
+  },
+  "fixed:10000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6711472895709645,
+    "upkeep": 0.3052500000000001,
+    "final_reserve": 13.022555668173192
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9066666666666666,
+    "regret": 0.39453012395017095,
+    "upkeep": 8.558449999999999,
+    "final_reserve": 12.071503254232484
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0911583454438616,
+    "upkeep": 0.245,
+    "final_reserve": 16.802418011607756
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.7489078864175465,
+    "upkeep": 0.28785000000000005,
+    "final_reserve": 7.661153387010983
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9916666666666667,
+    "regret": 0.5398529429802666,
+    "upkeep": 8.97555,
+    "final_reserve": 11.571878813363279
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.7731373094997167,
+    "upkeep": 0.29350000000000004,
+    "final_reserve": 8.857354365275997
+   }
+  },
+  "fixed:10001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.6806985495298497,
+    "upkeep": 0.6111000000000001,
+    "final_reserve": 7.69613019226882
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9066666666666666,
+    "regret": 0.39453012395017095,
+    "upkeep": 17.116899999999998,
+    "final_reserve": 2.071503254232508
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 2.9614563781423024,
+    "upkeep": 0.5139,
+    "final_reserve": 7.352542059214302
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.7383864303155385,
+    "upkeep": 0.5754000000000001,
+    "final_reserve": 1.1607764398348632
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.3265510748089958,
+    "upkeep": 18.0,
+    "final_reserve": 2.5305201633594767
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.7731373094997167,
+    "upkeep": 0.5870000000000001,
+    "final_reserve": 7.179650467281785
+   }
+  },
+  "fixed:10010": {
+   "drift_lying_delay": {
+    "survival": 0.905,
+    "regret": 0.7542077071388741,
+    "upkeep": 17.2975,
+    "final_reserve": 12.342076749047093
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9716666666666667,
+    "regret": 0.16554392017237812,
+    "upkeep": 17.721600000000002,
+    "final_reserve": 3.1941987089327966
+   },
+   "regime_delay_lying": {
+    "survival": 0.9333333333333333,
+    "regret": 0.5476974161385935,
+    "upkeep": 17.461000000000002,
+    "final_reserve": 13.474964654481116
+   },
+   "all_hostile": {
+    "survival": 0.11333333333333333,
+    "regret": 0.9934902446313887,
+    "upkeep": 9.3394,
+    "final_reserve": 3.845956861420697
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.23017563917149295,
+    "upkeep": 18.0,
+    "final_reserve": 2.9642096237282325
+   },
+   "delayed_shock_lying": {
+    "survival": 0.043333333333333335,
+    "regret": 1.1247165567353357,
+    "upkeep": 6.709899999999998,
+    "final_reserve": 5.012585935382855
+   }
+  },
+  "fixed:10011": {
+   "drift_lying_delay": {
+    "survival": 0.995,
+    "regret": 0.4207457221456707,
+    "upkeep": 26.905799999999967,
+    "final_reserve": 4.101005616656894
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.16514303107639933,
+    "upkeep": 15.35969999999998,
+    "final_reserve": -6.809354999211819
+   },
+   "regime_delay_lying": {
+    "survival": 0.9233333333333333,
+    "regret": 0.6163371174089932,
+    "upkeep": 26.21339999999997,
+    "final_reserve": 3.181236371612284
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.836877161868786,
+    "upkeep": 13.825949999999985,
+    "final_reserve": -4.900811489288559
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.11087024488284901,
+    "upkeep": 15.72449999999998,
+    "final_reserve": -6.511090428972273
+   },
+   "delayed_shock_lying": {
+    "survival": 0.6383333333333333,
+    "regret": 0.7616662707560872,
+    "upkeep": 20.830049999999975,
+    "final_reserve": 2.1509858630118077
+   }
+  },
+  "fixed:10100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.4537723998108634,
+    "upkeep": 0.6828000000000001,
+    "final_reserve": 4.562942114347512
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.99,
+    "regret": 0.12031595636602252,
+    "upkeep": 17.9043,
+    "final_reserve": 3.441067623075208
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0146225443251224,
+    "upkeep": 0.5253000000000001,
+    "final_reserve": 7.932938311516986
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.483322629582962,
+    "upkeep": 0.6561000000000002,
+    "final_reserve": -0.9863533477733836
+   },
+   "noise_scarcity_drift": {
+    "survival": 1.0,
+    "regret": 0.2759839816523645,
+    "upkeep": 18.0,
+    "final_reserve": 2.758072082564309
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.5321776846149224,
+    "upkeep": 0.6406000000000002,
+    "final_reserve": -0.10745123994356945
+   }
+  },
+  "fixed:10101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.4485466310316233,
+    "upkeep": 1.02285,
+    "final_reserve": -1.2564767467045495
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.12091540986282899,
+    "upkeep": 15.646499999999982,
+    "final_reserve": -6.562080955938275
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 2.8934074743507083,
+    "upkeep": 0.8324999999999999,
+    "final_reserve": -1.7097473071593154
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.4936502707336334,
+    "upkeep": 0.9846,
+    "final_reserve": -7.598856789241654
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.06284786802693998,
+    "upkeep": 15.943049999999978,
+    "final_reserve": -6.286061174251247
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.5321776846149224,
+    "upkeep": 0.9609,
+    "final_reserve": -1.4777077579443088
+   }
+  },
+  "fixed:10110": {
+   "drift_lying_delay": {
+    "survival": 1.0,
+    "regret": 0.44375177729336523,
+    "upkeep": 26.999999999999964,
+    "final_reserve": 4.003117002179921
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.10972354244828708,
+    "upkeep": 15.72989999999998,
+    "final_reserve": -6.499029605978668
+   },
+   "regime_delay_lying": {
+    "survival": 1.0,
+    "regret": 0.2345011008407587,
+    "upkeep": 26.999999999999964,
+    "final_reserve": 4.94474504621665
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.7672487705641811,
+    "upkeep": 16.20284999999998,
+    "final_reserve": -4.994053297226331
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.16084747230550347,
+    "upkeep": 15.50099999999998,
+    "final_reserve": -6.807778183107191
+   },
+   "delayed_shock_lying": {
+    "survival": 0.335,
+    "regret": 1.1227171653098205,
+    "upkeep": 18.243449999999974,
+    "final_reserve": -2.3089912922296296
+   }
+  },
+  "fixed:10111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.09965149334743933,
+    "upkeep": 23.198600000000017,
+    "final_reserve": -4.376289290526089
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.10769265493683285,
+    "upkeep": 11.823599999999981,
+    "final_reserve": -16.490570392735858
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.3028791290584438,
+    "upkeep": 21.621000000000002,
+    "final_reserve": -5.041727887730527
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.48125137539179375,
+    "upkeep": 13.949999999999967,
+    "final_reserve": -11.72307957347532
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.0546369464791922,
+    "upkeep": 11.93899999999998,
+    "final_reserve": -16.27738082501321
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 0.47258745329601,
+    "upkeep": 19.659399999999994,
+    "final_reserve": -5.7053777053454455
+   }
+  },
+  "fixed:11000": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.686169923349877,
+    "upkeep": 0.6067000000000001,
+    "final_reserve": 2.4352830084311647
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.88,
+    "regret": 0.425100019957398,
+    "upkeep": 16.839399999999998,
+    "final_reserve": 1.8638634513258985
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.1713941689370517,
+    "upkeep": 0.4567,
+    "final_reserve": 5.416862930249559
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.770886595606089,
+    "upkeep": 0.5663000000000001,
+    "final_reserve": -2.3066193004087903
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.9766666666666667,
+    "regret": 0.628277361139523,
+    "upkeep": 17.825,
+    "final_reserve": 1.1848175565215748
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.815265408459859,
+    "upkeep": 0.5772,
+    "final_reserve": -1.3786268638063728
+   }
+  },
+  "fixed:11001": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.686434835322252,
+    "upkeep": 0.9105,
+    "final_reserve": -2.2716634412879
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.42221481306937125,
+    "upkeep": 13.975649999999987,
+    "final_reserve": -8.09455923009864
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.0678876300727036,
+    "upkeep": 0.72795,
+    "final_reserve": -2.6881822894710523
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.7750312678035978,
+    "upkeep": 0.8507999999999999,
+    "final_reserve": -8.955331930953019
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.34049483797995966,
+    "upkeep": 14.747399999999983,
+    "final_reserve": -7.534732594483042
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.815265408459859,
+    "upkeep": 0.8658,
+    "final_reserve": -2.9278352258280393
+   }
+  },
+  "fixed:11010": {
+   "drift_lying_delay": {
+    "survival": 0.665,
+    "regret": 1.0363097097348422,
+    "upkeep": 23.229599999999973,
+    "final_reserve": 0.15819125554806332
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.16152995636498477,
+    "upkeep": 15.416699999999983,
+    "final_reserve": -6.819210094520065
+   },
+   "regime_delay_lying": {
+    "survival": 0.5566666666666666,
+    "regret": 0.9858761304772956,
+    "upkeep": 20.722349999999974,
+    "final_reserve": 1.3064785613984111
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.1778547179149987,
+    "upkeep": 8.043899999999992,
+    "final_reserve": -6.0282411966679685
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.3330333638847684,
+    "upkeep": 14.77784999999998,
+    "final_reserve": -7.6832425741123265
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.2260212407180773,
+    "upkeep": 7.256849999999994,
+    "final_reserve": -5.679258209594348
+   }
+  },
+  "fixed:11011": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.45462705803149334,
+    "upkeep": 20.579999999999995,
+    "final_reserve": -5.457951373529064
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.1600032007839217,
+    "upkeep": 11.674999999999981,
+    "final_reserve": -16.80011349453088
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.6791876865287868,
+    "upkeep": 18.465399999999985,
+    "final_reserve": -6.441393017404859
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.0374247432957018,
+    "upkeep": 10.063199999999984,
+    "final_reserve": -14.15505196933945
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.10622546790003924,
+    "upkeep": 11.82759999999998,
+    "final_reserve": -16.483651064039417
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.0425705925612727,
+    "upkeep": 12.527199999999988,
+    "final_reserve": -8.495989499350511
+   }
+  },
+  "fixed:11100": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.4941225905376565,
+    "upkeep": 1.00455,
+    "final_reserve": -5.945104568488545
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.15173908078908796,
+    "upkeep": 15.48704999999998,
+    "final_reserve": -6.704620365191896
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.165202302696205,
+    "upkeep": 0.72195,
+    "final_reserve": -3.333234686349649
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.536055199694747,
+    "upkeep": 0.9619500000000001,
+    "final_reserve": -11.070833012748608
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.32735611700627953,
+    "upkeep": 14.797649999999981,
+    "final_reserve": -7.6297443059658265
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.584082266040976,
+    "upkeep": 0.9383999999999999,
+    "final_reserve": -10.087161307320917
+   }
+  },
+  "fixed:11101": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.499192267602037,
+    "upkeep": 1.3412000000000002,
+    "final_reserve": -11.33898113063957
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.1485945542478865,
+    "upkeep": 11.722199999999981,
+    "final_reserve": -16.653908141117693
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.025640634199924,
+    "upkeep": 1.0388000000000002,
+    "final_reserve": -11.582163937702884
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.5316007354302816,
+    "upkeep": 1.2834000000000003,
+    "final_reserve": -17.687971902992548
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.07889989314876199,
+    "upkeep": 11.879999999999981,
+    "final_reserve": -16.32143691753899
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.584082266040976,
+    "upkeep": 1.2512,
+    "final_reserve": -11.60211410203651
+   }
+  },
+  "fixed:11110": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.6263560741101153,
+    "upkeep": 19.504399999999983,
+    "final_reserve": -7.374570229385532
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.10611454832425611,
+    "upkeep": 11.828199999999981,
+    "final_reserve": -16.538412527266626
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.693645451382756,
+    "upkeep": 19.10799999999998,
+    "final_reserve": -6.3210057476216095
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.9595849870058809,
+    "upkeep": 10.215599999999986,
+    "final_reserve": -14.167311856412532
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.22522195207928994,
+    "upkeep": 11.573399999999985,
+    "final_reserve": -17.461357326407832
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.1038410413332402,
+    "upkeep": 11.065199999999985,
+    "final_reserve": -14.14877254517401
+   }
+  },
+  "fixed:11111": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.1477110121047115,
+    "upkeep": 14.615750000000025,
+    "final_reserve": -14.324998796434896
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.0,
+    "regret": 0.1069191442077179,
+    "upkeep": 9.485500000000012,
+    "final_reserve": -26.560138820624267
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.33793974179015873,
+    "upkeep": 14.068750000000025,
+    "final_reserve": -14.65139632544653
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.768134645856846,
+    "upkeep": 9.683250000000012,
+    "final_reserve": -22.42368198887375
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.056315689270014554,
+    "upkeep": 9.594000000000012,
+    "final_reserve": -26.25671958379753
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 0.7862395679042173,
+    "upkeep": 11.814000000000018,
+    "final_reserve": -16.61005718290198
+   }
+  }
+ },
+ "alts": {
+  "generalist": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 1.9297551335501335,
+    "upkeep": 2.1376304961469668,
+    "final_reserve": -14.78936370019539
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.8933333333333333,
+    "regret": 0.27825158096759084,
+    "upkeep": 10.752057690766613,
+    "final_reserve": 4.648708934371072
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 2.2681001476436777,
+    "upkeep": 2.408749999999999,
+    "final_reserve": -15.110671426054429
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 2.0913160069642776,
+    "upkeep": 1.8389812508503296,
+    "final_reserve": -21.32485447338019
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.10676159825746846,
+    "upkeep": 9.736774785520195,
+    "final_reserve": -25.779990553220344
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 2.1153573793547036,
+    "upkeep": 1.8397619139761054,
+    "final_reserve": -15.629309863023519
+   }
+  },
+  "merged_memory_watcher": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.2218725118383676,
+    "upkeep": 15.137166377838009,
+    "final_reserve": -13.828833453226043
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.19321747216354454,
+    "upkeep": 8.185915669641846,
+    "final_reserve": 7.787491829770044
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.3075837923844355,
+    "upkeep": 14.154500000000022,
+    "final_reserve": -14.599379317482432
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.9033004875901952,
+    "upkeep": 9.267368544929113,
+    "final_reserve": -21.967741436433517
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.062141463741581686,
+    "upkeep": 9.825026523401384,
+    "final_reserve": -25.484513180701644
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.1193509358757046,
+    "upkeep": 9.721048059190387,
+    "final_reserve": -16.99427512484237
+   }
+  },
+  "single_memory": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.25650042838178205,
+    "upkeep": 14.999216741119392,
+    "final_reserve": -13.840103967973507
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9116666666666666,
+    "regret": 0.1989309676695025,
+    "upkeep": 8.450224484767851,
+    "final_reserve": 7.446746577696292
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.4953143077297092,
+    "upkeep": 13.463000000000022,
+    "final_reserve": -15.146973546578538
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.101909117798837,
+    "upkeep": 7.955483725252079,
+    "final_reserve": -23.234280006957167
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.06641835608158458,
+    "upkeep": 9.81464628884779,
+    "final_reserve": -25.495526164875823
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.2874438766086826,
+    "upkeep": 8.309715830813152,
+    "final_reserve": -17.516018724158464
+   }
+  },
+  "distributed_monitor": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.2669681309823031,
+    "upkeep": 14.986142729966138,
+    "final_reserve": -14.119648846264548
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.1941606604307042,
+    "upkeep": 8.225852330978698,
+    "final_reserve": 7.743892081395821
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.3910450552680508,
+    "upkeep": 13.921500000000023,
+    "final_reserve": -14.7814359533876
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 0.9670595511835416,
+    "upkeep": 8.844554762714846,
+    "final_reserve": -22.39638346925121
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.07916352416958385,
+    "upkeep": 9.79552520575788,
+    "final_reserve": -25.600084634259115
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.1844587730327025,
+    "upkeep": 9.206631326499691,
+    "final_reserve": -17.678277066687663
+   }
+  },
+  "robust_no_watcher": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 0.6866680817878209,
+    "upkeep": 19.92413840140747,
+    "final_reserve": -6.963581582890617
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.9133333333333333,
+    "regret": 0.1941606604307042,
+    "upkeep": 6.580681864782959,
+    "final_reserve": 10.777728323141385
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 0.693645451382756,
+    "upkeep": 19.10799999999998,
+    "final_reserve": -6.3210057476216095
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 1.1092801852434957,
+    "upkeep": 9.175512149734956,
+    "final_reserve": -13.999031409959546
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.0,
+    "regret": 0.2363444515885999,
+    "upkeep": 11.830401021964674,
+    "final_reserve": -16.81633543879879
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 1.3408333614681465,
+    "upkeep": 7.577486644957024,
+    "final_reserve": -13.541538958385402
+   }
+  },
+  "resource_only": {
+   "drift_lying_delay": {
+    "survival": 0.0,
+    "regret": 2.7837262035832167,
+    "upkeep": 0.0,
+    "final_reserve": 23.489106744793432
+   },
+   "shock_burst_scarcity": {
+    "survival": 0.02666666666666667,
+    "regret": 1.023577451801863,
+    "upkeep": 0.0,
+    "final_reserve": 17.82075623477586
+   },
+   "regime_delay_lying": {
+    "survival": 0.0,
+    "regret": 3.3388877802685446,
+    "upkeep": 0.0,
+    "final_reserve": 27.271121526443704
+   },
+   "all_hostile": {
+    "survival": 0.0,
+    "regret": 3.0052051689057437,
+    "upkeep": 0.0,
+    "final_reserve": 16.765624506756097
+   },
+   "noise_scarcity_drift": {
+    "survival": 0.955,
+    "regret": 0.5930709934945714,
+    "upkeep": 0.0,
+    "final_reserve": 21.337985316018656
+   },
+   "delayed_shock_lying": {
+    "survival": 0.0,
+    "regret": 3.0584605378727456,
+    "upkeep": 0.0,
+    "final_reserve": 17.26276721789586
+   }
+  }
+ },
+ "contrasts": {
+  "full_composite_survival": 0.15222222222222223,
+  "full_by_env": {
+   "drift_lying_delay": 0.0,
+   "shock_burst_scarcity": 0.9133333333333333,
+   "regime_delay_lying": 0.0,
+   "all_hostile": 0.0,
+   "noise_scarcity_drift": 0.0,
+   "delayed_shock_lying": 0.0
+  },
+  "full_regret_by_env": {
+   "drift_lying_delay": 0.2206498677801623,
+   "shock_burst_scarcity": 0.1941606604307042,
+   "regime_delay_lying": 0.33793974179015873,
+   "all_hostile": 0.9471661759661282,
+   "noise_scarcity_drift": 0.05867546733213135,
+   "delayed_shock_lying": 1.1521099473413101
+  },
+  "full_minus_no_skin_composite": [
+   0.0986111111111111,
+   0.09205060449045403,
+   0.10517161773176815
+  ],
+  "full_minus_no_skin_drift_lying_delay": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_skin_shock_burst_scarcity": [
+   0.5916666666666667,
+   0.5523036269427244,
+   0.631029706390609
+  ],
+  "full_minus_no_skin_regime_delay_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_skin_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_skin_noise_scarcity_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_skin_delayed_shock_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_skin_minus_full_composite": 0.3029800490371281,
+  "full_minus_no_memory_composite": [
+   0.0005555555555555556,
+   -0.00021376218816520547,
+   0.0013248732992763167
+  ],
+  "full_minus_no_memory_drift_lying_delay": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_shock_burst_scarcity": [
+   0.0033333333333333335,
+   -0.0012825731289912326,
+   0.0079492397956579
+  ],
+  "full_minus_no_memory_regime_delay_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_noise_scarcity_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_delayed_shock_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_memory_minus_full_composite": -0.13337105363058133,
+  "full_minus_no_spotlight_composite": [
+   0.0,
+   -0.0023118094631432514,
+   0.0023118094631432514
+  ],
+  "full_minus_no_spotlight_drift_lying_delay": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_shock_burst_scarcity": [
+   0.0,
+   -0.013870856778859509,
+   0.013870856778859509
+  ],
+  "full_minus_no_spotlight_regime_delay_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_noise_scarcity_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_delayed_shock_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_spotlight_minus_full_composite": 0.2295531714711528,
+  "full_minus_no_brake_composite": [
+   0.0,
+   -0.002038824306014261,
+   0.002038824306014261
+  ],
+  "full_minus_no_brake_drift_lying_delay": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_shock_burst_scarcity": [
+   0.0,
+   -0.012232945836085567,
+   0.012232945836085567
+  ],
+  "full_minus_no_brake_regime_delay_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_noise_scarcity_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_delayed_shock_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_brake_minus_full_composite": 1.3496572393432942,
+  "full_minus_no_watcher_composite": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_drift_lying_delay": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_shock_burst_scarcity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_regime_delay_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_noise_scarcity_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_delayed_shock_lying": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_watcher_minus_full_composite": 0.22503838854348804,
+  "full_minus_alt_generalist_composite": [
+   0.0033333333333333335,
+   0.001464719991128101,
+   0.005201946675538566
+  ],
+  "full_minus_alt_merged_memory_watcher_composite": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_alt_single_memory_composite": [
+   0.0002777777777777778,
+   -0.0006657522824897772,
+   0.0012213078380453326
+  ],
+  "full_minus_alt_distributed_monitor_composite": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_alt_robust_no_watcher_composite": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_alt_resource_only_composite": [
+   -0.011388888888888888,
+   -0.01650624893214566,
+   -0.006271528845632116
+  ],
+  "switchable_minus_fixed_survival_shock_burst_scarcity": [
+   0.9133333333333333,
+   0.8908021832314879,
+   0.9358644834351788
+  ],
+  "fixed_minus_switchable_upkeep_shock_burst_scarcity": [
+   1.2596476690213123,
+   1.1185386526216923,
+   1.4007566854209323
+  ],
+  "switchable_minus_fixed_survival_all_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fixed_minus_switchable_upkeep_all_hostile": [
+   0.7461619188891601,
+   0.5615700094265503,
+   0.9307538283517698
+  ],
+  "best_cells": [
+   [
+    "10010",
+    0.6452777777777777
+   ],
+   [
+    "00110",
+    0.5497222222222221
+   ],
+   [
+    "10011",
+    0.5266666666666667
+   ],
+   [
+    "10110",
+    0.5219444444444444
+   ],
+   [
+    "00011",
+    0.4169444444444445
+   ]
+  ],
+  "main_effect_skin": 0.03562500000000002,
+  "main_effect_memory": -0.1557986111111111,
+  "main_effect_spotlight": -0.06388888888888886,
+  "main_effect_brake": 0.13829861111111114,
+  "main_effect_watcher": -0.09802083333333331,
+  "interaction_memory_watcher": -0.0018750000000000155
+ }
+}

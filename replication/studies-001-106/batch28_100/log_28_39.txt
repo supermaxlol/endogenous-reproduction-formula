@@ -1,0 +1,12 @@
+28 audit_fraud fraud_scale 0.5 diff 0.2437 adjp 4.260939233973929e-46 conf True
+29 capture_contest capture 0.02 diff 0.018 adjp 6.243879603041114e-25 conf True
+30 ownership_debt debt_pay 0.5 diff 0.5264 adjp 1.0354591727913203e-34 conf True
+31 nested_flat_global alpha 0 diff 0.0126 adjp 4.911600674079873e-15 conf True
+32 memory_dwell block 2 diff -0.0002 adjp 0.00017277142444666315 conf False
+33 switchable_upkeep demand_threshold 1.2 diff 0.0195 adjp 3.6566426619126226e-18 conf True
+34 skin_shock shock_scale 0.7 diff 0.1199 adjp 7.036360140153568e-14 conf True
+35 brake_volatility mismatch_coeff 0.01 diff 0.0001 adjp 1 conf False
+36 spotlight_noise noise_sd 0.1 diff 0.0012 adjp 1.5773577846252054e-20 conf True
+37 upstream_temptation tempt_prob 0.02 diff 0.0044 adjp 2.0623002811076634e-31 conf True
+38 reflexive_price price_feedback 0 diff 0.0 adjp 1 conf False
+39 sparse_five extra_upkeep 0.005 diff 0.0099 adjp 5.523229659482877e-23 conf True

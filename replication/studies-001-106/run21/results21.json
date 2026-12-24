@@ -1,0 +1,177 @@
+{
+ "n": 600,
+ "horizon": 400,
+ "radcad_version": "0.14.0",
+ "summary": {
+  "hybrid": {
+   "error": 0.24714917257753177,
+   "recovery_error": 0.2460358420374097
+  },
+  "flat_strong": {
+   "error": 0.23841908749649202,
+   "recovery_error": 0.2373734885817278
+  },
+  "stack_strong": {
+   "error": 0.26297530466080216,
+   "recovery_error": 0.26168241094436623
+  },
+  "hybrid_weak": {
+   "error": 0.26081771457770947,
+   "recovery_error": 0.2598563911836255
+  },
+  "flat_weak": {
+   "error": 0.25615379576679914,
+   "recovery_error": 0.25524811381414475
+  },
+  "shuffled": {
+   "error": 0.26142353212892516,
+   "recovery_error": 0.2599354221507459
+  },
+  "no_flat": {
+   "error": 0.26812892052942155,
+   "recovery_error": 0.2671170609084435
+  },
+  "colony_only_strong": {
+   "error": 0.2644493194007916,
+   "recovery_error": 0.2632588363266989
+  },
+  "hybrid_full": {
+   "error": 0.24580314913922593,
+   "recovery_error": 0.24467528994114995
+  },
+  "isolated": {
+   "error": 0.2976101786609395,
+   "recovery_error": 0.2968441936598099
+  },
+  "hybrid_turn": {
+   "error": 0.24868064882705126,
+   "recovery_error": 0.26390905408706816
+  },
+  "flat_strong_turn": {
+   "error": 0.24036943605753966,
+   "recovery_error": 0.2601283767871525
+  },
+  "shuffled_turn": {
+   "error": 0.2630626303337619,
+   "recovery_error": 0.27906316741050113
+  },
+  "no_colony": {
+   "error": 0.25615379576679914,
+   "recovery_error": 0.25524811381414475
+  }
+ },
+ "primary": {
+  "P1_hybrid_vs_flat_stack": {
+   "flat_strong": {
+    "mean_diff": -0.008730085081039786,
+    "ci95": [
+     -0.00886676302924672,
+     -0.008593407132832853
+    ],
+    "p": 1.0
+   },
+   "stack_strong": {
+    "mean_diff": 0.01582613208327041,
+    "ci95": [
+     0.015621582125686307,
+     0.016030682040854515
+    ],
+    "p": 0.0
+   },
+   "mean_diff": -0.008730085081039786,
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P2_stronger_pays": {
+   "hybrid_weak": {
+    "mean_diff": 0.013668542000177697,
+    "ci95": [
+     0.013568428807273948,
+     0.013768655193081446
+    ],
+    "p": 0.0
+   },
+   "flat_weak": {
+    "mean_diff": 0.009004623189267333,
+    "ci95": [
+     0.008854314108324747,
+     0.009154932270209918
+    ],
+    "p": 0.0
+   },
+   "mean_diff": 0.009004623189267333,
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P3_locality": {
+   "mean_diff": 0.014274359551393398,
+   "ci95": [
+    0.013804943949065365,
+    0.014743775153721432
+   ],
+   "p": 2.746207604638558e-254,
+   "p_bonferroni": 1.373103802319279e-253,
+   "confirmed": true
+  },
+  "P4_ablation": {
+   "no_flat": {
+    "mean_diff": 0.02097974795188979,
+    "ci95": [
+     0.020917849562566697,
+     0.02104164634121288
+    ],
+    "p": 0.0
+   },
+   "no_colony": {
+    "mean_diff": 0.009004623189267333,
+    "ci95": [
+     0.008854314108324747,
+     0.009154932270209918
+    ],
+    "p": 0.0
+   },
+   "mean_diff": 0.009004623189267333,
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P5_hybrid_vs_hybrid_full": {
+   "mean_diff": -0.0013460234383058272,
+   "ci95": [
+    -0.0014299604559585245,
+    -0.0012620864206531299
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  }
+ },
+ "secondary": {
+  "n": 57,
+  "bh_pass": 20,
+  "passed": [
+   "hybrid vs flat_strong error",
+   "hybrid vs hybrid_full error",
+   "stack_strong vs hybrid_weak error",
+   "stack_strong vs flat_weak error",
+   "stack_strong vs shuffled error",
+   "stack_strong vs hybrid_full error",
+   "stack_strong vs no_colony error",
+   "hybrid_weak vs flat_weak error",
+   "hybrid_weak vs hybrid_full error",
+   "hybrid_weak vs no_colony error",
+   "flat_weak vs hybrid_full error",
+   "shuffled vs hybrid_full error",
+   "shuffled vs no_colony error",
+   "no_flat vs colony_only_strong error",
+   "no_flat vs hybrid_full error",
+   "no_flat vs no_colony error",
+   "colony_only_strong vs hybrid_full error",
+   "colony_only_strong vs no_colony error",
+   "isolated vs no_colony error",
+   "hybrid_turn vs shuffled_turn recovery"
+  ]
+ }
+}

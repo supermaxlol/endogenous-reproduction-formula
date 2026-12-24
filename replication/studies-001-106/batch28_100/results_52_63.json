@@ -1,0 +1,566 @@
+[
+  {
+    "study": 52,
+    "theme": "audit_fraud",
+    "param": "fraud_scale",
+    "value": 1.5,
+    "level": 2,
+    "comparator": "no_audit",
+    "prediction": "full audit beats no audit",
+    "seed": 20272052,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_audit",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3574937228402653,
+      "no_audit": 1.1201989594757102,
+      "shuffled": 3.3368056481176263
+    },
+    "survival": {
+      "full": 0.9838541666666667,
+      "no_audit": 0.0,
+      "shuffled": 0.9831380208333333
+    },
+    "primary_diff": 2.2372947633645555,
+    "primary_ci95": [
+      2.1827768648755628,
+      2.291812661853548
+    ],
+    "primary_p": 4.526883333032688e-175,
+    "primary_p_adj": 1.3580649999098063e-174,
+    "confirmed": true,
+    "shuffled_diff": 0.02068807472263922,
+    "shuffled_ci95": [
+      0.017419177736666833,
+      0.023956971708611607
+    ],
+    "shuffled_p": 1.3154748996004175e-27,
+    "shuffled_p_adj": 3.946424698801252e-27
+  },
+  {
+    "study": 53,
+    "theme": "capture_contest",
+    "param": "capture",
+    "value": 0.06,
+    "level": 2,
+    "comparator": "capture_uncontested",
+    "prediction": "contested capture beats uncontested",
+    "seed": 20272053,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "capture_uncontested",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3815517833277458,
+      "capture_uncontested": 3.2910474578324966,
+      "shuffled": 3.3664866896037022
+    },
+    "survival": {
+      "full": 0.9876953125,
+      "capture_uncontested": 0.9828125,
+      "shuffled": 0.9874348958333333
+    },
+    "primary_diff": 0.0905043254952495,
+    "primary_ci95": [
+      0.07690470437995284,
+      0.10410394661054617
+    ],
+    "primary_p": 1.0014686828931049e-29,
+    "primary_p_adj": 3.0044060486793146e-29,
+    "confirmed": true,
+    "shuffled_diff": 0.01506509372404314,
+    "shuffled_ci95": [
+      0.012059586932862913,
+      0.018070600515223367
+    ],
+    "shuffled_p": 2.363607268101169e-19,
+    "shuffled_p_adj": 7.0908218043035065e-19
+  },
+  {
+    "study": 54,
+    "theme": "ownership_debt",
+    "param": "debt_pay",
+    "value": 0.6,
+    "level": 2,
+    "comparator": "debt",
+    "prediction": "ownership beats debt",
+    "seed": 20272054,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "debt",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.381766038069424,
+      "debt": 2.46660956099212,
+      "shuffled": 3.3696074804021863
+    },
+    "survival": {
+      "full": 0.986328125,
+      "debt": 0.7072916666666667,
+      "shuffled": 0.986328125
+    },
+    "primary_diff": 0.915156477077304,
+    "primary_ci95": [
+      0.820698495097475,
+      1.009614459057133
+    ],
+    "primary_p": 1.2179156224822187e-49,
+    "primary_p_adj": 3.653746867446656e-49,
+    "confirmed": true,
+    "shuffled_diff": 0.012158557667237632,
+    "shuffled_ci95": [
+      0.008669086522263673,
+      0.01564802881221159
+    ],
+    "shuffled_p": 7.002137518682376e-11,
+    "shuffled_p_adj": 2.100641255604713e-10
+  },
+  {
+    "study": 55,
+    "theme": "nested_flat_global",
+    "param": "alpha",
+    "value": 0.2,
+    "level": 2,
+    "comparator": "flat",
+    "prediction": "nested beats flat",
+    "seed": 20272055,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "flat",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.4131852779633705,
+      "flat": 3.3779095524916936,
+      "shuffled": 3.400994070738608
+    },
+    "survival": {
+      "full": 0.9961588541666667,
+      "flat": 0.9927083333333333,
+      "shuffled": 0.9962890625
+    },
+    "primary_diff": 0.03527572547167656,
+    "primary_ci95": [
+      0.03025816056121908,
+      0.040293290382134035
+    ],
+    "primary_p": 3.4790408969799497e-32,
+    "primary_p_adj": 1.043712269093985e-31,
+    "confirmed": true,
+    "shuffled_diff": 0.012191207224761903,
+    "shuffled_ci95": [
+      0.010279771883697898,
+      0.014102642565825907
+    ],
+    "shuffled_p": 6.314009433246002e-28,
+    "shuffled_p_adj": 1.8942028299738006e-27
+  },
+  {
+    "study": 56,
+    "theme": "memory_dwell",
+    "param": "block",
+    "value": 10,
+    "level": 2,
+    "comparator": "no_memory",
+    "prediction": "decaying memory beats no memory",
+    "seed": 20272056,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_memory",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.36011066957846,
+      "no_memory": 3.3629615498942913,
+      "shuffled": 3.3486019831176748
+    },
+    "survival": {
+      "full": 0.9850260416666666,
+      "no_memory": 0.9849609375,
+      "shuffled": 0.9849609375
+    },
+    "primary_diff": -0.0028508803158309457,
+    "primary_ci95": [
+      -0.003694964227489673,
+      -0.002006796404172218
+    ],
+    "primary_p": 2.3467353401252415e-10,
+    "primary_p_adj": 7.040206020375725e-10,
+    "confirmed": false,
+    "shuffled_diff": 0.011508686460785185,
+    "shuffled_ci95": [
+      0.008106527848843883,
+      0.014910845072726487
+    ],
+    "shuffled_p": 2.2119940198002038e-10,
+    "shuffled_p_adj": 6.635982059400611e-10
+  },
+  {
+    "study": 57,
+    "theme": "switchable_upkeep",
+    "param": "demand_threshold",
+    "value": 0.8,
+    "level": 2,
+    "comparator": "fixed_upkeep",
+    "prediction": "switchable upkeep beats fixed",
+    "seed": 20272057,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "fixed_upkeep",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.370659205205947,
+      "fixed_upkeep": 3.3560162565602756,
+      "shuffled": 3.360771486209139
+    },
+    "survival": {
+      "full": 0.9881510416666667,
+      "fixed_upkeep": 0.9874348958333333,
+      "shuffled": 0.9881510416666667
+    },
+    "primary_diff": 0.01464294864567137,
+    "primary_ci95": [
+      0.011503967579125862,
+      0.017781929712216878
+    ],
+    "primary_p": 2.717175602909503e-17,
+    "primary_p_adj": 8.151526808728508e-17,
+    "confirmed": true,
+    "shuffled_diff": 0.009887718996808197,
+    "shuffled_ci95": [
+      0.006706307883552878,
+      0.013069130110063516
+    ],
+    "shuffled_p": 4.434298420451922e-09,
+    "shuffled_p_adj": 1.3302895261355764e-08
+  },
+  {
+    "study": 58,
+    "theme": "skin_shock",
+    "param": "shock_scale",
+    "value": 1.1,
+    "level": 2,
+    "comparator": "no_skin",
+    "prediction": "skin beats no skin",
+    "seed": 20272058,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_skin",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.32953860862558,
+      "no_skin": 2.6758827765686846,
+      "shuffled": 3.3038405245688307
+    },
+    "survival": {
+      "full": 0.9783203125,
+      "no_skin": 0.76640625,
+      "shuffled": 0.976953125
+    },
+    "primary_diff": 0.6536558320568953,
+    "primary_ci95": [
+      0.5818869483314433,
+      0.7254247157823472
+    ],
+    "primary_p": 7.230071881920837e-46,
+    "primary_p_adj": 2.169021564576251e-45,
+    "confirmed": true,
+    "shuffled_diff": 0.02569808405674965,
+    "shuffled_ci95": [
+      0.02145278669909114,
+      0.02994338141440816
+    ],
+    "shuffled_p": 7.783625565115149e-26,
+    "shuffled_p_adj": 2.335087669534545e-25
+  },
+  {
+    "study": 59,
+    "theme": "brake_volatility",
+    "param": "mismatch_coeff",
+    "value": 0.04,
+    "level": 2,
+    "comparator": "no_brake",
+    "prediction": "brake beats no brake",
+    "seed": 20272059,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_brake",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3860402880519245,
+      "no_brake": 3.351801052147899,
+      "shuffled": 3.379269095810142
+    },
+    "survival": {
+      "full": 0.9868489583333333,
+      "no_brake": 0.9813802083333333,
+      "shuffled": 0.9878255208333333
+    },
+    "primary_diff": 0.0342392359040248,
+    "primary_ci95": [
+      0.02276878663875598,
+      0.04570968516929362
+    ],
+    "primary_p": 1.603555965711117e-08,
+    "primary_p_adj": 4.8106678971333515e-08,
+    "confirmed": true,
+    "shuffled_diff": 0.006771192241782848,
+    "shuffled_ci95": [
+      0.003992454570301857,
+      0.009549929913263838
+    ],
+    "shuffled_p": 3.11882005782943e-06,
+    "shuffled_p_adj": 9.35646017348829e-06
+  },
+  {
+    "study": 60,
+    "theme": "spotlight_noise",
+    "param": "noise_sd",
+    "value": 0.5,
+    "level": 2,
+    "comparator": "no_spotlight",
+    "prediction": "spotlight beats no spotlight",
+    "seed": 20272060,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_spotlight",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.395006771587105,
+      "no_spotlight": 3.389391053723797,
+      "shuffled": 3.380010341616472
+    },
+    "survival": {
+      "full": 0.9924479166666667,
+      "no_spotlight": 0.9919921875,
+      "shuffled": 0.9917317708333333
+    },
+    "primary_diff": 0.005615717863307771,
+    "primary_ci95": [
+      0.004275004063769768,
+      0.006956431662845774
+    ],
+    "primary_p": 1.3874598403866416e-14,
+    "primary_p_adj": 4.162379521159925e-14,
+    "confirmed": true,
+    "shuffled_diff": 0.01499642997063216,
+    "shuffled_ci95": [
+      0.012128517411950167,
+      0.017864342529314153
+    ],
+    "shuffled_p": 1.147189921682978e-20,
+    "shuffled_p_adj": 3.441569765048934e-20
+  },
+  {
+    "study": 61,
+    "theme": "upstream_temptation",
+    "param": "tempt_prob",
+    "value": 0.08,
+    "level": 2,
+    "comparator": "willpower",
+    "prediction": "upstream redesign beats willpower",
+    "seed": 20272061,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "willpower",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3968394425198,
+      "willpower": 3.37730342594798,
+      "shuffled": 3.386179658286117
+    },
+    "survival": {
+      "full": 0.99140625,
+      "willpower": 0.9905598958333334,
+      "shuffled": 0.9909505208333333
+    },
+    "primary_diff": 0.01953601657182052,
+    "primary_ci95": [
+      0.016672744707940987,
+      0.022399288435700056
+    ],
+    "primary_p": 7.98596059616819e-31,
+    "primary_p_adj": 2.3957881788504568e-30,
+    "confirmed": true,
+    "shuffled_diff": 0.010659784233683184,
+    "shuffled_ci95": [
+      0.008918268548235976,
+      0.012401299919130393
+    ],
+    "shuffled_p": 2.8673467151847884e-26,
+    "shuffled_p_adj": 8.602040145554365e-26
+  },
+  {
+    "study": 62,
+    "theme": "reflexive_price",
+    "param": "price_feedback",
+    "value": 0.1,
+    "level": 2,
+    "comparator": "no_reflexive",
+    "prediction": "reflexive price feedback beats none",
+    "seed": 20272062,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "no_reflexive",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3871366528897506,
+      "no_reflexive": 3.4074680881956643,
+      "shuffled": 3.3783720799149677
+    },
+    "survival": {
+      "full": 0.9912760416666667,
+      "no_reflexive": 0.9947916666666666,
+      "shuffled": 0.9918619791666666
+    },
+    "primary_diff": -0.02033143530591352,
+    "primary_ci95": [
+      -0.027045660215406914,
+      -0.013617210396420122
+    ],
+    "primary_p": 1.0259203000629952e-08,
+    "primary_p_adj": 3.077760900188986e-08,
+    "confirmed": false,
+    "shuffled_diff": 0.008764572974782425,
+    "shuffled_ci95": [
+      0.006146411403623504,
+      0.011382734545941346
+    ],
+    "shuffled_p": 3.276512695441452e-10,
+    "shuffled_p_adj": 9.829538086324355e-10
+  },
+  {
+    "study": 63,
+    "theme": "sparse_five",
+    "param": "extra_upkeep",
+    "value": 0.025,
+    "level": 2,
+    "comparator": "five_separate",
+    "prediction": "sparse beats five separate",
+    "seed": 20272063,
+    "R": 240,
+    "H": 120,
+    "A": 64,
+    "arms": [
+      "full",
+      "five_separate",
+      "shuffled"
+    ],
+    "primary": "full minus comparator > 0",
+    "multiplicity": "Bonferroni across 3 contrasts per study; BH FDR across batch secondaries",
+    "outcome": "mean clipped buffer dead=0 steps 30-120 net costs",
+    "radcad_version": "0.14.0",
+    "scores": {
+      "full": 3.3817570110630584,
+      "five_separate": 3.317546187760037,
+      "shuffled": 3.3652538235866802
+    },
+    "survival": {
+      "full": 0.9895182291666667,
+      "five_separate": 0.9866536458333334,
+      "shuffled": 0.9888671875
+    },
+    "primary_diff": 0.064210823303022,
+    "primary_ci95": [
+      0.05599383919970253,
+      0.07242780740634146
+    ],
+    "primary_p": 2.3512931483795392e-37,
+    "primary_p_adj": 7.053879445138617e-37,
+    "confirmed": true,
+    "shuffled_diff": 0.016503187476378342,
+    "shuffled_ci95": [
+      0.013802077337524636,
+      0.019204297615232048
+    ],
+    "shuffled_p": 3.383332774954556e-26,
+    "shuffled_p_adj": 1.0149998324863668e-25
+  }
+]

@@ -1,0 +1,460 @@
+{
+ "contrasts": {
+  "full_composite_survival": 0.7139583333333333,
+  "full_by_env": {
+   "ramp_bias_burst_delay": 0.76,
+   "pulse_scarcity_noise": 1.0,
+   "regime_noise_lying": 0.98625,
+   "drift_burst": 1.0,
+   "sensor_step_shock_delay": 0.5375,
+   "hostile_variant": 0.0
+  },
+  "full_regret_by_env": {
+   "ramp_bias_burst_delay": 0.5467927199221468,
+   "pulse_scarcity_noise": 0.09884240177216412,
+   "regime_noise_lying": 0.443136106672621,
+   "drift_burst": 0.043572173636197566,
+   "sensor_step_shock_delay": 1.0349772547833898,
+   "hostile_variant": 1.0762337379556979
+  },
+  "full_minus_no_skin_composite": [
+   0.18333333333333332,
+   0.1738385880637293,
+   0.19282807860293735
+  ],
+  "full_minus_no_skin_ramp_bias_burst_delay": [
+   0.4575,
+   0.4229555643403485,
+   0.49204443565965156
+  ],
+  "full_minus_no_skin_pulse_scarcity_noise": [
+   0.0075,
+   0.0015175569763964045,
+   0.013482443023603595
+  ],
+  "full_minus_no_skin_regime_noise_lying": [
+   0.20625,
+   0.17798086751084122,
+   0.23451913248915876
+  ],
+  "full_minus_no_skin_drift_burst": [
+   0.00125,
+   -0.0012000000000000003,
+   0.0037
+  ],
+  "full_minus_no_skin_sensor_step_shock_delay": [
+   0.4275,
+   0.3925027072386194,
+   0.4624972927613806
+  ],
+  "full_minus_no_skin_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_skin_minus_full_composite": 0.3420195217968252,
+  "full_minus_no_memory_composite": [
+   -0.08416666666666668,
+   -0.09206818635277902,
+   -0.07626514698055434
+  ],
+  "full_minus_no_memory_ramp_bias_burst_delay": [
+   -0.1175,
+   -0.1408803483370212,
+   -0.09411965166297878
+  ],
+  "full_minus_no_memory_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_regime_noise_lying": [
+   -0.01375,
+   -0.021824721250860542,
+   -0.005675278749139458
+  ],
+  "full_minus_no_memory_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_sensor_step_shock_delay": [
+   -0.255,
+   -0.2891441389960961,
+   -0.2208558610039039
+  ],
+  "full_minus_no_memory_hostile_variant": [
+   -0.11875,
+   -0.14118102171757047,
+   -0.09631897828242954
+  ],
+  "regret_no_memory_minus_full_composite": -0.17231427831931953,
+  "full_minus_no_spotlight_composite": [
+   0.1075,
+   0.09773498456978255,
+   0.11726501543021745
+  ],
+  "full_minus_no_spotlight_ramp_bias_burst_delay": [
+   0.22875,
+   0.19575536172999908,
+   0.26174463827000094
+  ],
+  "full_minus_no_spotlight_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_regime_noise_lying": [
+   0.16625,
+   0.1392955402484,
+   0.19320445975160003
+  ],
+  "full_minus_no_spotlight_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_sensor_step_shock_delay": [
+   0.25125,
+   0.21244921878810533,
+   0.2900507812118946
+  ],
+  "full_minus_no_spotlight_hostile_variant": [
+   -0.00125,
+   -0.0037,
+   0.0012000000000000003
+  ],
+  "regret_no_spotlight_minus_full_composite": 0.24463252131161436,
+  "full_minus_no_brake_composite": [
+   0.38062499999999994,
+   0.373062367677523,
+   0.3881876323224769
+  ],
+  "full_minus_no_brake_ramp_bias_burst_delay": [
+   0.76,
+   0.7303861345602629,
+   0.7896138654397371
+  ],
+  "full_minus_no_brake_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_regime_noise_lying": [
+   0.98625,
+   0.9781752787491395,
+   0.9943247212508605
+  ],
+  "full_minus_no_brake_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_sensor_step_shock_delay": [
+   0.5375,
+   0.5029277388785631,
+   0.5720722611214368
+  ],
+  "full_minus_no_brake_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_brake_minus_full_composite": 1.3716807881363913,
+  "full_minus_no_watcher_composite": [
+   0.053750000000000006,
+   0.046593336846497586,
+   0.060906663153502426
+  ],
+  "full_minus_no_watcher_ramp_bias_burst_delay": [
+   0.0625,
+   0.03340256861608869,
+   0.09159743138391131
+  ],
+  "full_minus_no_watcher_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_regime_noise_lying": [
+   -0.01,
+   -0.017721355072472317,
+   -0.002278644927527683
+  ],
+  "full_minus_no_watcher_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_sensor_step_shock_delay": [
+   0.27125,
+   0.2400337235280861,
+   0.3024662764719139
+  ],
+  "full_minus_no_watcher_hostile_variant": [
+   -0.00125,
+   -0.0037,
+   0.0012000000000000003
+  ],
+  "regret_no_watcher_minus_full_composite": 0.1805444656228243,
+  "full_minus_alt_generalist_composite": [
+   0.38062499999999994,
+   0.373062367677523,
+   0.3881876323224769
+  ],
+  "full_minus_alt_merged_memory_watcher_composite": [
+   -0.019375000000000007,
+   -0.02414322845040771,
+   -0.014606771549592303
+  ],
+  "full_minus_alt_single_memory_composite": [
+   0.09770833333333336,
+   0.0894953049900537,
+   0.10592136167661301
+  ],
+  "full_minus_alt_distributed_monitor_composite": [
+   0.006250000000000001,
+   0.002441676377486412,
+   0.01005832362251359
+  ],
+  "full_minus_alt_robust_no_watcher_composite": [
+   0.053750000000000006,
+   0.046593336846497586,
+   0.060906663153502426
+  ],
+  "full_minus_alt_resource_only_composite": [
+   0.4622916666666667,
+   0.4518422632103528,
+   0.4727410701229806
+  ],
+  "switchable_minus_fixed_survival_pulse_scarcity_noise": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "fixed_minus_switchable_upkeep_pulse_scarcity_noise": [
+   1.222652118293316,
+   1.1523643977651759,
+   1.2929398388214564
+  ],
+  "switchable_minus_fixed_survival_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fixed_minus_switchable_upkeep_hostile_variant": [
+   1.0268058373283915,
+   0.769079608639543,
+   1.28453206601724
+  ],
+  "best_cells": [
+   [
+    "10110",
+    0.850625
+   ],
+   [
+    "10111",
+    0.7981250000000001
+   ],
+   [
+    "10011",
+    0.74625
+   ],
+   [
+    "11111",
+    0.7139583333333333
+   ],
+   [
+    "10010",
+    0.6875
+   ]
+  ],
+  "main_effect_skin": 0.13196614583333338,
+  "main_effect_memory": -0.054726562499999964,
+  "main_effect_spotlight": 0.07298177083333335,
+  "main_effect_brake": 0.2816015625,
+  "main_effect_watcher": 0.020898437500000033,
+  "interaction_memory_watcher": 0.026015624999999987
+ },
+ "primary": {
+  "P1_brake": {
+   "effect_ci99": [
+    0.38062499999999994,
+    0.37068554037617313,
+    0.39056445962382674
+   ],
+   "p_raw": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P2_skin": {
+   "effect_ci99": [
+    0.18333333333333332,
+    0.17085452526471087,
+    0.19581214140195577
+   ],
+   "p_raw": 1.1626070432787217e-180,
+   "p_bonferroni": 5.813035216393608e-180,
+   "confirmed": true
+  },
+  "P3_memory_harmful": {
+   "effect_ci99": [
+    -0.08416666666666668,
+    -0.09455152111127148,
+    -0.07378181222206188
+   ],
+   "p_raw": 6.876941831261889e-78,
+   "p_bonferroni": 3.4384709156309446e-77,
+   "confirmed": true
+  },
+  "P4_merged_noninferior": {
+   "effect_ci99": [
+    0.019375000000000007,
+    0.013108185465178454,
+    0.02564181453482156
+   ],
+   "p_raw": 2.9631683235977262e-31,
+   "p_bonferroni": 1.4815841617988632e-30,
+   "confirmed": true
+  },
+  "P5_switchable": {
+   "upkeep_saved_ci99": [
+    1.124728977810854,
+    0.9507444224130404,
+    1.2987135332086677
+   ],
+   "survival_diff_ci99": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "p_upkeep": 5.634265476427584e-54,
+   "p_survival_noninferior": 0.0,
+   "p_raw": 5.634265476427584e-54,
+   "p_bonferroni": 2.817132738213792e-53,
+   "confirmed": true
+  }
+ },
+ "secondary_fdr_hits": {
+  "loo_skin_pulse_scarcity_noise": {
+   "p_raw": 0.014214355917917842,
+   "q_bh": 0.021913798706790003,
+   "fdr_05": true
+  },
+  "loo_watcher_regime_noise_lying": {
+   "p_raw": 0.011324364551169112,
+   "q_bh": 0.018217456017098135,
+   "fdr_05": true
+  },
+  "loo_memory_regime_noise_lying": {
+   "p_raw": 0.0008842127710259602,
+   "q_bh": 0.0014870851149072968,
+   "fdr_05": true
+  },
+  "full_vs_distributed_monitor": {
+   "p_raw": 0.0006746200169783902,
+   "q_bh": 0.001188616220390497,
+   "fdr_05": true
+  },
+  "loo_watcher_ramp_bias_burst_delay": {
+   "p_raw": 2.8439476060204444e-05,
+   "q_bh": 5.2613030711378217e-05,
+   "fdr_05": true
+  },
+  "loo_memory_ramp_bias_burst_delay": {
+   "p_raw": 1.1074943022633823e-21,
+   "q_bh": 2.1566994307234286e-21,
+   "fdr_05": true
+  },
+  "loo_memory_hostile_variant": {
+   "p_raw": 9.47069250647079e-24,
+   "q_bh": 1.94675345966344e-23,
+   "fdr_05": true
+  },
+  "loo_spotlight_regime_noise_lying": {
+   "p_raw": 5.121433470048682e-31,
+   "q_bh": 1.1146649317164778e-30,
+   "fdr_05": true
+  },
+  "loo_spotlight_sensor_step_shock_delay": {
+   "p_raw": 9.35451606355811e-34,
+   "q_bh": 2.163231839697813e-33,
+   "fdr_05": true
+  },
+  "loo_spotlight_ramp_bias_burst_delay": {
+   "p_raw": 5.485420010291301e-38,
+   "q_bh": 1.3530702692051878e-37,
+   "fdr_05": true
+  },
+  "loo_skin_regime_noise_lying": {
+   "p_raw": 1.80545296726868e-41,
+   "q_bh": 4.771554270638654e-41,
+   "fdr_05": true
+  },
+  "loo_memory_sensor_step_shock_delay": {
+   "p_raw": 3.6833461780597954e-43,
+   "q_bh": 1.0483369891400956e-42,
+   "fdr_05": true
+  },
+  "full_vs_robust_no_watcher": {
+   "p_raw": 7.055990053425542e-44,
+   "q_bh": 2.175596933139542e-43,
+   "fdr_05": true
+  },
+  "loo_watcher": {
+   "p_raw": 7.055990053425542e-44,
+   "q_bh": 2.175596933139542e-43,
+   "fdr_05": true
+  },
+  "loo_watcher_sensor_step_shock_delay": {
+   "p_raw": 1.00323510667746e-55,
+   "q_bh": 3.711969894706602e-55,
+   "fdr_05": true
+  },
+  "loo_spotlight": {
+   "p_raw": 5.09421288917874e-82,
+   "q_bh": 2.0942875211068154e-81,
+   "fdr_05": true
+  },
+  "full_vs_single_memory": {
+   "p_raw": 1.9201271058798713e-92,
+   "q_bh": 8.880587864694404e-92,
+   "fdr_05": true
+  },
+  "loo_skin_sensor_step_shock_delay": {
+   "p_raw": 6.411513405485951e-96,
+   "q_bh": 3.388942800042574e-95,
+   "fdr_05": true
+  },
+  "loo_skin_ramp_bias_burst_delay": {
+   "p_raw": 3.253807102756816e-108,
+   "q_bh": 2.0065143800333696e-107,
+   "fdr_05": true
+  },
+  "loo_brake_sensor_step_shock_delay": {
+   "p_raw": 6.266358234005092e-136,
+   "q_bh": 4.637105093163768e-135,
+   "fdr_05": true
+  },
+  "loo_brake_ramp_bias_burst_delay": {
+   "p_raw": 8.02313320230316e-250,
+   "q_bh": 7.421398212130424e-249,
+   "fdr_05": true
+  },
+  "loo_brake_regime_noise_lying": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_resource_only": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_generalist": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  }
+ }
+}

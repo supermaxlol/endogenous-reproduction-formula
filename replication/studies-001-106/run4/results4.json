@@ -1,0 +1,3192 @@
+{
+ "seed": 20270101,
+ "n": 800,
+ "horizon": 250,
+ "cells": {
+  "switchable:00000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.112259956316626,
+    "upkeep": 0.0,
+    "final_reserve": 29.586811595296062
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76875,
+    "regret": 0.5282753562083489,
+    "upkeep": 0.0,
+    "final_reserve": 24.15638571262795
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.34072644390328,
+    "upkeep": 0.0,
+    "final_reserve": 31.97120412214359
+   },
+   "drift_burst": {
+    "survival": 0.74125,
+    "regret": 0.5021624252538366,
+    "upkeep": 0.0,
+    "final_reserve": 36.77795025316095
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.086605835796794,
+    "upkeep": 0.0,
+    "final_reserve": 28.001902532846913
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2409851200245816,
+    "upkeep": 0.0,
+    "final_reserve": 20.856854757414307
+   }
+  },
+  "switchable:00001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.1130578758017076,
+    "upkeep": 0.1907288746010505,
+    "final_reserve": 24.348793718275143
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76875,
+    "regret": 0.5282753562083489,
+    "upkeep": 3.6229332266417167,
+    "final_reserve": 18.815759797996023
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.294204172591663,
+    "upkeep": 0.21453125,
+    "final_reserve": 24.496866241140655
+   },
+   "drift_burst": {
+    "survival": 0.7725,
+    "regret": 0.43899266583449986,
+    "upkeep": 5.385277283815632,
+    "final_reserve": 29.844638672447132
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.086605835796794,
+    "upkeep": 0.1876513294328164,
+    "final_reserve": 24.516863166826543
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.258384931275893,
+    "upkeep": 0.17700844573590707,
+    "final_reserve": 15.352836982187814
+   }
+  },
+  "switchable:00010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.19,
+    "regret": 1.2766995878672183,
+    "upkeep": 3.351030861562673,
+    "final_reserve": 26.933806057778366
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.95125,
+    "regret": 0.296341252643447,
+    "upkeep": 3.4472807431729406,
+    "final_reserve": 20.409096956184936
+   },
+   "regime_noise_lying": {
+    "survival": 0.56625,
+    "regret": 0.9466630155859462,
+    "upkeep": 4.914812500000012,
+    "final_reserve": 28.026092591452198
+   },
+   "drift_burst": {
+    "survival": 0.9725,
+    "regret": 0.19671116618482606,
+    "upkeep": 5.9641337279275355,
+    "final_reserve": 30.798945493694877
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.02,
+    "regret": 1.676927993429137,
+    "upkeep": 1.3362807014103373,
+    "final_reserve": 24.825621984694457
+   },
+   "hostile_variant": {
+    "survival": 0.0125,
+    "regret": 1.674714534295806,
+    "upkeep": 1.415688584941272,
+    "final_reserve": 16.62005466742096
+   }
+  },
+  "switchable:00011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.22625,
+    "regret": 1.189123402843438,
+    "upkeep": 6.967952110554164,
+    "final_reserve": 20.11848018672864
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.95125,
+    "regret": 0.296341252643447,
+    "upkeep": 6.894561486345881,
+    "final_reserve": 15.806166752002504
+   },
+   "regime_noise_lying": {
+    "survival": 0.54375,
+    "regret": 1.078691631200772,
+    "upkeep": 9.615000000000023,
+    "final_reserve": 20.46726777072543
+   },
+   "drift_burst": {
+    "survival": 0.94125,
+    "regret": 0.24860273911507072,
+    "upkeep": 11.7930901758319,
+    "final_reserve": 23.522169921667963
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.095,
+    "regret": 1.6080853157892456,
+    "upkeep": 3.356520713314,
+    "final_reserve": 19.47268527759445
+   },
+   "hostile_variant": {
+    "survival": 0.0175,
+    "regret": 1.6441762816354535,
+    "upkeep": 2.9487985428109,
+    "final_reserve": 9.685342072750304
+   }
+  },
+  "switchable:00100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.865163573538254,
+    "upkeep": 0.20218548111111215,
+    "final_reserve": 23.325792942277644
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.985,
+    "regret": 0.2302610879300881,
+    "upkeep": 3.166508187298947,
+    "final_reserve": 21.039949010664156
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1445434627395548,
+    "upkeep": 0.21421874999999996,
+    "final_reserve": 25.69789678682573
+   },
+   "drift_burst": {
+    "survival": 0.97125,
+    "regret": 0.21340680736732573,
+    "upkeep": 5.931740319057447,
+    "final_reserve": 30.81957299191237
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9196410221577214,
+    "upkeep": 0.2024790590221953,
+    "final_reserve": 21.574304293938948
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.130863373455465,
+    "upkeep": 0.19079735633095127,
+    "final_reserve": 14.324566717951006
+   }
+  },
+  "switchable:00101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8621037887741285,
+    "upkeep": 0.4034594341963805,
+    "final_reserve": 18.178951210424092
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.985,
+    "regret": 0.2302610879300881,
+    "upkeep": 6.333016374597894,
+    "final_reserve": 16.820467001139615
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.110871016095654,
+    "upkeep": 0.45162499999999994,
+    "final_reserve": 18.12260424626745
+   },
+   "drift_burst": {
+    "survival": 0.98875,
+    "regret": 0.1449529292514769,
+    "upkeep": 11.943215936223394,
+    "final_reserve": 24.019611130833987
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9196410221577214,
+    "upkeep": 0.4049581180443906,
+    "final_reserve": 18.08719624778918
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.1289362009795387,
+    "upkeep": 0.3815302269739945,
+    "final_reserve": 8.89266131783939
+   }
+  },
+  "switchable:00110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.35625,
+    "regret": 0.9428327440247712,
+    "upkeep": 8.144158644262829,
+    "final_reserve": 20.721794974906867
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99375,
+    "regret": 0.19738459102443848,
+    "upkeep": 5.946336400860609,
+    "final_reserve": 17.38597155642683
+   },
+   "regime_noise_lying": {
+    "survival": 0.94375,
+    "regret": 0.6419129519195661,
+    "upkeep": 12.13937500000004,
+    "final_reserve": 21.94562957646409
+   },
+   "drift_burst": {
+    "survival": 0.995,
+    "regret": 0.13836548289402198,
+    "upkeep": 11.964140624834108,
+    "final_reserve": 24.049103448345658
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0625,
+    "regret": 1.456187071007263,
+    "upkeep": 3.7726414215535327,
+    "final_reserve": 18.20935344540326
+   },
+   "hostile_variant": {
+    "survival": 0.01625,
+    "regret": 1.4418587602195276,
+    "upkeep": 3.225389169124053,
+    "final_reserve": 9.948035969227988
+   }
+  },
+  "switchable:00111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.39875,
+    "regret": 0.8253727552188628,
+    "upkeep": 12.725119411887482,
+    "final_reserve": 13.99844857138195
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99375,
+    "regret": 0.19738459102443848,
+    "upkeep": 8.919504601290914,
+    "final_reserve": 13.39296357121645
+   },
+   "regime_noise_lying": {
+    "survival": 0.96375,
+    "regret": 0.755556785954314,
+    "upkeep": 18.438187499999916,
+    "final_reserve": 14.378200201451296
+   },
+   "drift_burst": {
+    "survival": 0.98,
+    "regret": 0.18886763973864482,
+    "upkeep": 17.858461721752697,
+    "final_reserve": 16.85316919095236
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.21875,
+    "regret": 1.3170329357413988,
+    "upkeep": 7.292196081033337,
+    "final_reserve": 13.350744035945276
+   },
+   "hostile_variant": {
+    "survival": 0.03625,
+    "regret": 1.4152643736214268,
+    "upkeep": 5.045605392697227,
+    "final_reserve": 2.9784826988159034
+   }
+  },
+  "switchable:01000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.1363056387649566,
+    "upkeep": 0.1889967751951274,
+    "final_reserve": 22.298297380193198
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76625,
+    "regret": 0.5519778881020434,
+    "upkeep": 3.6269192617572927,
+    "final_reserve": 18.67809221674599
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.413592932431576,
+    "upkeep": 0.19540624999999998,
+    "final_reserve": 24.28261305300362
+   },
+   "drift_burst": {
+    "survival": 0.68875,
+    "regret": 0.5686849293678461,
+    "upkeep": 5.107967586162007,
+    "final_reserve": 29.529759722484965
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.1470375489117206,
+    "upkeep": 0.18681286500590788,
+    "final_reserve": 20.51632071009265
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.279346267796478,
+    "upkeep": 0.17439307141826782,
+    "final_reserve": 13.626886067039969
+   }
+  },
+  "switchable:01001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.1427849482661823,
+    "upkeep": 0.37804310234632993,
+    "final_reserve": 17.15507071761949
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76625,
+    "regret": 0.5519778881020434,
+    "upkeep": 7.2538385235145855,
+    "final_reserve": 13.294750795018203
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.3473235796885454,
+    "upkeep": 0.40887500000000004,
+    "final_reserve": 17.47090813421822
+   },
+   "drift_burst": {
+    "survival": 0.77875,
+    "regret": 0.44363622701080613,
+    "upkeep": 10.77888064169142,
+    "final_reserve": 22.70782562868505
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.1470375489117206,
+    "upkeep": 0.37362573001181576,
+    "final_reserve": 17.175432780754726
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2654583653087843,
+    "upkeep": 0.3483259696720023,
+    "final_reserve": 8.158592654447911
+   }
+  },
+  "switchable:01010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0975,
+    "regret": 1.4329462258369623,
+    "upkeep": 5.398538286889959,
+    "final_reserve": 19.2472486064378
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.95875,
+    "regret": 0.28202327031359553,
+    "upkeep": 6.885141480804468,
+    "final_reserve": 15.933688110141775
+   },
+   "regime_noise_lying": {
+    "survival": 0.23125,
+    "regret": 1.1459034508605066,
+    "upkeep": 7.2097500000000085,
+    "final_reserve": 19.949351559684697
+   },
+   "drift_burst": {
+    "survival": 0.92,
+    "regret": 0.2602811316179751,
+    "upkeep": 11.659152054555987,
+    "final_reserve": 23.467465643024205
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.00375,
+    "regret": 1.791579904689567,
+    "upkeep": 2.1705401676151808,
+    "final_reserve": 17.65371509536649
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.8473408223122458,
+    "upkeep": 2.1962674783226297,
+    "final_reserve": 9.481922622208163
+   }
+  },
+  "switchable:01011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.17625,
+    "regret": 1.3170198017012489,
+    "upkeep": 9.357146385597396,
+    "final_reserve": 12.86585775254112
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.95875,
+    "regret": 0.28202327031359553,
+    "upkeep": 10.327712221206703,
+    "final_reserve": 11.373803203563996
+   },
+   "regime_noise_lying": {
+    "survival": 0.3825,
+    "regret": 1.1043461309867695,
+    "upkeep": 12.707062499999957,
+    "final_reserve": 13.006182239634427
+   },
+   "drift_burst": {
+    "survival": 0.985,
+    "regret": 0.17378230711129383,
+    "upkeep": 17.974463778298205,
+    "final_reserve": 16.817342088490747
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.04,
+    "regret": 1.7607734517677818,
+    "upkeep": 3.9130836316749265,
+    "final_reserve": 12.160260574450485
+   },
+   "hostile_variant": {
+    "survival": 0.0075,
+    "regret": 1.8286488826115863,
+    "upkeep": 3.7064027696716795,
+    "final_reserve": 2.434695332639618
+   }
+  },
+  "switchable:01100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8967666648654324,
+    "upkeep": 0.3986389379395142,
+    "final_reserve": 16.02872956818734
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.96875,
+    "regret": 0.25223284355513165,
+    "upkeep": 6.41946027068766,
+    "final_reserve": 16.564516226991618
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.206920841460896,
+    "upkeep": 0.400125,
+    "final_reserve": 18.121853906529722
+   },
+   "drift_burst": {
+    "survival": 0.91625,
+    "regret": 0.2868188825479732,
+    "upkeep": 11.574597694927238,
+    "final_reserve": 23.567257638287437
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9648444899389723,
+    "upkeep": 0.3988084532068838,
+    "final_reserve": 14.282661597771071
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.1682243752491788,
+    "upkeep": 0.3764002555087944,
+    "final_reserve": 7.145927258875547
+   }
+  },
+  "switchable:01101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.9027719274085233,
+    "upkeep": 0.5986779236937033,
+    "final_reserve": 10.89690345149911
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.96875,
+    "regret": 0.25223284355513165,
+    "upkeep": 9.629190406031489,
+    "final_reserve": 12.256669826558618
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1553819196992676,
+    "upkeep": 0.6406875,
+    "final_reserve": 11.179669693419092
+   },
+   "drift_burst": {
+    "survival": 0.9775,
+    "regret": 0.1493271778929441,
+    "upkeep": 17.80370474980421,
+    "final_reserve": 16.98284875550166
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9648444899389723,
+    "upkeep": 0.5982126798103257,
+    "final_reserve": 10.828508308840869
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.159935168417153,
+    "upkeep": 0.5637146194892919,
+    "final_reserve": 1.663892324214773
+   }
+  },
+  "switchable:01110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.18875,
+    "regret": 1.1237443258920152,
+    "upkeep": 9.70373553448487,
+    "final_reserve": 12.886116444575263
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9925,
+    "regret": 0.19284564927599754,
+    "upkeep": 8.812230841966297,
+    "final_reserve": 13.501187946479183
+   },
+   "regime_noise_lying": {
+    "survival": 0.5475,
+    "regret": 0.9078302323256031,
+    "upkeep": 14.372531249999945,
+    "final_reserve": 13.548632274725458
+   },
+   "drift_burst": {
+    "survival": 0.99,
+    "regret": 0.20163313674531722,
+    "upkeep": 17.93246557052711,
+    "final_reserve": 16.871629553479433
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0175,
+    "regret": 1.6042116756168483,
+    "upkeep": 4.261309281097184,
+    "final_reserve": 11.025052932962867
+   },
+   "hostile_variant": {
+    "survival": 0.0025,
+    "regret": 1.6489131015850615,
+    "upkeep": 3.682152979425051,
+    "final_reserve": 2.6907654332704762
+   }
+  },
+  "switchable:01111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.3025,
+    "regret": 0.9902318731490743,
+    "upkeep": 14.934868653637091,
+    "final_reserve": 6.559005848419495
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9925,
+    "regret": 0.19284564927599754,
+    "upkeep": 11.749641122621727,
+    "final_reserve": 9.540122150842755
+   },
+   "regime_noise_lying": {
+    "survival": 0.78,
+    "regret": 0.8467936721682777,
+    "upkeep": 22.293875000000067,
+    "final_reserve": 6.716859836512665
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.11530789548373786,
+    "upkeep": 23.97216008365709,
+    "final_reserve": 10.157044010307095
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.11,
+    "regret": 1.5270753864695723,
+    "upkeep": 7.314660421225557,
+    "final_reserve": 5.870397189847572
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.6234170489765085,
+    "upkeep": 5.342793181450734,
+    "final_reserve": -4.293853554863739
+   }
+  },
+  "switchable:10000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8643651621171244,
+    "upkeep": 0.19370941143743756,
+    "final_reserve": 22.895273374449122
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.995,
+    "regret": 0.35460094954720245,
+    "upkeep": 3.9106423715822336,
+    "final_reserve": 19.961256392577155
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1291860185739493,
+    "upkeep": 0.223,
+    "final_reserve": 24.570076033625025
+   },
+   "drift_burst": {
+    "survival": 0.9925,
+    "regret": 0.4310109005296182,
+    "upkeep": 6.057750313916247,
+    "final_reserve": 30.07637637905751
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9322047811115555,
+    "upkeep": 0.19820172245014547,
+    "final_reserve": 20.995299586292784
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0002739865032426,
+    "upkeep": 0.18804040229330557,
+    "final_reserve": 14.274576110997478
+   }
+  },
+  "switchable:10001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.872037541698114,
+    "upkeep": 0.38793794593175707,
+    "final_reserve": 17.640054636964983
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.995,
+    "regret": 0.35460094954720245,
+    "upkeep": 7.821284743164467,
+    "final_reserve": 15.036662456294223
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.045375412863433,
+    "upkeep": 0.4648125,
+    "final_reserve": 17.55649677857806
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.31734285468767043,
+    "upkeep": 12.148398516391783,
+    "final_reserve": 23.35393013248693
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.9322047811115555,
+    "upkeep": 0.39640344490029095,
+    "final_reserve": 17.559590331847602
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0013431124979477,
+    "upkeep": 0.37631438862373373,
+    "final_reserve": 8.765483150072916
+   }
+  },
+  "switchable:10010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.65,
+    "regret": 0.9783101113473662,
+    "upkeep": 10.314473237969617,
+    "final_reserve": 20.97678481919904
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.18518319119091067,
+    "upkeep": 6.468550076175136,
+    "final_reserve": 16.95275245135344
+   },
+   "regime_noise_lying": {
+    "survival": 0.97375,
+    "regret": 0.583794293119428,
+    "upkeep": 12.366000000000042,
+    "final_reserve": 22.160617513982253
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.15240586230831707,
+    "upkeep": 12.052006088815421,
+    "final_reserve": 23.97172559147124
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.225,
+    "regret": 1.437930737288728,
+    "upkeep": 5.2976435162010445,
+    "final_reserve": 18.771608181950207
+   },
+   "hostile_variant": {
+    "survival": 0.27625,
+    "regret": 1.1743319566872819,
+    "upkeep": 7.234926737904245,
+    "final_reserve": 11.154476758089174
+   }
+  },
+  "switchable:10011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.62125,
+    "regret": 0.7390977521455667,
+    "upkeep": 15.675722442450825,
+    "final_reserve": 14.553188473678999
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.18518319119091067,
+    "upkeep": 9.702825114262705,
+    "final_reserve": 12.718477413265878
+   },
+   "regime_noise_lying": {
+    "survival": 0.9725,
+    "regret": 0.6012492045488653,
+    "upkeep": 18.563718749999914,
+    "final_reserve": 14.856501195335689
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.11597060477404408,
+    "upkeep": 18.07986378782416,
+    "final_reserve": 17.05772807225696
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.45625,
+    "regret": 1.2068531454724643,
+    "upkeep": 9.99398017911307,
+    "final_reserve": 14.027629436928532
+   },
+   "hostile_variant": {
+    "survival": 0.4275,
+    "regret": 1.0304945902466618,
+    "upkeep": 12.126443625565281,
+    "final_reserve": 4.75389790927926
+   }
+  },
+  "switchable:10100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.684894038785773,
+    "upkeep": 0.41838358261027947,
+    "final_reserve": 16.40938814712679
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.12454989015169118,
+    "upkeep": 5.580271918569062,
+    "final_reserve": 18.030509674707076
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.982414800530681,
+    "upkeep": 0.48631250000000004,
+    "final_reserve": 18.060254314121234
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.17235688285177705,
+    "upkeep": 11.981086352787777,
+    "final_reserve": 23.98029838830057
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.659303062840853,
+    "upkeep": 0.4211442077742686,
+    "final_reserve": 14.94060813358325
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.785909983325171,
+    "upkeep": 0.4065883680336836,
+    "final_reserve": 7.746054954135497
+   }
+  },
+  "switchable:10101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.679507629850509,
+    "upkeep": 0.6277383003016219,
+    "final_reserve": 11.214865628808376
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.12454989015169118,
+    "upkeep": 8.370407877853594,
+    "final_reserve": 14.240373715422548
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.9385574241063326,
+    "upkeep": 0.7588124999999999,
+    "final_reserve": 10.8883671339362
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.058127193801678384,
+    "upkeep": 17.972798574298352,
+    "final_reserve": 17.345553945071423
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.659303062840853,
+    "upkeep": 0.6317163116614029,
+    "final_reserve": 11.384057097938607
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.7968373064972205,
+    "upkeep": 0.6098879546770927,
+    "final_reserve": 2.32043675549837
+   }
+  },
+  "switchable:10110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.91125,
+    "regret": 0.6322780609998959,
+    "upkeep": 17.710220371874524,
+    "final_reserve": 15.107333699144641
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09872499529899763,
+    "upkeep": 7.716091797526999,
+    "final_reserve": 14.975392592163812
+   },
+   "regime_noise_lying": {
+    "survival": 1.0,
+    "regret": 0.26345016201877736,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.926718243691417
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.09754834161676271,
+    "upkeep": 17.944045643127698,
+    "final_reserve": 17.251115789319943
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.61125,
+    "regret": 1.1174207306891402,
+    "upkeep": 12.850615753611756,
+    "final_reserve": 13.369836142576837
+   },
+   "hostile_variant": {
+    "survival": 0.58125,
+    "regret": 0.8937458133790491,
+    "upkeep": 14.533630856720134,
+    "final_reserve": 5.0167953707125825
+   }
+  },
+  "switchable:10111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.8775,
+    "regret": 0.3721765493078688,
+    "upkeep": 23.487473998884624,
+    "final_reserve": 8.785257093527282
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09872499529899763,
+    "upkeep": 10.288122396702665,
+    "final_reserve": 11.403361992988144
+   },
+   "regime_noise_lying": {
+    "survival": 1.0,
+    "regret": 0.28247544178094286,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 8.617264244434553
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.06061382882275183,
+    "upkeep": 23.92640485826395,
+    "final_reserve": 10.384176926664999
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.7925,
+    "regret": 0.7004262710899058,
+    "upkeep": 19.552683037627688,
+    "final_reserve": 8.91205760403013
+   },
+   "hostile_variant": {
+    "survival": 0.11875,
+    "regret": 0.6952516385258329,
+    "upkeep": 19.15257088463726,
+    "final_reserve": -1.1808953953915415
+   }
+  },
+  "switchable:11000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.916378126679687,
+    "upkeep": 0.38646365602472216,
+    "final_reserve": 15.565722280467675
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9925,
+    "regret": 0.3684213596116334,
+    "upkeep": 7.876353763339762,
+    "final_reserve": 14.919584501992386
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.273039519957398,
+    "upkeep": 0.42881250000000004,
+    "final_reserve": 16.606546737157345
+   },
+   "drift_burst": {
+    "survival": 0.9825,
+    "regret": 0.5082822063500682,
+    "upkeep": 12.054012095339116,
+    "final_reserve": 22.759238096438235
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.908465920935764,
+    "upkeep": 0.3888333881230616,
+    "final_reserve": 13.907621434256246
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0619830977757254,
+    "upkeep": 0.37165146115652703,
+    "final_reserve": 7.000178893534245
+   }
+  },
+  "switchable:11001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.909275344125007,
+    "upkeep": 0.5791376468338971,
+    "final_reserve": 10.380691744401355
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9925,
+    "regret": 0.3684213596116334,
+    "upkeep": 11.814530645009643,
+    "final_reserve": 9.959745601069978
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1656448023175607,
+    "upkeep": 0.67078125,
+    "final_reserve": 10.160493793342054
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.3250886686514109,
+    "upkeep": 18.22319036542927,
+    "final_reserve": 16.252066935993724
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.908465920935764,
+    "upkeep": 0.5832500821845925,
+    "final_reserve": 10.460427512029828
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0539338908334486,
+    "upkeep": 0.5568218130774413,
+    "final_reserve": 1.4807884265439082
+   }
+  },
+  "switchable:11010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.4225,
+    "regret": 1.1797567679302237,
+    "upkeep": 12.573129504388385,
+    "final_reserve": 13.066331555071802
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.18472799822495342,
+    "upkeep": 9.681517870476098,
+    "final_reserve": 12.741207135071102
+   },
+   "regime_noise_lying": {
+    "survival": 0.69375,
+    "regret": 0.9561142108817821,
+    "upkeep": 16.070062499999935,
+    "final_reserve": 13.62117372801126
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2720269425830629,
+    "upkeep": 18.066097539449267,
+    "final_reserve": 16.58381826497864
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.08375,
+    "regret": 1.5531523021374658,
+    "upkeep": 6.019085715333846,
+    "final_reserve": 11.43820126626053
+   },
+   "hostile_variant": {
+    "survival": 0.085,
+    "regret": 1.4338637678243338,
+    "upkeep": 6.938095262117289,
+    "final_reserve": 3.6691146428884918
+   }
+  },
+  "switchable:11011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.53125,
+    "regret": 0.9255341245547742,
+    "upkeep": 18.821583272701993,
+    "final_reserve": 7.0172747934783795
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.18472799822495342,
+    "upkeep": 12.908690493968129,
+    "final_reserve": 8.514034511579052
+   },
+   "regime_noise_lying": {
+    "survival": 0.82,
+    "regret": 0.7600847384095729,
+    "upkeep": 22.972625000000072,
+    "final_reserve": 7.024865104401819
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.09869562828121539,
+    "upkeep": 24.09033305662813,
+    "final_reserve": 10.101243104993125
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.28625,
+    "regret": 1.4013563272454446,
+    "upkeep": 10.377096122869157,
+    "final_reserve": 6.523663891742183
+   },
+   "hostile_variant": {
+    "survival": 0.00125,
+    "regret": 1.3409507058959427,
+    "upkeep": 10.232589718349393,
+    "final_reserve": -3.060438040580647
+   }
+  },
+  "switchable:11100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.6924904567065098,
+    "upkeep": 0.6190705883415817,
+    "final_reserve": 9.163059444295756
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.13579328986659406,
+    "upkeep": 8.588754174066018,
+    "final_reserve": 13.986891795101053
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.138019901775637,
+    "upkeep": 0.69065625,
+    "final_reserve": 10.176185772777796
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2502587393890536,
+    "upkeep": 17.97595587680767,
+    "final_reserve": 16.741985562601528
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.7274524997651124,
+    "upkeep": 0.6243862670259513,
+    "final_reserve": 7.676036266546846
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.8600938271903296,
+    "upkeep": 0.6030550076299477,
+    "final_reserve": 0.4727627762133613
+   }
+  },
+  "switchable:11101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.6788338895528567,
+    "upkeep": 0.8241988962463123,
+    "final_reserve": 4.079571731368086
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.13579328986659406,
+    "upkeep": 11.451672232088026,
+    "final_reserve": 10.123973737079043
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.995489734692943,
+    "upkeep": 0.961625,
+    "final_reserve": 3.806773646377706
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.06592379263380106,
+    "upkeep": 23.967817662353966,
+    "final_reserve": 10.326170485665457
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.7274524997651124,
+    "upkeep": 0.8325150227012683,
+    "final_reserve": 4.081178160692582
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.870145917049257,
+    "upkeep": 0.8055856685178747,
+    "final_reserve": -5.006049741065636
+   }
+  },
+  "switchable:11110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.6975,
+    "regret": 0.8449853776015877,
+    "upkeep": 20.95066764617661,
+    "final_reserve": 7.118932986503802
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09884240177216412,
+    "upkeep": 10.288753305365347,
+    "final_reserve": 11.402364189096815
+   },
+   "regime_noise_lying": {
+    "survival": 0.99625,
+    "regret": 0.6413289844872949,
+    "upkeep": 24.949625000000086,
+    "final_reserve": 7.493917504181621
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2173418140410436,
+    "upkeep": 23.920288441603276,
+    "final_reserve": 9.900518389518513
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.26625,
+    "regret": 1.317124900170765,
+    "upkeep": 12.126061167897722,
+    "final_reserve": 5.301402006663391
+   },
+   "hostile_variant": {
+    "survival": 0.00125,
+    "regret": 1.2071977104063076,
+    "upkeep": 11.43499251285809,
+    "final_reserve": -2.921446210476869
+   }
+  },
+  "switchable:11111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.76,
+    "regret": 0.5467927199221468,
+    "upkeep": 27.677673739588723,
+    "final_reserve": 1.1208058821957139
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09884240177216412,
+    "upkeep": 12.860941631706682,
+    "final_reserve": 7.830175862755392
+   },
+   "regime_noise_lying": {
+    "survival": 0.98625,
+    "regret": 0.443136106672621,
+    "upkeep": 31.2046875,
+    "final_reserve": 0.864149148362446
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.043572173636197566,
+    "upkeep": 29.89971339011852,
+    "final_reserve": 3.464123567268283
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.5375,
+    "regret": 1.0349772547833898,
+    "upkeep": 19.321503839792634,
+    "final_reserve": 0.8855246799860196
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.0762337379556979,
+    "upkeep": 11.757100412671607,
+    "final_reserve": -8.982832124612555
+   }
+  },
+  "fixed:00000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.112259956316626,
+    "upkeep": 0.0,
+    "final_reserve": 29.586811595296062
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76875,
+    "regret": 0.5282753562083489,
+    "upkeep": 0.0,
+    "final_reserve": 24.15638571262795
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.34072644390328,
+    "upkeep": 0.0,
+    "final_reserve": 31.97120412214359
+   },
+   "drift_burst": {
+    "survival": 0.74125,
+    "regret": 0.5021624252538366,
+    "upkeep": 0.0,
+    "final_reserve": 36.77795025316095
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.086605835796794,
+    "upkeep": 0.0,
+    "final_reserve": 28.001902532846913
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2409851200245816,
+    "upkeep": 0.0,
+    "final_reserve": 20.856854757414307
+   }
+  },
+  "fixed:00001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.1118406143280106,
+    "upkeep": 0.2478125,
+    "final_reserve": 24.28248619705604
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76875,
+    "regret": 0.5282753562083489,
+    "upkeep": 5.529281250000017,
+    "final_reserve": 16.906385712627966
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.294204172591663,
+    "upkeep": 0.21453125,
+    "final_reserve": 24.496866241140655
+   },
+   "drift_burst": {
+    "survival": 0.7725,
+    "regret": 0.4390961290448021,
+    "upkeep": 5.549218750000017,
+    "final_reserve": 29.680348428096558
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.086605835796794,
+    "upkeep": 0.23771875,
+    "final_reserve": 24.459083354708465
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2531595687489245,
+    "upkeep": 0.22590625,
+    "final_reserve": 15.304837771103376
+   }
+  },
+  "fixed:00010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.20875,
+    "regret": 1.0822753516809143,
+    "upkeep": 3.7441562500000036,
+    "final_reserve": 27.09152147182879
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9625,
+    "regret": 0.26065360889000877,
+    "upkeep": 6.13362500000002,
+    "final_reserve": 17.8944026453417
+   },
+   "regime_noise_lying": {
+    "survival": 0.56625,
+    "regret": 0.9466630155859462,
+    "upkeep": 4.914812500000012,
+    "final_reserve": 28.026092591452198
+   },
+   "drift_burst": {
+    "survival": 0.97125,
+    "regret": 0.1963673703508593,
+    "upkeep": 6.159062500000021,
+    "final_reserve": 30.59693257772024
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.04375,
+    "regret": 1.2933692291048624,
+    "upkeep": 2.422781249999998,
+    "final_reserve": 24.68213358681377
+   },
+   "hostile_variant": {
+    "survival": 0.01375,
+    "regret": 1.4933647205587932,
+    "upkeep": 1.6785624999999982,
+    "final_reserve": 16.68415011212058
+   }
+  },
+  "fixed:00011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.2475,
+    "regret": 0.9821247954903116,
+    "upkeep": 7.855500000000009,
+    "final_reserve": 20.192832671874744
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9625,
+    "regret": 0.26065360889000877,
+    "upkeep": 12.26725000000004,
+    "final_reserve": 10.644402645341456
+   },
+   "regime_noise_lying": {
+    "survival": 0.54375,
+    "regret": 1.078691631200772,
+    "upkeep": 9.615000000000023,
+    "final_reserve": 20.46726777072543
+   },
+   "drift_burst": {
+    "survival": 0.94,
+    "regret": 0.24853931137144705,
+    "upkeep": 12.18068750000004,
+    "final_reserve": 23.1169911863422
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.22,
+    "regret": 1.1800469000652343,
+    "upkeep": 6.285750000000007,
+    "final_reserve": 19.769515034267155
+   },
+   "hostile_variant": {
+    "survival": 0.0175,
+    "regret": 1.4634406486830482,
+    "upkeep": 3.4052499999999974,
+    "final_reserve": 9.645698880658122
+   }
+  },
+  "fixed:00100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8492853971573555,
+    "upkeep": 0.26696875000000003,
+    "final_reserve": 23.286837504619243
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99,
+    "regret": 0.208260912620247,
+    "upkeep": 6.217281250000021,
+    "final_reserve": 18.085944090460814
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1445434627395548,
+    "upkeep": 0.21421874999999996,
+    "final_reserve": 25.69789678682573
+   },
+   "drift_burst": {
+    "survival": 0.97,
+    "regret": 0.2124967175755826,
+    "upkeep": 6.166968750000021,
+    "final_reserve": 30.5762291298353
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.908394172627263,
+    "upkeep": 0.26309375,
+    "final_reserve": 21.550623327946578
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.1688204937703564,
+    "upkeep": 0.24903125000000004,
+    "final_reserve": 14.108308301852972
+   }
+  },
+  "fixed:00101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.856793811395182,
+    "upkeep": 0.5343125000000001,
+    "final_reserve": 18.03746909307076
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99,
+    "regret": 0.208260912620247,
+    "upkeep": 12.434562500000043,
+    "final_reserve": 10.835944090460561
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.110871016095654,
+    "upkeep": 0.45162499999999994,
+    "final_reserve": 18.12260424626745
+   },
+   "drift_burst": {
+    "survival": 0.98875,
+    "regret": 0.14340667821897513,
+    "upkeep": 12.426187500000042,
+    "final_reserve": 23.541296897073824
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.908394172627263,
+    "upkeep": 0.5261875,
+    "final_reserve": 17.935131284609085
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.164961238405516,
+    "upkeep": 0.49743750000000003,
+    "final_reserve": 8.619698833839314
+   }
+  },
+  "fixed:00110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.3775,
+    "regret": 0.8527001227739112,
+    "upkeep": 8.845937500000016,
+    "final_reserve": 20.65731668760355
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.98875,
+    "regret": 0.2001998516015458,
+    "upkeep": 12.425250000000041,
+    "final_reserve": 10.855220991396369
+   },
+   "regime_noise_lying": {
+    "survival": 0.94375,
+    "regret": 0.6419129519195661,
+    "upkeep": 12.13937500000004,
+    "final_reserve": 21.94562957646409
+   },
+   "drift_burst": {
+    "survival": 0.995,
+    "regret": 0.13997923742751686,
+    "upkeep": 12.454562500000042,
+    "final_reserve": 23.553601971338658
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.11625,
+    "regret": 1.1675826430141103,
+    "upkeep": 6.091062500000001,
+    "final_reserve": 17.815486652162807
+   },
+   "hostile_variant": {
+    "survival": 0.0175,
+    "regret": 1.3319688781666492,
+    "upkeep": 3.7598124999999967,
+    "final_reserve": 9.780102949912996
+   }
+  },
+  "fixed:00111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.4225,
+    "regret": 0.7293720109048306,
+    "upkeep": 13.779749999999948,
+    "final_reserve": 13.830508311772286
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.98875,
+    "regret": 0.2001998516015458,
+    "upkeep": 18.637874999999912,
+    "final_reserve": 3.60522099139644
+   },
+   "regime_noise_lying": {
+    "survival": 0.96375,
+    "regret": 0.755556785954314,
+    "upkeep": 18.438187499999916,
+    "final_reserve": 14.378200201451296
+   },
+   "drift_burst": {
+    "survival": 0.98,
+    "regret": 0.1909769310287641,
+    "upkeep": 18.590062499999913,
+    "final_reserve": 16.115016986215505
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.35875,
+    "regret": 0.9708157362287261,
+    "upkeep": 11.61487499999996,
+    "final_reserve": 13.194357404183314
+   },
+   "hostile_variant": {
+    "survival": 0.04125,
+    "regret": 1.308382108245507,
+    "upkeep": 5.867531249999995,
+    "final_reserve": 2.7039428864633295
+   }
+  },
+  "fixed:01000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.143076518722235,
+    "upkeep": 0.24521875,
+    "final_reserve": 22.205590142537986
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.75375,
+    "regret": 0.5606934822901628,
+    "upkeep": 5.457468750000016,
+    "final_reserve": 16.78070518144241
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.413592932431576,
+    "upkeep": 0.19540624999999998,
+    "final_reserve": 24.28261305300362
+   },
+   "drift_burst": {
+    "survival": 0.6875,
+    "regret": 0.5697055190243402,
+    "upkeep": 5.264406250000015,
+    "final_reserve": 29.357316205863352
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.146588155791515,
+    "upkeep": 0.23568750000000002,
+    "final_reserve": 20.49986321663866
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2771759398152214,
+    "upkeep": 0.2228125,
+    "final_reserve": 13.55745193875508
+   }
+  },
+  "fixed:01001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.1424950845729644,
+    "upkeep": 0.49018750000000005,
+    "final_reserve": 17.030551960027925
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.75375,
+    "regret": 0.5606934822901628,
+    "upkeep": 10.914937500000033,
+    "final_reserve": 9.530705181442231
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.3473235796885454,
+    "upkeep": 0.40887500000000004,
+    "final_reserve": 17.47090813421822
+   },
+   "drift_burst": {
+    "survival": 0.7775,
+    "regret": 0.4447347947286549,
+    "upkeep": 11.091500000000032,
+    "final_reserve": 22.37580116759008
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.146588155791515,
+    "upkeep": 0.47137500000000004,
+    "final_reserve": 17.0634579268576
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2892114811746107,
+    "upkeep": 0.44625,
+    "final_reserve": 7.977441042690551
+   }
+  },
+  "fixed:01010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.1025,
+    "regret": 1.2323530700567589,
+    "upkeep": 6.023875,
+    "final_reserve": 19.25143503212986
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.97625,
+    "regret": 0.23681770958999673,
+    "upkeep": 12.362812500000041,
+    "final_reserve": 10.721102325268207
+   },
+   "regime_noise_lying": {
+    "survival": 0.23125,
+    "regret": 1.1459034508605066,
+    "upkeep": 7.2097500000000085,
+    "final_reserve": 19.949351559684697
+   },
+   "drift_burst": {
+    "survival": 0.92,
+    "regret": 0.25629741029345254,
+    "upkeep": 12.081687500000038,
+    "final_reserve": 23.056155881811275
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.015,
+    "regret": 1.4328472045271263,
+    "upkeep": 3.8201874999999963,
+    "final_reserve": 17.354865543093204
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.6802585540076183,
+    "upkeep": 2.5620624999999975,
+    "final_reserve": 9.458808889143793
+   }
+  },
+  "fixed:01011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.19125,
+    "regret": 1.1234011224313791,
+    "upkeep": 10.500468749999971,
+    "final_reserve": 12.770663961846084
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.97625,
+    "regret": 0.23681770958999673,
+    "upkeep": 18.544218749999914,
+    "final_reserve": 3.471102325268277
+   },
+   "regime_noise_lying": {
+    "survival": 0.3825,
+    "regret": 1.1043461309867695,
+    "upkeep": 12.707062499999957,
+    "final_reserve": 13.006182239634427
+   },
+   "drift_burst": {
+    "survival": 0.985,
+    "regret": 0.17007310181436874,
+    "upkeep": 18.606187499999916,
+    "final_reserve": 16.196684507679485
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0975,
+    "regret": 1.3798167644431498,
+    "upkeep": 7.179093749999988,
+    "final_reserve": 12.06829270029274
+   },
+   "hostile_variant": {
+    "survival": 0.00875,
+    "regret": 1.6539455809208221,
+    "upkeep": 4.342312499999999,
+    "final_reserve": 2.299075223242542
+   }
+  },
+  "fixed:01100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8935628951843273,
+    "upkeep": 0.526375,
+    "final_reserve": 15.863362559011552
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.96625,
+    "regret": 0.239738632436618,
+    "upkeep": 12.281062500000042,
+    "final_reserve": 10.716844891116752
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.206920841460896,
+    "upkeep": 0.400125,
+    "final_reserve": 18.121853906529722
+   },
+   "drift_burst": {
+    "survival": 0.91625,
+    "regret": 0.2855415954276202,
+    "upkeep": 12.06043750000004,
+    "final_reserve": 23.084566574380784
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.942296724741268,
+    "upkeep": 0.514875,
+    "final_reserve": 14.311678498875407
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.1690227186126947,
+    "upkeep": 0.48837500000000006,
+    "final_reserve": 6.966314892223206
+   }
+  },
+  "fixed:01101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8892526388843502,
+    "upkeep": 0.7890937499999999,
+    "final_reserve": 10.727710206888023
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.96625,
+    "regret": 0.239738632436618,
+    "upkeep": 18.421593749999914,
+    "final_reserve": 3.466844891116821
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1553819196992676,
+    "upkeep": 0.6406875,
+    "final_reserve": 11.179669693419092
+   },
+   "drift_burst": {
+    "survival": 0.9775,
+    "regret": 0.14803429726634754,
+    "upkeep": 18.530718749999913,
+    "final_reserve": 16.259180236773446
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.942296724741268,
+    "upkeep": 0.7723124999999998,
+    "final_reserve": 10.66149116497857
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.1682634195574986,
+    "upkeep": 0.731625,
+    "final_reserve": 1.4120560615894533
+   }
+  },
+  "fixed:01110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.20125,
+    "regret": 1.0294020987575159,
+    "upkeep": 10.538249999999971,
+    "final_reserve": 12.64090480396786
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9925,
+    "regret": 0.183963259893001,
+    "upkeep": 18.678281249999912,
+    "final_reserve": 3.661913792448691
+   },
+   "regime_noise_lying": {
+    "survival": 0.5475,
+    "regret": 0.9078302323256031,
+    "upkeep": 14.372531249999945,
+    "final_reserve": 13.548632274725458
+   },
+   "drift_burst": {
+    "survival": 0.99,
+    "regret": 0.20087329613600854,
+    "upkeep": 18.69759374999991,
+    "final_reserve": 16.10886784114015
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.03,
+    "regret": 1.3193417779455219,
+    "upkeep": 6.953531249999994,
+    "final_reserve": 10.227300744364607
+   },
+   "hostile_variant": {
+    "survival": 0.0025,
+    "regret": 1.5335533921695061,
+    "upkeep": 4.246218750000001,
+    "final_reserve": 2.5056829391742084
+   }
+  },
+  "fixed:01111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.3225,
+    "regret": 0.8900846822330256,
+    "upkeep": 16.222750000000023,
+    "final_reserve": 6.243510881572735
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.18398817856264849,
+    "upkeep": 18.174249999999986,
+    "final_reserve": -3.615122576503808
+   },
+   "regime_noise_lying": {
+    "survival": 0.78,
+    "regret": 0.8467936721682777,
+    "upkeep": 22.293875000000067,
+    "final_reserve": 6.716859836512665
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.11463058859916554,
+    "upkeep": 24.991000000000085,
+    "final_reserve": 9.140320517629052
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.18,
+    "regret": 1.2155333403551112,
+    "upkeep": 11.80712500000001,
+    "final_reserve": 5.269568514706103
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.5023726842269642,
+    "upkeep": 6.005874999999994,
+    "final_reserve": -4.579795787448478
+   }
+  },
+  "fixed:10000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8635456995783897,
+    "upkeep": 0.25453125,
+    "final_reserve": 22.79745783827716
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9975,
+    "regret": 0.3400242691814517,
+    "upkeep": 6.240312500000021,
+    "final_reserve": 17.683427849842534
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1291860185739493,
+    "upkeep": 0.223,
+    "final_reserve": 24.570076033625025
+   },
+   "drift_burst": {
+    "survival": 0.9925,
+    "regret": 0.43039430469687867,
+    "upkeep": 6.231125000000021,
+    "final_reserve": 29.90491841735652
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.922396206875463,
+    "upkeep": 0.25478125,
+    "final_reserve": 21.066527440097296
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0009160037577556,
+    "upkeep": 0.2430625,
+    "final_reserve": 14.180783075509195
+   }
+  },
+  "fixed:10001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.862277134912923,
+    "upkeep": 0.509125,
+    "final_reserve": 17.513156706618204
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.9975,
+    "regret": 0.3400242691814517,
+    "upkeep": 12.480625000000042,
+    "final_reserve": 10.433427849842301
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.045375412863433,
+    "upkeep": 0.4648125,
+    "final_reserve": 17.55649677857806
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.31672136633637393,
+    "upkeep": 12.494937500000042,
+    "final_reserve": 23.009331634068065
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.922396206875463,
+    "upkeep": 0.5095625,
+    "final_reserve": 17.447768415103763
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.9990040195230323,
+    "upkeep": 0.48575,
+    "final_reserve": 8.610370141924061
+   }
+  },
+  "fixed:10010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.69,
+    "regret": 0.8476671082727484,
+    "upkeep": 11.100500000000029,
+    "final_reserve": 20.997217068194836
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.1162940592538794,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 11.136581064831626
+   },
+   "regime_noise_lying": {
+    "survival": 0.97375,
+    "regret": 0.583794293119428,
+    "upkeep": 12.366000000000042,
+    "final_reserve": 22.160617513982253
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.14800677637780507,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.537478823819374
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.4375,
+    "regret": 1.0312949659188186,
+    "upkeep": 9.336125000000017,
+    "final_reserve": 19.215867552584793
+   },
+   "hostile_variant": {
+    "survival": 0.295,
+    "regret": 1.016355813296214,
+    "upkeep": 8.033000000000008,
+    "final_reserve": 11.160945929725951
+   }
+  },
+  "fixed:10011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.65375,
+    "regret": 0.6067053002126318,
+    "upkeep": 16.80965624999993,
+    "final_reserve": 14.482642882072648
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.1162940592538794,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.8865810648317063
+   },
+   "regime_noise_lying": {
+    "survival": 0.9725,
+    "regret": 0.6012492045488653,
+    "upkeep": 18.563718749999914,
+    "final_reserve": 14.856501195335689
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.1117552100290554,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.400764968659328
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.8425,
+    "regret": 0.6648625458291363,
+    "upkeep": 17.162249999999926,
+    "final_reserve": 14.529773122138577
+   },
+   "hostile_variant": {
+    "survival": 0.4625,
+    "regret": 0.8698105638761865,
+    "upkeep": 13.331437499999957,
+    "final_reserve": 4.7063393158554945
+   }
+  },
+  "fixed:10100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.651641663729287,
+    "upkeep": 0.5684375,
+    "final_reserve": 16.27584912714713
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.07633429170713214,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 11.261455338415212
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.982414800530681,
+    "upkeep": 0.48631250000000004,
+    "final_reserve": 18.060254314121234
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.16959351575860698,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.470020263254366
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.629188354030097,
+    "upkeep": 0.5667500000000001,
+    "final_reserve": 14.600126435492632
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.741303313461575,
+    "upkeep": 0.5376875000000001,
+    "final_reserve": 7.679263787489024
+   }
+  },
+  "fixed:10101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.638555748503478,
+    "upkeep": 0.8519999999999999,
+    "final_reserve": 11.047966354044108
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.07633429170713214,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 4.011455338415294
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.9385574241063326,
+    "upkeep": 0.7588124999999999,
+    "final_reserve": 10.8883671339362
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.05535231319211393,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.577024021274777
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.629188354030097,
+    "upkeep": 0.8501249999999999,
+    "final_reserve": 11.199966510411882
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.7516022874541424,
+    "upkeep": 0.8059687499999998,
+    "final_reserve": 2.1866793457813984
+   }
+  },
+  "fixed:10110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.92,
+    "regret": 0.5735883267171596,
+    "upkeep": 18.287624999999917,
+    "final_reserve": 14.838188664216077
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.06404029045650736,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 4.049874092323498
+   },
+   "regime_noise_lying": {
+    "survival": 1.0,
+    "regret": 0.26345016201877736,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.926718243691417
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.09597121742680063,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.450089945541375
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.825,
+    "regret": 0.8377265499741315,
+    "upkeep": 17.229281249999925,
+    "final_reserve": 13.568086673803583
+   },
+   "hostile_variant": {
+    "survival": 0.5975,
+    "regret": 0.8062684615065437,
+    "upkeep": 15.294937499999941,
+    "final_reserve": 4.857549497000544
+   }
+  },
+  "fixed:10111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.885,
+    "regret": 0.3113804270368391,
+    "upkeep": 24.237625000000076,
+    "final_reserve": 8.379091583462415
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.06415456264623255,
+    "upkeep": 18.750874999999997,
+    "final_reserve": -3.200681906159001
+   },
+   "regime_noise_lying": {
+    "survival": 1.0,
+    "regret": 0.28247544178094286,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 8.617264244434553
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.05924183937938162,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.314869251939431
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.9675,
+    "regret": 0.35776254180306266,
+    "upkeep": 24.54712500000008,
+    "final_reserve": 8.336897830129496
+   },
+   "hostile_variant": {
+    "survival": 0.00875,
+    "regret": 0.5987270962714016,
+    "upkeep": 19.761750000000035,
+    "final_reserve": -1.4208546702199367
+   }
+  },
+  "fixed:11000": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8845382853491377,
+    "upkeep": 0.5053749999999999,
+    "final_reserve": 15.461613748399568
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99625,
+    "regret": 0.35767207461046796,
+    "upkeep": 12.476500000000042,
+    "final_reserve": 10.37768155560832
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.273039519957398,
+    "upkeep": 0.42881250000000004,
+    "final_reserve": 16.606546737157345
+   },
+   "drift_burst": {
+    "survival": 0.9825,
+    "regret": 0.5080449118971252,
+    "upkeep": 12.399375000000042,
+    "final_reserve": 22.414596707339637
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.8996341387797044,
+    "upkeep": 0.4991250000000001,
+    "final_reserve": 13.684233748425832
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0678853288080137,
+    "upkeep": 0.47950000000000004,
+    "final_reserve": 6.809557860451726
+   }
+  },
+  "fixed:11001": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.8918947436202505,
+    "upkeep": 0.759,
+    "final_reserve": 10.216048089974333
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.99625,
+    "regret": 0.35767207461046796,
+    "upkeep": 18.714749999999913,
+    "final_reserve": 3.127681555608382
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.1656448023175607,
+    "upkeep": 0.67078125,
+    "final_reserve": 10.160493793342054
+   },
+   "drift_burst": {
+    "survival": 0.99875,
+    "regret": 0.324714416550806,
+    "upkeep": 18.742406249999913,
+    "final_reserve": 15.734019173216552
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.8996341387797044,
+    "upkeep": 0.7486875,
+    "final_reserve": 10.288985323096721
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.0759847899511863,
+    "upkeep": 0.71971875,
+    "final_reserve": 1.1956110879106463
+   }
+  },
+  "fixed:11010": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.4625,
+    "regret": 1.0091991469737494,
+    "upkeep": 13.982906249999951,
+    "final_reserve": 12.99904783323438
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.11582289128776915,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.8880534647258003
+   },
+   "regime_noise_lying": {
+    "survival": 0.69375,
+    "regret": 0.9561142108817821,
+    "upkeep": 16.070062499999935,
+    "final_reserve": 13.62117372801126
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2675318438562926,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.913962987949176
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.1775,
+    "regret": 1.1464750317575072,
+    "upkeep": 10.708499999999976,
+    "final_reserve": 10.911167400624695
+   },
+   "hostile_variant": {
+    "survival": 0.09875,
+    "regret": 1.2456548445256153,
+    "upkeep": 8.124187499999987,
+    "final_reserve": 3.5681388677148234
+   }
+  },
+  "fixed:11011": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.5875,
+    "regret": 0.7567430845817714,
+    "upkeep": 20.944000000000045,
+    "final_reserve": 6.846312005345064
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.11601417888726276,
+    "upkeep": 18.514624999999995,
+    "final_reserve": -3.3703714715975526
+   },
+   "regime_noise_lying": {
+    "survival": 0.82,
+    "regret": 0.7600847384095729,
+    "upkeep": 22.972625000000072,
+    "final_reserve": 7.024865104401819
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.09401717709985481,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.206196321562954
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.5725,
+    "regret": 0.915894809400715,
+    "upkeep": 19.047250000000044,
+    "final_reserve": 6.404997367991034
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.153285039770499,
+    "upkeep": 11.732499999999995,
+    "final_reserve": -3.243043665048721
+   }
+  },
+  "fixed:11100": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.6887254110740497,
+    "upkeep": 0.8397187499999998,
+    "final_reserve": 8.820661763578787
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09390449877700995,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.9565484413219245
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.138019901775637,
+    "upkeep": 0.69065625,
+    "final_reserve": 10.176185772777796
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2480589682110984,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.97481572434041
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.7282308414525227,
+    "upkeep": 0.835875,
+    "final_reserve": 7.0588255329904905
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.8657318231929536,
+    "upkeep": 0.7959374999999999,
+    "final_reserve": 0.18628560426104757
+   }
+  },
+  "fixed:11101": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.687676020000629,
+    "upkeep": 1.1195000000000002,
+    "final_reserve": 3.6795293653490098
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.09381971971933897,
+    "upkeep": 18.615999999999993,
+    "final_reserve": -3.289696450759678
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.995489734692943,
+    "upkeep": 0.961625,
+    "final_reserve": 3.806773646377706
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.06351939132306483,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.301501902115422
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.7282308414525227,
+    "upkeep": 1.1145000000000003,
+    "final_reserve": 3.7041741915605724
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.8584957870882364,
+    "upkeep": 1.06125,
+    "final_reserve": -5.281832059083984
+   }
+  },
+  "fixed:11110": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.71875,
+    "regret": 0.7642920964430604,
+    "upkeep": 22.029125000000057,
+    "final_reserve": 6.7523512874356495
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.06331100309589885,
+    "upkeep": 18.75425,
+    "final_reserve": -3.206368923979759
+   },
+   "regime_noise_lying": {
+    "survival": 0.99625,
+    "regret": 0.6413289844872949,
+    "upkeep": 24.949625000000086,
+    "final_reserve": 7.493917504181621
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.21567247672359818,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 8.826023510238755
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.42125,
+    "regret": 0.9837730379306342,
+    "upkeep": 18.16212500000003,
+    "final_reserve": 4.762274402292523
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.063308842385631,
+    "upkeep": 12.351874999999996,
+    "final_reserve": -3.240781750918371
+   }
+  },
+  "fixed:11111": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.75125,
+    "regret": 0.4663283521116526,
+    "upkeep": 29.03890625,
+    "final_reserve": 0.6186427106305366
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.0,
+    "regret": 0.06378358916525245,
+    "upkeep": 14.08359375,
+    "final_reserve": -10.468543985256328
+   },
+   "regime_noise_lying": {
+    "survival": 0.98625,
+    "regret": 0.443136106672621,
+    "upkeep": 31.2046875,
+    "final_reserve": 0.864149148362446
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.041679998268491066,
+    "upkeep": 31.25,
+    "final_reserve": 2.119750005410907
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.6375,
+    "regret": 0.6326608782424749,
+    "upkeep": 27.5728125,
+    "final_reserve": 0.10980796889468923
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 0.9006803683443223,
+    "upkeep": 12.78390625,
+    "final_reserve": -9.241653938373807
+   }
+  }
+ },
+ "alts": {
+  "generalist": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 2.1643295822438517,
+    "upkeep": 1.6624587206363401,
+    "final_reserve": 1.5360540493212642
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.1528544939974173,
+    "upkeep": 14.522306689076768,
+    "final_reserve": 6.000023017181313
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 2.250301525269127,
+    "upkeep": 2.24828125,
+    "final_reserve": 1.2842927034458718
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.08656755346262568,
+    "upkeep": 29.979757976445217,
+    "final_reserve": 3.249718418984008
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 2.1889329927382892,
+    "upkeep": 1.5986957740635634,
+    "final_reserve": 1.3791297395341922
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 2.3289480564427425,
+    "upkeep": 1.5612439716104165,
+    "final_reserve": -7.446727494616348
+   }
+  },
+  "merged_memory_watcher": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.81375,
+    "regret": 0.5153284139085677,
+    "upkeep": 28.31807077482204,
+    "final_reserve": 1.2331688829694094
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.0980275168981473,
+    "upkeep": 12.821731824151152,
+    "final_reserve": 7.871932185542229
+   },
+   "regime_noise_lying": {
+    "survival": 0.995,
+    "regret": 0.3995079887900231,
+    "upkeep": 31.24671875,
+    "final_reserve": 1.0017492319886714
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.046646193569821255,
+    "upkeep": 29.89969687236571,
+    "final_reserve": 3.4545337727285244
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.59125,
+    "regret": 0.9807781234074017,
+    "upkeep": 20.405498111770388,
+    "final_reserve": 0.9512775463947907
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.00537055522659,
+    "upkeep": 12.603018675386378,
+    "final_reserve": -8.750168472033195
+   }
+  },
+  "single_memory": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.62875,
+    "regret": 0.6904259383480386,
+    "upkeep": 25.262299785780506,
+    "final_reserve": 0.6458528144333254
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.10213617739666642,
+    "upkeep": 12.988057033065362,
+    "final_reserve": 7.692767412570135
+   },
+   "regime_noise_lying": {
+    "survival": 0.7225,
+    "regret": 0.638111675815196,
+    "upkeep": 29.71890625,
+    "final_reserve": 0.18158447487824525
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.04916219144115651,
+    "upkeep": 29.90249496486246,
+    "final_reserve": 3.4438731868838475
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.34625,
+    "regret": 1.2146046808316775,
+    "upkeep": 15.475847516244766,
+    "final_reserve": 0.2383580210983633
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.2607161193419036,
+    "upkeep": 9.72943462390747,
+    "final_reserve": -9.68110397918208
+   }
+  },
+  "distributed_monitor": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.77125,
+    "regret": 0.5805416196534308,
+    "upkeep": 27.598693496389437,
+    "final_reserve": 1.0017204626809413
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09884240177216412,
+    "upkeep": 12.860941631706682,
+    "final_reserve": 7.830175862755392
+   },
+   "regime_noise_lying": {
+    "survival": 0.98,
+    "regret": 0.47938802105202244,
+    "upkeep": 31.1990625,
+    "final_reserve": 0.7512675704442003
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.06651983638510231,
+    "upkeep": 29.89971209096375,
+    "final_reserve": 3.3924134203327294
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.495,
+    "regret": 1.0747054113756398,
+    "upkeep": 18.64116753509887,
+    "final_reserve": 0.5169929049720655
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 1.0871662448131594,
+    "upkeep": 11.73269437882901,
+    "final_reserve": -9.023792530958723
+   }
+  },
+  "robust_no_watcher": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.6975,
+    "regret": 0.8449853776015877,
+    "upkeep": 20.95066764617661,
+    "final_reserve": 7.118932986503802
+   },
+   "pulse_scarcity_noise": {
+    "survival": 1.0,
+    "regret": 0.09884240177216412,
+    "upkeep": 10.288753305365347,
+    "final_reserve": 11.402364189096815
+   },
+   "regime_noise_lying": {
+    "survival": 0.99625,
+    "regret": 0.6413289844872949,
+    "upkeep": 24.949625000000086,
+    "final_reserve": 7.493917504181621
+   },
+   "drift_burst": {
+    "survival": 1.0,
+    "regret": 0.2173418140410436,
+    "upkeep": 23.920288441603276,
+    "final_reserve": 9.900518389518513
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.26625,
+    "regret": 1.317124900170765,
+    "upkeep": 12.126061167897722,
+    "final_reserve": 5.301402006663391
+   },
+   "hostile_variant": {
+    "survival": 0.00125,
+    "regret": 1.2071977104063076,
+    "upkeep": 11.43499251285809,
+    "final_reserve": -2.921446210476869
+   }
+  },
+  "resource_only": {
+   "ramp_bias_burst_delay": {
+    "survival": 0.0,
+    "regret": 3.112259956316626,
+    "upkeep": 0.0,
+    "final_reserve": 29.586811595296062
+   },
+   "pulse_scarcity_noise": {
+    "survival": 0.76875,
+    "regret": 0.5282753562083489,
+    "upkeep": 0.0,
+    "final_reserve": 24.15638571262795
+   },
+   "regime_noise_lying": {
+    "survival": 0.0,
+    "regret": 3.34072644390328,
+    "upkeep": 0.0,
+    "final_reserve": 31.97120412214359
+   },
+   "drift_burst": {
+    "survival": 0.74125,
+    "regret": 0.5021624252538366,
+    "upkeep": 0.0,
+    "final_reserve": 36.77795025316095
+   },
+   "sensor_step_shock_delay": {
+    "survival": 0.0,
+    "regret": 3.086605835796794,
+    "upkeep": 0.0,
+    "final_reserve": 28.001902532846913
+   },
+   "hostile_variant": {
+    "survival": 0.0,
+    "regret": 3.2409851200245816,
+    "upkeep": 0.0,
+    "final_reserve": 20.856854757414307
+   }
+  }
+ },
+ "contrasts": {
+  "full_composite_survival": 0.7139583333333333,
+  "full_by_env": {
+   "ramp_bias_burst_delay": 0.76,
+   "pulse_scarcity_noise": 1.0,
+   "regime_noise_lying": 0.98625,
+   "drift_burst": 1.0,
+   "sensor_step_shock_delay": 0.5375,
+   "hostile_variant": 0.0
+  },
+  "full_regret_by_env": {
+   "ramp_bias_burst_delay": 0.5467927199221468,
+   "pulse_scarcity_noise": 0.09884240177216412,
+   "regime_noise_lying": 0.443136106672621,
+   "drift_burst": 0.043572173636197566,
+   "sensor_step_shock_delay": 1.0349772547833898,
+   "hostile_variant": 1.0762337379556979
+  },
+  "full_minus_no_skin_composite": [
+   0.18333333333333332,
+   0.1738385880637293,
+   0.19282807860293735
+  ],
+  "full_minus_no_skin_ramp_bias_burst_delay": [
+   0.4575,
+   0.4229555643403485,
+   0.49204443565965156
+  ],
+  "full_minus_no_skin_pulse_scarcity_noise": [
+   0.0075,
+   0.0015175569763964045,
+   0.013482443023603595
+  ],
+  "full_minus_no_skin_regime_noise_lying": [
+   0.20625,
+   0.17798086751084122,
+   0.23451913248915876
+  ],
+  "full_minus_no_skin_drift_burst": [
+   0.00125,
+   -0.0012000000000000003,
+   0.0037
+  ],
+  "full_minus_no_skin_sensor_step_shock_delay": [
+   0.4275,
+   0.3925027072386194,
+   0.4624972927613806
+  ],
+  "full_minus_no_skin_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_skin_minus_full_composite": 0.3420195217968252,
+  "full_minus_no_memory_composite": [
+   -0.08416666666666668,
+   -0.09206818635277902,
+   -0.07626514698055434
+  ],
+  "full_minus_no_memory_ramp_bias_burst_delay": [
+   -0.1175,
+   -0.1408803483370212,
+   -0.09411965166297878
+  ],
+  "full_minus_no_memory_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_regime_noise_lying": [
+   -0.01375,
+   -0.021824721250860542,
+   -0.005675278749139458
+  ],
+  "full_minus_no_memory_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_sensor_step_shock_delay": [
+   -0.255,
+   -0.2891441389960961,
+   -0.2208558610039039
+  ],
+  "full_minus_no_memory_hostile_variant": [
+   -0.11875,
+   -0.14118102171757047,
+   -0.09631897828242954
+  ],
+  "regret_no_memory_minus_full_composite": -0.17231427831931953,
+  "full_minus_no_spotlight_composite": [
+   0.1075,
+   0.09773498456978255,
+   0.11726501543021745
+  ],
+  "full_minus_no_spotlight_ramp_bias_burst_delay": [
+   0.22875,
+   0.19575536172999908,
+   0.26174463827000094
+  ],
+  "full_minus_no_spotlight_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_regime_noise_lying": [
+   0.16625,
+   0.1392955402484,
+   0.19320445975160003
+  ],
+  "full_minus_no_spotlight_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_sensor_step_shock_delay": [
+   0.25125,
+   0.21244921878810533,
+   0.2900507812118946
+  ],
+  "full_minus_no_spotlight_hostile_variant": [
+   -0.00125,
+   -0.0037,
+   0.0012000000000000003
+  ],
+  "regret_no_spotlight_minus_full_composite": 0.24463252131161436,
+  "full_minus_no_brake_composite": [
+   0.38062499999999994,
+   0.373062367677523,
+   0.3881876323224769
+  ],
+  "full_minus_no_brake_ramp_bias_burst_delay": [
+   0.76,
+   0.7303861345602629,
+   0.7896138654397371
+  ],
+  "full_minus_no_brake_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_regime_noise_lying": [
+   0.98625,
+   0.9781752787491395,
+   0.9943247212508605
+  ],
+  "full_minus_no_brake_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_sensor_step_shock_delay": [
+   0.5375,
+   0.5029277388785631,
+   0.5720722611214368
+  ],
+  "full_minus_no_brake_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_brake_minus_full_composite": 1.3716807881363913,
+  "full_minus_no_watcher_composite": [
+   0.053750000000000006,
+   0.046593336846497586,
+   0.060906663153502426
+  ],
+  "full_minus_no_watcher_ramp_bias_burst_delay": [
+   0.0625,
+   0.03340256861608869,
+   0.09159743138391131
+  ],
+  "full_minus_no_watcher_pulse_scarcity_noise": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_regime_noise_lying": [
+   -0.01,
+   -0.017721355072472317,
+   -0.002278644927527683
+  ],
+  "full_minus_no_watcher_drift_burst": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_sensor_step_shock_delay": [
+   0.27125,
+   0.2400337235280861,
+   0.3024662764719139
+  ],
+  "full_minus_no_watcher_hostile_variant": [
+   -0.00125,
+   -0.0037,
+   0.0012000000000000003
+  ],
+  "regret_no_watcher_minus_full_composite": 0.1805444656228243,
+  "full_minus_alt_generalist_composite": [
+   0.38062499999999994,
+   0.373062367677523,
+   0.3881876323224769
+  ],
+  "full_minus_alt_merged_memory_watcher_composite": [
+   -0.019375000000000007,
+   -0.02414322845040771,
+   -0.014606771549592303
+  ],
+  "full_minus_alt_single_memory_composite": [
+   0.09770833333333336,
+   0.0894953049900537,
+   0.10592136167661301
+  ],
+  "full_minus_alt_distributed_monitor_composite": [
+   0.006250000000000001,
+   0.002441676377486412,
+   0.01005832362251359
+  ],
+  "full_minus_alt_robust_no_watcher_composite": [
+   0.053750000000000006,
+   0.046593336846497586,
+   0.060906663153502426
+  ],
+  "full_minus_alt_resource_only_composite": [
+   0.4622916666666667,
+   0.4518422632103528,
+   0.4727410701229806
+  ],
+  "switchable_minus_fixed_survival_pulse_scarcity_noise": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "fixed_minus_switchable_upkeep_pulse_scarcity_noise": [
+   1.222652118293316,
+   1.1523643977651759,
+   1.2929398388214564
+  ],
+  "switchable_minus_fixed_survival_hostile_variant": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fixed_minus_switchable_upkeep_hostile_variant": [
+   1.0268058373283915,
+   0.769079608639543,
+   1.28453206601724
+  ],
+  "best_cells": [
+   [
+    "10110",
+    0.850625
+   ],
+   [
+    "10111",
+    0.7981250000000001
+   ],
+   [
+    "10011",
+    0.74625
+   ],
+   [
+    "11111",
+    0.7139583333333333
+   ],
+   [
+    "10010",
+    0.6875
+   ]
+  ],
+  "main_effect_skin": 0.13196614583333338,
+  "main_effect_memory": -0.054726562499999964,
+  "main_effect_spotlight": 0.07298177083333335,
+  "main_effect_brake": 0.2816015625,
+  "main_effect_watcher": 0.020898437500000033,
+  "interaction_memory_watcher": 0.026015624999999987
+ },
+ "primary": {
+  "P1_brake": {
+   "effect_ci99": [
+    0.38062499999999994,
+    0.37068554037617313,
+    0.39056445962382674
+   ],
+   "p_raw": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P2_skin": {
+   "effect_ci99": [
+    0.18333333333333332,
+    0.17085452526471087,
+    0.19581214140195577
+   ],
+   "p_raw": 1.1626070432787217e-180,
+   "p_bonferroni": 5.813035216393608e-180,
+   "confirmed": true
+  },
+  "P3_memory_harmful": {
+   "effect_ci99": [
+    -0.08416666666666668,
+    -0.09455152111127148,
+    -0.07378181222206188
+   ],
+   "p_raw": 6.876941831261889e-78,
+   "p_bonferroni": 3.4384709156309446e-77,
+   "confirmed": true
+  },
+  "P4_merged_noninferior": {
+   "effect_ci99": [
+    0.019375000000000007,
+    0.013108185465178454,
+    0.02564181453482156
+   ],
+   "p_raw": 2.9631683235977262e-31,
+   "p_bonferroni": 1.4815841617988632e-30,
+   "confirmed": true
+  },
+  "P5_switchable": {
+   "upkeep_saved_ci99": [
+    1.124728977810854,
+    0.9507444224130404,
+    1.2987135332086677
+   ],
+   "survival_diff_ci99": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "p_upkeep": 5.634265476427584e-54,
+   "p_survival_noninferior": 0.0,
+   "p_raw": 5.634265476427584e-54,
+   "p_bonferroni": 2.817132738213792e-53,
+   "confirmed": true
+  }
+ },
+ "secondary_bh": {
+  "loo_watcher_drift_burst": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_watcher_pulse_scarcity_noise": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_hostile_variant": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_drift_burst": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_pulse_scarcity_noise": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_spotlight_drift_burst": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_spotlight_pulse_scarcity_noise": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_memory_drift_burst": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_memory_pulse_scarcity_noise": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_skin_hostile_variant": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_skin_drift_burst": {
+   "p_raw": 0.31761325504469334,
+   "q_bh": 0.4352477939501353,
+   "fdr_05": false
+  },
+  "loo_watcher_hostile_variant": {
+   "p_raw": 0.3176132550446933,
+   "q_bh": 0.4352477939501353,
+   "fdr_05": false
+  },
+  "loo_spotlight_hostile_variant": {
+   "p_raw": 0.3176132550446933,
+   "q_bh": 0.4352477939501353,
+   "fdr_05": false
+  },
+  "loo_skin_pulse_scarcity_noise": {
+   "p_raw": 0.014214355917917842,
+   "q_bh": 0.021913798706790003,
+   "fdr_05": true
+  },
+  "loo_watcher_regime_noise_lying": {
+   "p_raw": 0.011324364551169112,
+   "q_bh": 0.018217456017098135,
+   "fdr_05": true
+  },
+  "loo_memory_regime_noise_lying": {
+   "p_raw": 0.0008842127710259602,
+   "q_bh": 0.0014870851149072968,
+   "fdr_05": true
+  },
+  "full_vs_distributed_monitor": {
+   "p_raw": 0.0006746200169783902,
+   "q_bh": 0.001188616220390497,
+   "fdr_05": true
+  },
+  "loo_watcher_ramp_bias_burst_delay": {
+   "p_raw": 2.8439476060204444e-05,
+   "q_bh": 5.2613030711378217e-05,
+   "fdr_05": true
+  },
+  "loo_memory_ramp_bias_burst_delay": {
+   "p_raw": 1.1074943022633823e-21,
+   "q_bh": 2.1566994307234286e-21,
+   "fdr_05": true
+  },
+  "loo_memory_hostile_variant": {
+   "p_raw": 9.47069250647079e-24,
+   "q_bh": 1.94675345966344e-23,
+   "fdr_05": true
+  },
+  "loo_spotlight_regime_noise_lying": {
+   "p_raw": 5.121433470048682e-31,
+   "q_bh": 1.1146649317164778e-30,
+   "fdr_05": true
+  },
+  "loo_spotlight_sensor_step_shock_delay": {
+   "p_raw": 9.35451606355811e-34,
+   "q_bh": 2.163231839697813e-33,
+   "fdr_05": true
+  },
+  "loo_spotlight_ramp_bias_burst_delay": {
+   "p_raw": 5.485420010291301e-38,
+   "q_bh": 1.3530702692051878e-37,
+   "fdr_05": true
+  },
+  "loo_skin_regime_noise_lying": {
+   "p_raw": 1.80545296726868e-41,
+   "q_bh": 4.771554270638654e-41,
+   "fdr_05": true
+  },
+  "loo_memory_sensor_step_shock_delay": {
+   "p_raw": 3.6833461780597954e-43,
+   "q_bh": 1.0483369891400956e-42,
+   "fdr_05": true
+  },
+  "full_vs_robust_no_watcher": {
+   "p_raw": 7.055990053425542e-44,
+   "q_bh": 2.175596933139542e-43,
+   "fdr_05": true
+  },
+  "loo_watcher": {
+   "p_raw": 7.055990053425542e-44,
+   "q_bh": 2.175596933139542e-43,
+   "fdr_05": true
+  },
+  "loo_watcher_sensor_step_shock_delay": {
+   "p_raw": 1.00323510667746e-55,
+   "q_bh": 3.711969894706602e-55,
+   "fdr_05": true
+  },
+  "loo_spotlight": {
+   "p_raw": 5.09421288917874e-82,
+   "q_bh": 2.0942875211068154e-81,
+   "fdr_05": true
+  },
+  "full_vs_single_memory": {
+   "p_raw": 1.9201271058798713e-92,
+   "q_bh": 8.880587864694404e-92,
+   "fdr_05": true
+  },
+  "loo_skin_sensor_step_shock_delay": {
+   "p_raw": 6.411513405485951e-96,
+   "q_bh": 3.388942800042574e-95,
+   "fdr_05": true
+  },
+  "loo_skin_ramp_bias_burst_delay": {
+   "p_raw": 3.253807102756816e-108,
+   "q_bh": 2.0065143800333696e-107,
+   "fdr_05": true
+  },
+  "loo_brake_sensor_step_shock_delay": {
+   "p_raw": 6.266358234005092e-136,
+   "q_bh": 4.637105093163768e-135,
+   "fdr_05": true
+  },
+  "loo_brake_ramp_bias_burst_delay": {
+   "p_raw": 8.02313320230316e-250,
+   "q_bh": 7.421398212130424e-249,
+   "fdr_05": true
+  },
+  "loo_brake_regime_noise_lying": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_resource_only": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_generalist": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  }
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "n": 800,
+ "horizon": 250,
+ "summary": {
+  "low": {
+   "no_audit": {
+    "survival": 1.0,
+    "mean_gap": 2.7416800000002026,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 19.185866143343954,
+    "net_X": 19.185866143343954
+   },
+   "periodic_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.26555500000001997,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 22.137796262515977,
+    "net_X": 18.53779626251598
+   },
+   "continuous_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.07171402920130683,
+    "stockouts": 0.0,
+    "audit_cost": 12.500000000000043,
+    "final_X": 19.978256279965425,
+    "net_X": 7.478256279965382
+   },
+   "slack_only": {
+    "survival": 1.0,
+    "mean_gap": 2.7416800000001107,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 28.823283258242835,
+    "net_X": 28.823283258242835
+   },
+   "audit_plus_slack": {
+    "survival": 1.0,
+    "mean_gap": 0.26555500000001986,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 30.921153993548224,
+    "net_X": 27.32115399354823
+   },
+   "excessive_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.04456000000000322,
+    "stockouts": 0.0,
+    "audit_cost": 19.599999999999994,
+    "final_X": 18.242590696550355,
+    "net_X": -1.3574093034496377
+   }
+  },
+  "high": {
+   "no_audit": {
+    "survival": 0.83875,
+    "mean_gap": 12.31129335000027,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 4.907552910614743,
+    "net_X": 4.907552910614743
+   },
+   "periodic_audit": {
+    "survival": 1.0,
+    "mean_gap": 1.2115270000000218,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 21.17739852650011,
+    "net_X": 17.577398526500108
+   },
+   "continuous_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.14927092443832124,
+    "stockouts": 0.0,
+    "audit_cost": 12.500000000000043,
+    "final_X": 19.90295031988761,
+    "net_X": 7.402950319887563
+   },
+   "slack_only": {
+    "survival": 1.0,
+    "mean_gap": 12.571551999999988,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 16.11923996582686,
+    "net_X": 16.11923996582686
+   },
+   "audit_plus_slack": {
+    "survival": 1.0,
+    "mean_gap": 1.2115270000000207,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 30.019850073733654,
+    "net_X": 26.419850073733656
+   },
+   "excessive_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.2016370000000038,
+    "stockouts": 0.0,
+    "audit_cost": 19.599999999999994,
+    "final_X": 18.089938533068594,
+    "net_X": -1.510061466931399
+   }
+  },
+  "shock": {
+   "no_audit": {
+    "survival": 0.325,
+    "mean_gap": 12.430398550000241,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 2.480656638266566,
+    "net_X": 2.480656638266566
+   },
+   "periodic_audit": {
+    "survival": 1.0,
+    "mean_gap": 1.2150130000000217,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 20.54704315907863,
+    "net_X": 16.947043159078632
+   },
+   "continuous_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.16577797002753666,
+    "stockouts": 0.0,
+    "audit_cost": 12.500000000000043,
+    "final_X": 19.28721705018175,
+    "net_X": 6.787217050181706
+   },
+   "slack_only": {
+    "survival": 1.0,
+    "mean_gap": 14.537612999999999,
+    "stockouts": 0.0,
+    "audit_cost": 0.0,
+    "final_X": 12.114858395418121,
+    "net_X": 12.114858395418121
+   },
+   "audit_plus_slack": {
+    "survival": 1.0,
+    "mean_gap": 1.2150130000000217,
+    "stockouts": 0.0,
+    "audit_cost": 3.600000000000001,
+    "final_X": 28.932406435014723,
+    "net_X": 25.332406435014722
+   },
+   "excessive_audit": {
+    "survival": 1.0,
+    "mean_gap": 0.20212300000000297,
+    "stockouts": 0.0,
+    "audit_cost": 19.599999999999994,
+    "final_X": 17.482526049955514,
+    "net_X": -2.1174739500444804
+   }
+  }
+ },
+ "primary": {
+  "P1_gap_no_audit_gt_periodic": {
+   "mean_diff": 11.099766350000248,
+   "ci95": [
+    10.999486330053175,
+    11.200046369947321
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P2_periodic_survival_gt_no_audit": {
+   "mean_diff": 0.16125,
+   "ci95": [
+    0.1357494933054832,
+    0.18675050669451682
+   ],
+   "p": 1.4693679385278594e-39,
+   "p_bonferroni": 7.346839692639297e-39,
+   "confirmed": true
+  },
+  "P3_slack_delays_not_reconciles": {
+   "survival_leg": {
+    "mean_diff": 0.16125,
+    "ci95": [
+     0.1357494933054832,
+     0.18675050669451682
+    ],
+    "p": 1.4693679385278594e-39
+   },
+   "gap_leg": {
+    "mean_diff": 11.360024999999968,
+    "ci95": [
+     11.23459250891942,
+     11.485457491080517
+    ],
+    "p": 0.0
+   },
+   "mean_diff": 0.16125,
+   "p": 1.4693679385278594e-39,
+   "p_bonferroni": 7.346839692639297e-39,
+   "confirmed": true
+  },
+  "P4_audit_plus_slack_shock": {
+   "vs_no_audit": {
+    "mean_diff": 0.675,
+    "ci95": [
+     0.6425229743280636,
+     0.7074770256719365
+    ],
+    "p": 2.778448436856347e-163
+   },
+   "diff_vs_periodic": 0.0,
+   "diff_vs_slack": 0.0,
+   "mean_diff": 0.675,
+   "p": 2.778448436856347e-163,
+   "p_bonferroni": 1.3892242184281734e-162,
+   "confirmed": true
+  },
+  "P5_excessive_audit_net_worse_low": {
+   "mean_diff": 19.895205565965615,
+   "ci95": [
+    19.888525611664313,
+    19.901885520266916
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  }
+ },
+ "secondary": {
+  "n": 45,
+  "bh_pass": 0,
+  "passed": []
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "n": 800,
+ "horizon": 250,
+ "summary": {
+  "low": {
+   "neither": {
+    "survival": 0.99875,
+    "final_H": 13.744625000000083,
+    "cost": 0.0,
+    "net_H": 13.744625000000083,
+    "yields": 12.4975,
+    "yield_first": 6.155,
+    "yield_second": 6.3425
+   },
+   "willpower": {
+    "survival": 1.0,
+    "final_H": 23.761374999999877,
+    "cost": 0.625125,
+    "net_H": 23.136249999999873,
+    "yields": 1.37625,
+    "yield_first": 0.66625,
+    "yield_second": 0.71
+   },
+   "upstream": {
+    "survival": 1.0,
+    "final_H": 20.743749999999956,
+    "cost": 1.5,
+    "net_H": 19.243749999999956,
+    "yields": 3.0625,
+    "yield_first": 1.51625,
+    "yield_second": 1.54625
+   },
+   "upstream_willpower": {
+    "survival": 1.0,
+    "final_H": 23.2389999999999,
+    "cost": 1.6531250000000002,
+    "net_H": 21.585874999999906,
+    "yields": 0.29,
+    "yield_first": 0.14,
+    "yield_second": 0.15
+   },
+   "upstream_decay": {
+    "survival": 1.0,
+    "final_H": 22.737249999999907,
+    "cost": 1.893,
+    "net_H": 20.84424999999991,
+    "yields": 0.8475,
+    "yield_first": 0.27625,
+    "yield_second": 0.57125
+   },
+   "upstream_maintained": {
+    "survival": 1.0,
+    "final_H": 21.239000000000164,
+    "cost": 3.653125000000001,
+    "net_H": 17.58587500000016,
+    "yields": 0.29,
+    "yield_first": 0.14,
+    "yield_second": 0.15
+   }
+  },
+  "high": {
+   "neither": {
+    "survival": 0.0,
+    "final_H": 0.0,
+    "cost": 0.0,
+    "net_H": 0.0,
+    "yields": 14.2625,
+    "yield_first": 14.2625,
+    "yield_second": 0.0
+   },
+   "willpower": {
+    "survival": 0.0275,
+    "final_H": 0.175625000000002,
+    "cost": 2.2032499999999997,
+    "net_H": -2.027624999999998,
+    "yields": 19.73375,
+    "yield_first": 15.74,
+    "yield_second": 3.99375
+   },
+   "upstream": {
+    "survival": 0.78125,
+    "final_H": 4.115749999999996,
+    "cost": 1.5,
+    "net_H": 2.615749999999996,
+    "yields": 20.61375,
+    "yield_first": 10.98375,
+    "yield_second": 9.63
+   },
+   "upstream_willpower": {
+    "survival": 1.0,
+    "final_H": 21.144249999999946,
+    "cost": 2.596937499999998,
+    "net_H": 18.547312499999947,
+    "yields": 2.6175,
+    "yield_first": 1.37,
+    "yield_second": 1.2475
+   },
+   "upstream_decay": {
+    "survival": 0.98,
+    "final_H": 13.34937500000005,
+    "cost": 4.213437499999993,
+    "net_H": 9.135937500000056,
+    "yields": 11.26625,
+    "yield_first": 2.61375,
+    "yield_second": 8.6525
+   },
+   "upstream_maintained": {
+    "survival": 1.0,
+    "final_H": 19.144250000000216,
+    "cost": 4.596937499999998,
+    "net_H": 14.547312500000217,
+    "yields": 2.6175,
+    "yield_first": 1.37,
+    "yield_second": 1.2475
+   }
+  },
+  "drift": {
+   "neither": {
+    "survival": 0.0,
+    "final_H": 0.0,
+    "cost": 0.0,
+    "net_H": 0.0,
+    "yields": 14.15375,
+    "yield_first": 14.15375,
+    "yield_second": 0.0
+   },
+   "willpower": {
+    "survival": 0.0,
+    "final_H": 0.0,
+    "cost": 1.9596250000000004,
+    "net_H": -1.9596250000000004,
+    "yields": 18.28625,
+    "yield_first": 17.19875,
+    "yield_second": 1.0875
+   },
+   "upstream": {
+    "survival": 0.35875,
+    "final_H": 1.319499999999999,
+    "cost": 1.5,
+    "net_H": -0.180500000000001,
+    "yields": 21.9325,
+    "yield_first": 12.2425,
+    "yield_second": 9.69
+   },
+   "upstream_willpower": {
+    "survival": 1.0,
+    "final_H": 20.586249999999954,
+    "cost": 2.8683124999999974,
+    "net_H": 17.717937499999955,
+    "yields": 3.2375,
+    "yield_first": 1.5025,
+    "yield_second": 1.735
+   },
+   "upstream_decay": {
+    "survival": 0.4275,
+    "final_H": 2.3906250000000333,
+    "cost": 4.750437499999991,
+    "net_H": -2.3598124999999577,
+    "yields": 22.8625,
+    "yield_first": 3.0675,
+    "yield_second": 19.795
+   },
+   "upstream_maintained": {
+    "survival": 1.0,
+    "final_H": 18.586250000000227,
+    "cost": 4.868312499999997,
+    "net_H": 13.717937500000227,
+    "yields": 3.2375,
+    "yield_first": 1.5025,
+    "yield_second": 1.735
+   }
+  }
+ },
+ "primary": {
+  "P1_upstream_beats_willpower_high": {
+   "mean_diff": 0.9725,
+   "ci95": [
+    0.961160501873001,
+    0.9838394981269991
+   ],
+   "p": 6.290184345309701e-235,
+   "p_bonferroni": 3.14509217265485e-234,
+   "confirmed": true
+  },
+  "P2_willpower_yield_rises": {
+   "mean_diff": -11.74625,
+   "ci95": [
+    -12.393535825502726,
+    -11.098964174497274
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P3_advantage_larger_high": {
+   "mean_diff": 0.9725,
+   "adv_high": 0.9725,
+   "adv_low": 0.0,
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P4_redesign_not_worth_low": {
+   "mean_diff": 1.5503749999999712,
+   "ci95": [
+    1.4786663116686654,
+    1.622083688331277
+   ],
+   "p": 7.353721619394984e-207,
+   "p_bonferroni": 3.676860809697492e-206,
+   "confirmed": true
+  },
+  "P5_maintained_beats_decay": {
+   "mean_diff": 0.5725,
+   "ci95": [
+    0.5381964957985248,
+    0.6068035042014752
+   ],
+   "p": 1.3435752215134178e-138,
+   "p_bonferroni": 6.717876107567089e-138,
+   "confirmed": true
+  }
+ },
+ "secondary": {
+  "n": 45,
+  "bh_pass": 2,
+  "passed": [
+   "high:upstream_willpower vs upstream_decay survival",
+   "drift:upstream_willpower vs upstream_decay survival"
+  ]
+ }
+}

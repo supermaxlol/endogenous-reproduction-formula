@@ -1,0 +1,139 @@
+{
+ "seed": 20270601,
+ "n_per_condition": 800,
+ "primary": {
+  "F1_source_switch": {
+   "slope": 6.028505944972758,
+   "control_slope": -0.021286021762491582,
+   "leg_p": [
+    0.0,
+    2.202334425841586e-26
+   ],
+   "p_raw": 2.202334425841586e-26,
+   "p_bonferroni": 1.101167212920793e-25,
+   "confirmed": true
+  },
+  "F2_priming": {
+   "mse_slow_holdout": 0.09081401455311505,
+   "mse_fast_holdout": 0.18048985161176445,
+   "control_slope_per_log_interval": 0.0024665683232515546,
+   "leg_p": [
+    4.16516565714827e-70,
+    0.0
+   ],
+   "p_raw": 4.16516565714827e-70,
+   "p_bonferroni": 2.0825828285741349e-69,
+   "confirmed": true
+  },
+  "F3_osmotic": {
+   "beta_selective": 3.223221432952309,
+   "beta_uptake": -0.0715135651713884,
+   "leg_p": [
+    2.2625954495349837e-129,
+    0.03138551660857043
+   ],
+   "p_raw": 0.03138551660857043,
+   "p_bonferroni": 0.15692758304285215,
+   "confirmed": false
+  },
+  "F4_delayed_feedback": {
+   "overshoot_above": 0.995,
+   "overshoot_below": 0.07733333333333334,
+   "diff": 0.9176666666666666,
+   "zero_delay_rate": 0.0,
+   "leg_p": [
+    0.0,
+    0.0
+   ],
+   "p_raw": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "F5_planted_drift": {
+   "correction_monitor": 0.9,
+   "correction_no_monitor": 0.095,
+   "first_order_diff": -0.0008048196172493175,
+   "leg_p": [
+    0.0,
+    4.843889157528166e-82
+   ],
+   "p_raw": 4.843889157528166e-82,
+   "p_bonferroni": 2.421944578764083e-81,
+   "confirmed": true
+  }
+ },
+ "forced_pass": 4,
+ "hand_mapped": {
+  "H1_on_osmotic": {
+   "slope": -0.034537690442021506,
+   "pass": false
+  },
+  "H2_on_source": {
+   "pass": false
+  },
+  "H3_on_priming": {
+   "pass": false
+  },
+  "H4_on_drift": {
+   "pass": false
+  },
+  "H5_on_delayed": {
+   "pass": false
+  }
+ },
+ "hand_mapped_pass": 0,
+ "programme_criterion": "withdraw if forced_pass <= hand_mapped_pass",
+ "criterion_triggered": false,
+ "secondary_bh": {
+  "F3_osmotic_leg2": {
+   "p_raw": 0.03138551660857043,
+   "q_bh": 0.03138551660857043,
+   "fdr_05": true
+  },
+  "F1_source_switch_leg2": {
+   "p_raw": 2.202334425841586e-26,
+   "q_bh": 2.4470382509350956e-26,
+   "fdr_05": true
+  },
+  "F2_priming_leg1": {
+   "p_raw": 4.16516565714827e-70,
+   "q_bh": 5.206457071435337e-70,
+   "fdr_05": true
+  },
+  "F5_planted_drift_leg2": {
+   "p_raw": 4.843889157528166e-82,
+   "q_bh": 6.919841653611666e-82,
+   "fdr_05": true
+  },
+  "F3_osmotic_leg1": {
+   "p_raw": 2.2625954495349837e-129,
+   "q_bh": 3.770992415891639e-129,
+   "fdr_05": true
+  },
+  "F5_planted_drift_leg1": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "F4_delayed_feedback_leg2": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "F4_delayed_feedback_leg1": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "F2_priming_leg2": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "F1_source_switch_leg1": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  }
+ }
+}

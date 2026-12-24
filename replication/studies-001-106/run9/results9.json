@@ -1,0 +1,3192 @@
+{
+ "seed": 20270501,
+ "n": 800,
+ "horizon": 250,
+ "cells": {
+  "switchable:00000": {
+   "demand_shock": {
+    "survival": 0.5275,
+    "regret": 0.7399739891385388,
+    "upkeep": 0.0,
+    "final_reserve": 35.09615060187102
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.76375,
+    "regret": 0.5205417645788215,
+    "upkeep": 0.0,
+    "final_reserve": 24.11336814410267
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.3641675147720371,
+    "upkeep": 0.0,
+    "final_reserve": 37.35913151595355
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.2282314915268877,
+    "upkeep": 0.0,
+    "final_reserve": 31.113693576755182
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.148309205882325,
+    "upkeep": 0.0,
+    "final_reserve": 27.92224885973935
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2966298845558106,
+    "upkeep": 0.0,
+    "final_reserve": 20.592988037956808
+   }
+  },
+  "switchable:00001": {
+   "demand_shock": {
+    "survival": 0.64375,
+    "regret": 0.4821987483564436,
+    "upkeep": 5.068552464011756,
+    "final_reserve": 29.523618553495236
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.76375,
+    "regret": 0.5205417645788215,
+    "upkeep": 3.5764347729809653,
+    "final_reserve": 18.740853022137625
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.40205854584212125,
+    "upkeep": 6.239468750000022,
+    "final_reserve": 29.98818803125411
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.223573778145099,
+    "upkeep": 0.19194418696818857,
+    "final_reserve": 24.677147377136215
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.148309205882325,
+    "upkeep": 0.18238766044375435,
+    "final_reserve": 24.479398155457226
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2902281807559417,
+    "upkeep": 0.1806317558579054,
+    "final_reserve": 15.157761309529668
+   }
+  },
+  "switchable:00010": {
+   "demand_shock": {
+    "survival": 0.62875,
+    "regret": 0.4297506880180009,
+    "upkeep": 5.259636943901734,
+    "final_reserve": 29.601338354833388
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9475,
+    "regret": 0.29753316194754775,
+    "upkeep": 3.4403442788860095,
+    "final_reserve": 20.37836392791684
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.14979655340606557,
+    "upkeep": 6.250000000000021,
+    "final_reserve": 30.781885770606586
+   },
+   "delayed_policy": {
+    "survival": 0.30375,
+    "regret": 1.2276430429204732,
+    "upkeep": 3.4068638414347583,
+    "final_reserve": 27.363515574674974
+   },
+   "misreporting": {
+    "survival": 0.00875,
+    "regret": 1.704984001379178,
+    "upkeep": 1.2496659542854351,
+    "final_reserve": 24.852261757857587
+   },
+   "regime_switch_hostile": {
+    "survival": 0.005,
+    "regret": 1.677947303410946,
+    "upkeep": 1.3831606014708648,
+    "final_reserve": 16.617233094233118
+   }
+  },
+  "switchable:00011": {
+   "demand_shock": {
+    "survival": 0.86,
+    "regret": 0.24729847328121957,
+    "upkeep": 11.377115972070975,
+    "final_reserve": 23.332086870499452
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9475,
+    "regret": 0.29753316194754775,
+    "upkeep": 6.880688557772019,
+    "final_reserve": 15.76297544351489
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.34237324266891406,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 22.930083616659648
+   },
+   "delayed_policy": {
+    "survival": 0.2725,
+    "regret": 1.2566273102775392,
+    "upkeep": 6.535138983579463,
+    "final_reserve": 19.833211254711383
+   },
+   "misreporting": {
+    "survival": 0.085,
+    "regret": 1.6409640822796905,
+    "upkeep": 3.1929281121787287,
+    "final_reserve": 19.45920825204228
+   },
+   "regime_switch_hostile": {
+    "survival": 0.01625,
+    "regret": 1.6657857159525713,
+    "upkeep": 2.792637540080459,
+    "final_reserve": 9.55650040177012
+   }
+  },
+  "switchable:00100": {
+   "demand_shock": {
+    "survival": 0.58125,
+    "regret": 0.46184528017256127,
+    "upkeep": 5.085515218024005,
+    "final_reserve": 29.19712619884799
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97625,
+    "regret": 0.23746288670064003,
+    "upkeep": 3.1669850079969306,
+    "final_reserve": 20.97270126927546
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.10137726165255952,
+    "upkeep": 6.250000000000021,
+    "final_reserve": 30.933196057336296
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0134037083626266,
+    "upkeep": 0.2035223836965348,
+    "final_reserve": 24.701523779154233
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9303833614140355,
+    "upkeep": 0.1976509748987386,
+    "final_reserve": 21.718498966163796
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.058640191090544,
+    "upkeep": 0.19258096740327627,
+    "final_reserve": 14.478256257489283
+   }
+  },
+  "switchable:00101": {
+   "demand_shock": {
+    "survival": 0.92875,
+    "regret": 0.17870323788658513,
+    "upkeep": 11.791508697165195,
+    "final_reserve": 23.833784928618634
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97625,
+    "regret": 0.23746288670064003,
+    "upkeep": 6.333970015993861,
+    "final_reserve": 16.711311328577885
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.1390899835106032,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.565343801529377
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0058290727553265,
+    "upkeep": 0.40687315809706837,
+    "final_reserve": 18.399883368289288
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9303833614140355,
+    "upkeep": 0.3953019497974772,
+    "final_reserve": 18.1026009752752
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.0547875850153456,
+    "upkeep": 0.38481606106034005,
+    "final_reserve": 8.981105104761989
+   }
+  },
+  "switchable:00110": {
+   "demand_shock": {
+    "survival": 0.6525,
+    "regret": 0.3756402568732841,
+    "upkeep": 10.774164795443701,
+    "final_reserve": 22.86758368099556
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.995,
+    "regret": 0.20084754558030166,
+    "upkeep": 5.969760204472632,
+    "final_reserve": 17.361872862009974
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09741282931068385,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.69558490840413
+   },
+   "delayed_policy": {
+    "survival": 0.51125,
+    "regret": 0.896384130200423,
+    "upkeep": 8.507271020390498,
+    "final_reserve": 21.23465340090174
+   },
+   "misreporting": {
+    "survival": 0.04875,
+    "regret": 1.4634370937969001,
+    "upkeep": 3.6700727126834893,
+    "final_reserve": 17.99837897104003
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00875,
+    "regret": 1.464214777770535,
+    "upkeep": 3.1270122406232654,
+    "final_reserve": 9.89838353970753
+   }
+  },
+  "switchable:00111": {
+   "demand_shock": {
+    "survival": 0.91875,
+    "regret": 0.18364322438869823,
+    "upkeep": 17.602968350251057,
+    "final_reserve": 16.725598504507392
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.995,
+    "regret": 0.20084754558030166,
+    "upkeep": 8.954640306708946,
+    "final_reserve": 13.36034580267371
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.2898823936742666,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.844117519768005
+   },
+   "delayed_policy": {
+    "survival": 0.4625,
+    "regret": 0.9274515966974011,
+    "upkeep": 12.460436280743094,
+    "final_reserve": 13.710774004740756
+   },
+   "misreporting": {
+    "survival": 0.2125,
+    "regret": 1.3291268209488547,
+    "upkeep": 7.28259466226157,
+    "final_reserve": 13.307600563658152
+   },
+   "regime_switch_hostile": {
+    "survival": 0.02625,
+    "regret": 1.4305774017537285,
+    "upkeep": 4.851543251885881,
+    "final_reserve": 3.0020356203379204
+   }
+  },
+  "switchable:01000": {
+   "demand_shock": {
+    "survival": 0.51,
+    "regret": 0.7638737200833876,
+    "upkeep": 4.621109347915815,
+    "final_reserve": 27.915967510536838
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.75375,
+    "regret": 0.5314298487274871,
+    "upkeep": 3.5715958981202904,
+    "final_reserve": 18.67710114734102
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.41648385975960095,
+    "upkeep": 6.243062500000021,
+    "final_reserve": 29.945480129450196
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.2595641674541285,
+    "upkeep": 0.1904504505328287,
+    "final_reserve": 23.792782841949773
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.141740961045331,
+    "upkeep": 0.18089946630549478,
+    "final_reserve": 20.772482611363138
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2959923048866955,
+    "upkeep": 0.17904035026313445,
+    "final_reserve": 13.494764452176277
+   }
+  },
+  "switchable:01001": {
+   "demand_shock": {
+    "survival": 0.64875,
+    "regret": 0.4791403750001114,
+    "upkeep": 10.138298491440374,
+    "final_reserve": 22.397694792995345
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.75375,
+    "regret": 0.5314298487274871,
+    "upkeep": 7.143191796240581,
+    "final_reserve": 13.282081685259973
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.37477549538022376,
+    "upkeep": 12.478937500000043,
+    "final_reserve": 22.82359550811204
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.262540721209615,
+    "upkeep": 0.3811742092245737,
+    "final_reserve": 17.39119736231619
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.141740961045331,
+    "upkeep": 0.36179893261098955,
+    "final_reserve": 17.331823592479726
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2961124610682635,
+    "upkeep": 0.35831508259009104,
+    "final_reserve": 8.01198762749658
+   }
+  },
+  "switchable:01010": {
+   "demand_shock": {
+    "survival": 0.61375,
+    "regret": 0.44870942600376085,
+    "upkeep": 10.20154095011069,
+    "final_reserve": 22.412828200114074
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.95125,
+    "regret": 0.29289200305665475,
+    "upkeep": 6.850150967087891,
+    "final_reserve": 15.820430469710123
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.12468573922057352,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.61035706493572
+   },
+   "delayed_policy": {
+    "survival": 0.22,
+    "regret": 1.3405955555303462,
+    "upkeep": 6.076603383308025,
+    "final_reserve": 19.74459275549538
+   },
+   "misreporting": {
+    "survival": 0.0025,
+    "regret": 1.77278989200453,
+    "upkeep": 2.1843759370600657,
+    "final_reserve": 17.88264292906745
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00375,
+    "regret": 1.7671579096875771,
+    "upkeep": 2.5537447373006934,
+    "final_reserve": 9.482585834055245
+   }
+  },
+  "switchable:01011": {
+   "demand_shock": {
+    "survival": 0.90125,
+    "regret": 0.2093193442220292,
+    "upkeep": 17.45430527750902,
+    "final_reserve": 16.512315652569768
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.95125,
+    "regret": 0.29289200305665475,
+    "upkeep": 10.275226450631836,
+    "final_reserve": 11.224892761020497
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.16321674348816537,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.239947676599595
+   },
+   "delayed_policy": {
+    "survival": 0.24125,
+    "regret": 1.3275294160981008,
+    "upkeep": 9.380580251019442,
+    "final_reserve": 12.738556964215222
+   },
+   "misreporting": {
+    "survival": 0.05375,
+    "regret": 1.7331457663965102,
+    "upkeep": 4.129596759194607,
+    "final_reserve": 12.333791041642234
+   },
+   "regime_switch_hostile": {
+    "survival": 0.01375,
+    "regret": 1.7360432703307729,
+    "upkeep": 3.980739126667156,
+    "final_reserve": 2.469974362716513
+   }
+  },
+  "switchable:01100": {
+   "demand_shock": {
+    "survival": 0.57125,
+    "regret": 0.48466210939498977,
+    "upkeep": 9.928616462140893,
+    "final_reserve": 22.02571042994289
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97375,
+    "regret": 0.24434224848183916,
+    "upkeep": 6.388945185483049,
+    "final_reserve": 16.618310054577094
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.15372699542058954,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.51960313931067
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.038983290357678,
+    "upkeep": 0.4018010090708157,
+    "final_reserve": 17.365328708768217
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.977252298680452,
+    "upkeep": 0.3934001299461844,
+    "final_reserve": 14.531321253989292
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.0779080026975665,
+    "upkeep": 0.38240863215054616,
+    "final_reserve": 7.251796905225051
+   }
+  },
+  "switchable:01101": {
+   "demand_shock": {
+    "survival": 0.925,
+    "regret": 0.17548459875724012,
+    "upkeep": 17.64519521530047,
+    "final_reserve": 16.800626091590626
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97375,
+    "regret": 0.24434224848183916,
+    "upkeep": 9.583417778224574,
+    "final_reserve": 12.323013511212576
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.11186903349087415,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.400409270341143
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0375567847961484,
+    "upkeep": 0.6027335371811854,
+    "final_reserve": 11.123293015090036
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.977252298680452,
+    "upkeep": 0.5901001949192766,
+    "final_reserve": 10.800975651666379
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.082670316418508,
+    "upkeep": 0.5739859642373432,
+    "final_reserve": 1.732110581050767
+   }
+  },
+  "switchable:01110": {
+   "demand_shock": {
+    "survival": 0.63125,
+    "regret": 0.39369436885028053,
+    "upkeep": 15.66907378176922,
+    "final_reserve": 15.762823495763527
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9975,
+    "regret": 0.19727931899589593,
+    "upkeep": 8.895939959509086,
+    "final_reserve": 13.45053495054333
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.07235108474948737,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.523902860157985
+   },
+   "delayed_policy": {
+    "survival": 0.39,
+    "regret": 1.0312679910011875,
+    "upkeep": 11.518810317872148,
+    "final_reserve": 13.508038708028012
+   },
+   "misreporting": {
+    "survival": 0.0225,
+    "regret": 1.5406790016213177,
+    "upkeep": 4.747203111230107,
+    "final_reserve": 10.944394930768151
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00875,
+    "regret": 1.5208884906049314,
+    "upkeep": 4.324069584376715,
+    "final_reserve": 2.8008674022258746
+   }
+  },
+  "switchable:01111": {
+   "demand_shock": {
+    "survival": 0.93625,
+    "regret": 0.14794317629756826,
+    "upkeep": 23.595639338253157,
+    "final_reserve": 9.862417453285264
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9975,
+    "regret": 0.19727931899589593,
+    "upkeep": 11.861253279345446,
+    "final_reserve": 9.474340159599556
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.1107749641178135,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.153828237131833
+   },
+   "delayed_policy": {
+    "survival": 0.4175,
+    "regret": 1.0104110893336753,
+    "upkeep": 15.71941835161896,
+    "final_reserve": 6.50651820031049
+   },
+   "misreporting": {
+    "survival": 0.1525,
+    "regret": 1.4427406460670573,
+    "upkeep": 8.512104491107282,
+    "final_reserve": 6.089207118064439
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00125,
+    "regret": 1.480585100433521,
+    "upkeep": 6.0963123351557735,
+    "final_reserve": -4.136395993735569
+   }
+  },
+  "switchable:10000": {
+   "demand_shock": {
+    "survival": 0.945,
+    "regret": 0.7101997126837695,
+    "upkeep": 5.959560880791233,
+    "final_reserve": 29.079917072231414
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9925,
+    "regret": 0.3561504747817723,
+    "upkeep": 3.8978196606907636,
+    "final_reserve": 19.943562021391436
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.3922553859410985,
+    "upkeep": 6.243062500000021,
+    "final_reserve": 30.021188539946824
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9620594912268303,
+    "upkeep": 0.19888756822668913,
+    "final_reserve": 24.25932116270694
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9415222031793196,
+    "upkeep": 0.19162333826891753,
+    "final_reserve": 21.25989385936788
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.9873226354130553,
+    "upkeep": 0.19221639801844542,
+    "final_reserve": 14.062381385428461
+   }
+  },
+  "switchable:10001": {
+   "demand_shock": {
+    "survival": 0.92,
+    "regret": 0.3676896666614335,
+    "upkeep": 11.901628087956865,
+    "final_reserve": 23.1165574930123
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9925,
+    "regret": 0.3561504747817723,
+    "upkeep": 7.795639321381527,
+    "final_reserve": 15.010696185514957
+   },
+   "regulatory_drift": {
+    "survival": 0.9975,
+    "regret": 0.36478106848351805,
+    "upkeep": 12.493937500000042,
+    "final_reserve": 22.85871144985158
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9682816279504176,
+    "upkeep": 0.398060626892919,
+    "final_reserve": 17.801287542546238
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9415222031793196,
+    "upkeep": 0.38324667653783506,
+    "final_reserve": 17.68651762641348
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.9793575033740067,
+    "upkeep": 0.384205112434783,
+    "final_reserve": 8.64825027281275
+   }
+  },
+  "switchable:10010": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.4148476335750557,
+    "upkeep": 12.103310607883609,
+    "final_reserve": 23.100290537194486
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.18591773081264953,
+    "upkeep": 6.481746713816565,
+    "final_reserve": 16.93726037739408
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.07988151721805188,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.750370258693607
+   },
+   "delayed_policy": {
+    "survival": 0.84875,
+    "regret": 0.7520425450974648,
+    "upkeep": 11.107400708150713,
+    "final_reserve": 21.9006494796571
+   },
+   "misreporting": {
+    "survival": 0.18875,
+    "regret": 1.4840915134590127,
+    "upkeep": 4.957694117658295,
+    "final_reserve": 18.680637729924005
+   },
+   "regime_switch_hostile": {
+    "survival": 0.2425,
+    "regret": 1.2012018319813937,
+    "upkeep": 7.0569855388143825,
+    "final_reserve": 11.111348512143072
+   }
+  },
+  "switchable:10011": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.14642875122307356,
+    "upkeep": 18.15488214557636,
+    "final_reserve": 16.887528006851532
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.18591773081264953,
+    "upkeep": 9.722620070724847,
+    "final_reserve": 12.6963870204858
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.14491675413258676,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.297135143335783
+   },
+   "delayed_policy": {
+    "survival": 0.87,
+    "regret": 0.7201662888029248,
+    "upkeep": 16.696329610143998,
+    "final_reserve": 14.88908702103753
+   },
+   "misreporting": {
+    "survival": 0.43,
+    "regret": 1.2579195085108315,
+    "upkeep": 9.625321421306712,
+    "final_reserve": 13.932211637073788
+   },
+   "regime_switch_hostile": {
+    "survival": 0.39,
+    "regret": 1.060750588858602,
+    "upkeep": 11.640635179110918,
+    "final_reserve": 4.6542686806152505
+   }
+  },
+  "switchable:10100": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.4523213777606371,
+    "upkeep": 12.041042686830105,
+    "final_reserve": 23.045453007668048
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.12515348513735333,
+    "upkeep": 5.612175675842598,
+    "final_reserve": 17.996719683103347
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.12948586904755216,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.595356659226418
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7006686979479197,
+    "upkeep": 0.4295164542042434,
+    "final_reserve": 17.722179675932566
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.706828399692366,
+    "upkeep": 0.41826909289141556,
+    "final_reserve": 14.898100224266315
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.733507766639601,
+    "upkeep": 0.4117921243620414,
+    "final_reserve": 7.867004989882163
+   }
+  },
+  "switchable:10101": {
+   "demand_shock": {
+    "survival": 0.995,
+    "regret": 0.10719900108478266,
+    "upkeep": 18.035503311126945,
+    "final_reserve": 17.100586970406944
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.12515348513735333,
+    "upkeep": 8.418263513763895,
+    "final_reserve": 14.190631845182052
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.10190486321553827,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.431547302451573
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7070149092535574,
+    "upkeep": 0.6444300131309468,
+    "final_reserve": 11.503008260053848
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.706828399692366,
+    "upkeep": 0.6274036393371233,
+    "final_reserve": 11.276574212686977
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7460219257900156,
+    "upkeep": 0.6194662447017236,
+    "final_reserve": 2.372671682770064
+   }
+  },
+  "switchable:10110": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.3593400532182919,
+    "upkeep": 18.038211795316073,
+    "final_reserve": 16.338850538376725
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09955657674111679,
+    "upkeep": 7.75787581929785,
+    "final_reserve": 14.931009878386337
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.027644329577914545,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.66361147006916
+   },
+   "delayed_policy": {
+    "survival": 0.97875,
+    "regret": 0.3637931728366412,
+    "upkeep": 18.071004679547396,
+    "final_reserve": 16.03761109811347
+   },
+   "misreporting": {
+    "survival": 0.58375,
+    "regret": 1.1150838875407145,
+    "upkeep": 12.321178066558476,
+    "final_reserve": 13.222391753149891
+   },
+   "regime_switch_hostile": {
+    "survival": 0.53125,
+    "regret": 0.8942202581969849,
+    "upkeep": 14.016167491408732,
+    "final_reserve": 4.965103817696838
+   }
+  },
+  "switchable:10111": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.09104040799647187,
+    "upkeep": 24.05169560392794,
+    "final_reserve": 10.163803121083145
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09955657674111679,
+    "upkeep": 10.343834425730465,
+    "final_reserve": 11.345051271953718
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.0925724415931837,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.210711120021301
+   },
+   "delayed_policy": {
+    "survival": 0.98125,
+    "regret": 0.3287871908652768,
+    "upkeep": 24.091123618564048,
+    "final_reserve": 9.043465455244618
+   },
+   "misreporting": {
+    "survival": 0.74625,
+    "regret": 0.7246406934069586,
+    "upkeep": 18.70382704780169,
+    "final_reserve": 8.757522268653856
+   },
+   "regime_switch_hostile": {
+    "survival": 0.12,
+    "regret": 0.6919870809838733,
+    "upkeep": 18.80430222369932,
+    "final_reserve": -1.2417228939663634
+   }
+  },
+  "switchable:11000": {
+   "demand_shock": {
+    "survival": 0.945,
+    "regret": 0.722012551336584,
+    "upkeep": 11.904877726850545,
+    "final_reserve": 21.94429921013872
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99125,
+    "regret": 0.35897342231270996,
+    "upkeep": 7.810620402702568,
+    "final_reserve": 14.984392302502847
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.43149050460288435,
+    "upkeep": 12.486125000000042,
+    "final_reserve": 22.648463982070417
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.957768883444869,
+    "upkeep": 0.3955442765209309,
+    "final_reserve": 16.964600725868944
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9514298411631987,
+    "upkeep": 0.38210089117799856,
+    "final_reserve": 13.921683372240208
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.986763600460573,
+    "upkeep": 0.38211853562329395,
+    "final_reserve": 6.9109358949572925
+   }
+  },
+  "switchable:11001": {
+   "demand_shock": {
+    "survival": 0.9225,
+    "regret": 0.36640364384558566,
+    "upkeep": 17.869567679492764,
+    "final_reserve": 16.023499517170944
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99125,
+    "regret": 0.35897342231270996,
+    "upkeep": 11.715930604053854,
+    "final_reserve": 10.043077473052344
+   },
+   "regulatory_drift": {
+    "survival": 0.99875,
+    "regret": 0.3598088478537298,
+    "upkeep": 18.741749999999914,
+    "final_reserve": 15.624208587951331
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9487407236298635,
+    "upkeep": 0.5930256602742412,
+    "final_reserve": 10.678595426865497
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9514298411631987,
+    "upkeep": 0.5731513367669979,
+    "final_reserve": 10.45185266972988
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.9824283610916114,
+    "upkeep": 0.5731695307342213,
+    "final_reserve": 1.469830019079876
+   }
+  },
+  "switchable:11010": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.4287697846795168,
+    "upkeep": 18.15204636673479,
+    "final_reserve": 16.008048056141654
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.184713210119025,
+    "upkeep": 9.69306490336253,
+    "final_reserve": 12.729706315015697
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.11711686065425099,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.38400981045559
+   },
+   "delayed_policy": {
+    "survival": 0.7925,
+    "regret": 0.8352006906590995,
+    "upkeep": 16.124928139365036,
+    "final_reserve": 14.42702145977951
+   },
+   "misreporting": {
+    "survival": 0.1525,
+    "regret": 1.5179618718033039,
+    "upkeep": 7.04980096177011,
+    "final_reserve": 11.688158544752731
+   },
+   "regime_switch_hostile": {
+    "survival": 0.21,
+    "regret": 1.242869158231664,
+    "upkeep": 9.882163029216139,
+    "final_reserve": 3.9468015059539994
+   }
+  },
+  "switchable:11011": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.13373004067472724,
+    "upkeep": 24.20310223097222,
+    "final_reserve": 9.878991391919312
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.184713210119025,
+    "upkeep": 12.924086537816706,
+    "final_reserve": 8.498684680561503
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09657116146030997,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.198215120436533
+   },
+   "delayed_policy": {
+    "survival": 0.83875,
+    "regret": 0.7580725436611196,
+    "upkeep": 21.87079352474406,
+    "final_reserve": 7.657928804216904
+   },
+   "misreporting": {
+    "survival": 0.405,
+    "regret": 1.3056081697680924,
+    "upkeep": 12.460700468565882,
+    "final_reserve": 6.882616835984777
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0025,
+    "regret": 1.109794530041455,
+    "upkeep": 13.770985522846605,
+    "final_reserve": -2.4766721917351116
+   }
+  },
+  "switchable:11100": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.46397530062258463,
+    "upkeep": 18.06360342574603,
+    "final_reserve": 15.986473759808321
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.12755727252897134,
+    "upkeep": 8.470915782405704,
+    "final_reserve": 14.130467740941436
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.16873825735863626,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.22269294575437
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7346096525182055,
+    "upkeep": 0.6426642845652337,
+    "final_reserve": 10.322880636727191
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.7211997793573515,
+    "upkeep": 0.6239068850823319,
+    "final_reserve": 7.7167841609083965
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7559864611553393,
+    "upkeep": 0.6147810797005512,
+    "final_reserve": 0.6727973289596985
+   }
+  },
+  "switchable:11101": {
+   "demand_shock": {
+    "survival": 0.995,
+    "regret": 0.1054097673255475,
+    "upkeep": 24.04969558023967,
+    "final_reserve": 10.08319998692123
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.12755727252897134,
+    "upkeep": 11.29455437654094,
+    "final_reserve": 10.3068291468062
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09695131608897846,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.197027137221943
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.730290672280248,
+    "upkeep": 0.8551900609991843,
+    "final_reserve": 4.265561384365802
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.7211997793573515,
+    "upkeep": 0.8318758467764426,
+    "final_reserve": 4.089891163294824
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7577090626342082,
+    "upkeep": 0.8197303924552406,
+    "final_reserve": -4.829438135397927
+   }
+  },
+  "switchable:11110": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.37321343236537713,
+    "upkeep": 24.0496162676704,
+    "final_reserve": 9.284091756187847
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09871636881942568,
+    "upkeep": 10.317609407674928,
+    "final_reserve": 11.373901939764545
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.06490693391650007,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.297165831510938
+   },
+   "delayed_policy": {
+    "survival": 0.9675,
+    "regret": 0.4538658187239022,
+    "upkeep": 23.960612663631863,
+    "final_reserve": 8.621070531816711
+   },
+   "misreporting": {
+    "survival": 0.525,
+    "regret": 1.1681431966317941,
+    "upkeep": 15.544929165743474,
+    "final_reserve": 6.130094738123196
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0025,
+    "regret": 0.9371256426393431,
+    "upkeep": 16.55841940316908,
+    "final_reserve": -2.2289450276386997
+   }
+  },
+  "switchable:11111": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.07831202934339677,
+    "upkeep": 30.062318068740854,
+    "final_reserve": 3.1929568395609533
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09871636881942568,
+    "upkeep": 12.897011759593658,
+    "final_reserve": 7.794499587845719
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.04425410982329333,
+    "upkeep": 31.25,
+    "final_reserve": 2.11170590680215
+   },
+   "delayed_policy": {
+    "survival": 0.975,
+    "regret": 0.3662299371094199,
+    "upkeep": 29.985686222196115,
+    "final_reserve": 1.8095724228776826
+   },
+   "misreporting": {
+    "survival": 0.715,
+    "regret": 0.7958457296854634,
+    "upkeep": 22.721356011957287,
+    "final_reserve": 1.67222522781683
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.7598408640940771,
+    "upkeep": 14.584178940951965,
+    "final_reserve": -8.153009696675271
+   }
+  },
+  "fixed:00000": {
+   "demand_shock": {
+    "survival": 0.5275,
+    "regret": 0.7399739891385388,
+    "upkeep": 0.0,
+    "final_reserve": 35.09615060187102
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.76375,
+    "regret": 0.5205417645788215,
+    "upkeep": 0.0,
+    "final_reserve": 24.11336814410267
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.3641675147720371,
+    "upkeep": 0.0,
+    "final_reserve": 37.35913151595355
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.2282314915268877,
+    "upkeep": 0.0,
+    "final_reserve": 31.113693576755182
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.148309205882325,
+    "upkeep": 0.0,
+    "final_reserve": 27.92224885973935
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2966298845558106,
+    "upkeep": 0.0,
+    "final_reserve": 20.592988037956808
+   }
+  },
+  "fixed:00001": {
+   "demand_shock": {
+    "survival": 0.64375,
+    "regret": 0.48207750727492993,
+    "upkeep": 5.222656250000013,
+    "final_reserve": 29.377753676098845
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.76375,
+    "regret": 0.5205417645788215,
+    "upkeep": 5.450718750000017,
+    "final_reserve": 16.86336814410268
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.40205854584212125,
+    "upkeep": 6.239468750000022,
+    "final_reserve": 29.98818803125411
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.228806058582704,
+    "upkeep": 0.2358125,
+    "final_reserve": 24.61321360954439
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.148309205882325,
+    "upkeep": 0.2334375,
+    "final_reserve": 24.420470387305077
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.289887327207991,
+    "upkeep": 0.23068750000000002,
+    "final_reserve": 15.099399030363589
+   }
+  },
+  "fixed:00010": {
+   "demand_shock": {
+    "survival": 0.63125,
+    "regret": 0.4249327392744748,
+    "upkeep": 5.4613750000000145,
+    "final_reserve": 29.42722902071606
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.96875,
+    "regret": 0.25912246491835345,
+    "upkeep": 6.146781250000021,
+    "final_reserve": 17.888956895775962
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.14979655340606557,
+    "upkeep": 6.250000000000021,
+    "final_reserve": 30.781885770606586
+   },
+   "delayed_policy": {
+    "survival": 0.335,
+    "regret": 1.0298407569806165,
+    "upkeep": 3.8520625000000064,
+    "final_reserve": 27.56263294373342
+   },
+   "misreporting": {
+    "survival": 0.025,
+    "regret": 1.293350719265769,
+    "upkeep": 2.2999374999999977,
+    "final_reserve": 24.452944373405135
+   },
+   "regime_switch_hostile": {
+    "survival": 0.005,
+    "regret": 1.465163333594616,
+    "upkeep": 1.5982499999999984,
+    "final_reserve": 16.707925851905177
+   }
+  },
+  "fixed:00011": {
+   "demand_shock": {
+    "survival": 0.86125,
+    "regret": 0.24277736466389568,
+    "upkeep": 11.765812500000038,
+    "final_reserve": 22.966566926647737
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.96875,
+    "regret": 0.25912246491835345,
+    "upkeep": 12.293562500000043,
+    "final_reserve": 10.638956895775719
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.34237324266891406,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 22.930083616659648
+   },
+   "delayed_policy": {
+    "survival": 0.30625,
+    "regret": 1.0636621610525545,
+    "upkeep": 7.482062500000012,
+    "final_reserve": 19.899783665535004
+   },
+   "misreporting": {
+    "survival": 0.20125,
+    "regret": 1.1930148663873374,
+    "upkeep": 6.187812500000007,
+    "final_reserve": 19.704071281525778
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0175,
+    "regret": 1.4437796609163729,
+    "upkeep": 3.2374374999999973,
+    "final_reserve": 9.567170541417795
+   }
+  },
+  "fixed:00100": {
+   "demand_shock": {
+    "survival": 0.58125,
+    "regret": 0.459792044534081,
+    "upkeep": 5.303906250000012,
+    "final_reserve": 28.983528120206355
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9875,
+    "regret": 0.2142589280176625,
+    "upkeep": 6.202562500000022,
+    "final_reserve": 18.0702692494224
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.10137726165255952,
+    "upkeep": 6.250000000000021,
+    "final_reserve": 30.933196057336296
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0218241093676195,
+    "upkeep": 0.25190625,
+    "final_reserve": 24.565258133212083
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.916956569241209,
+    "upkeep": 0.2619375,
+    "final_reserve": 21.83185821675069
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.0805288992024953,
+    "upkeep": 0.24984375,
+    "final_reserve": 14.331142530156042
+   }
+  },
+  "fixed:00101": {
+   "demand_shock": {
+    "survival": 0.92875,
+    "regret": 0.17711685920354128,
+    "upkeep": 12.22831250000004,
+    "final_reserve": 23.40165890154248
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.9875,
+    "regret": 0.2142589280176625,
+    "upkeep": 12.405125000000044,
+    "final_reserve": 10.820269249422148
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.1390899835106032,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.565343801529377
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0174717460454534,
+    "upkeep": 0.5035625,
+    "final_reserve": 18.24795678399243
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.916956569241209,
+    "upkeep": 0.523875,
+    "final_reserve": 17.967570430328003
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.066188708290341,
+    "upkeep": 0.49924999999999997,
+    "final_reserve": 8.793882287685484
+   }
+  },
+  "fixed:00110": {
+   "demand_shock": {
+    "survival": 0.65125,
+    "regret": 0.37721842071759054,
+    "upkeep": 11.21312500000003,
+    "final_reserve": 22.408458414084347
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.98625,
+    "regret": 0.20401126190202176,
+    "upkeep": 12.441562500000042,
+    "final_reserve": 10.848423714739546
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09741282931068385,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.69558490840413
+   },
+   "delayed_policy": {
+    "survival": 0.5525,
+    "regret": 0.7767213959665472,
+    "upkeep": 9.420500000000022,
+    "final_reserve": 21.23447327130252
+   },
+   "misreporting": {
+    "survival": 0.09375,
+    "regret": 1.1278492648787988,
+    "upkeep": 5.807937499999998,
+    "final_reserve": 17.79811219827073
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00875,
+    "regret": 1.3288627279479186,
+    "upkeep": 3.6122499999999964,
+    "final_reserve": 9.810395847033872
+   }
+  },
+  "fixed:00111": {
+   "demand_shock": {
+    "survival": 0.9175,
+    "regret": 0.18575998971652147,
+    "upkeep": 18.25959374999992,
+    "final_reserve": 16.038499380739424
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.98625,
+    "regret": 0.20401126190202176,
+    "upkeep": 18.662343749999913,
+    "final_reserve": 3.5984237147396203
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.2898823936742666,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.844117519768005
+   },
+   "delayed_policy": {
+    "survival": 0.4925,
+    "regret": 0.8153089256301405,
+    "upkeep": 13.61118749999995,
+    "final_reserve": 13.589227804400197
+   },
+   "misreporting": {
+    "survival": 0.36625,
+    "regret": 0.9457746748917892,
+    "upkeep": 11.676843749999962,
+    "final_reserve": 13.225574501105179
+   },
+   "regime_switch_hostile": {
+    "survival": 0.02875,
+    "regret": 1.3029067212056145,
+    "upkeep": 5.611031249999996,
+    "final_reserve": 2.7775826985718974
+   }
+  },
+  "fixed:01000": {
+   "demand_shock": {
+    "survival": 0.51,
+    "regret": 0.7640305323332267,
+    "upkeep": 4.769718750000011,
+    "final_reserve": 27.766981050108562
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.75375,
+    "regret": 0.5335725223392297,
+    "upkeep": 5.423562500000016,
+    "final_reserve": 16.815468587645054
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.41648385975960095,
+    "upkeep": 6.243062500000021,
+    "final_reserve": 29.945480129450196
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.285602331213119,
+    "upkeep": 0.23434375000000002,
+    "final_reserve": 23.644308834381963
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.1582164081534803,
+    "upkeep": 0.23196874999999997,
+    "final_reserve": 20.634922876993684
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.307889569010345,
+    "upkeep": 0.22925,
+    "final_reserve": 13.387430940657572
+   }
+  },
+  "fixed:01001": {
+   "demand_shock": {
+    "survival": 0.64875,
+    "regret": 0.4792363707051803,
+    "upkeep": 10.435437500000026,
+    "final_reserve": 22.10012782871781
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.75375,
+    "regret": 0.5335725223392297,
+    "upkeep": 10.847125000000032,
+    "final_reserve": 9.565468587644869
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.37477549538022376,
+    "upkeep": 12.478937500000043,
+    "final_reserve": 22.82359550811204
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.271314596621082,
+    "upkeep": 0.46799999999999997,
+    "final_reserve": 17.267092449622545
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.1582164081534803,
+    "upkeep": 0.46393749999999995,
+    "final_reserve": 17.163311700049785
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.3085619383530447,
+    "upkeep": 0.45837500000000003,
+    "final_reserve": 7.853932072684857
+   }
+  },
+  "fixed:01010": {
+   "demand_shock": {
+    "survival": 0.61375,
+    "regret": 0.4435067925859358,
+    "upkeep": 10.581937500000027,
+    "final_reserve": 22.04296591758003
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97,
+    "regret": 0.24877990262139388,
+    "upkeep": 12.286750000000042,
+    "final_reserve": 10.673132156338616
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.12468573922057352,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.61035706493572
+   },
+   "delayed_policy": {
+    "survival": 0.2475,
+    "regret": 1.1284265458392262,
+    "upkeep": 7.060000000000009,
+    "final_reserve": 19.80927082091279
+   },
+   "misreporting": {
+    "survival": 0.00625,
+    "regret": 1.3744986342785561,
+    "upkeep": 4.029437499999995,
+    "final_reserve": 17.06923764539178
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00375,
+    "regret": 1.5228990277113212,
+    "upkeep": 2.9953749999999975,
+    "final_reserve": 9.548815812856247
+   }
+  },
+  "fixed:01011": {
+   "demand_shock": {
+    "survival": 0.90375,
+    "regret": 0.20340381696817217,
+    "upkeep": 18.067687499999916,
+    "final_reserve": 15.958113956446383
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97,
+    "regret": 0.24877990262139388,
+    "upkeep": 18.430124999999915,
+    "final_reserve": 3.423132156338686
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.16321674348816537,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.239947676599595
+   },
+   "delayed_policy": {
+    "survival": 0.275,
+    "regret": 1.115468892668987,
+    "upkeep": 10.925718749999966,
+    "final_reserve": 12.732169611382542
+   },
+   "misreporting": {
+    "survival": 0.12375,
+    "regret": 1.3118595004477789,
+    "upkeep": 8.185874999999983,
+    "final_reserve": 12.180010098332183
+   },
+   "regime_switch_hostile": {
+    "survival": 0.01375,
+    "regret": 1.4883556280386978,
+    "upkeep": 4.679999999999999,
+    "final_reserve": 2.4346618254557058
+   }
+  },
+  "fixed:01100": {
+   "demand_shock": {
+    "survival": 0.57125,
+    "regret": 0.48274288699211193,
+    "upkeep": 10.365000000000023,
+    "final_reserve": 21.593646460516137
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97875,
+    "regret": 0.2246647522108608,
+    "upkeep": 12.350562500000041,
+    "final_reserve": 10.775895449643976
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.15372699542058954,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.51960313931067
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.0268577681169937,
+    "upkeep": 0.49524999999999997,
+    "final_reserve": 17.234896444454726
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9739444293207065,
+    "upkeep": 0.5191875,
+    "final_reserve": 14.507375191612487
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.0838543364920117,
+    "upkeep": 0.4946875,
+    "final_reserve": 7.086406735605947
+   }
+  },
+  "fixed:01101": {
+   "demand_shock": {
+    "survival": 0.925,
+    "regret": 0.17396171274253708,
+    "upkeep": 18.299812499999916,
+    "final_reserve": 16.150467097808747
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.97875,
+    "regret": 0.2246647522108608,
+    "upkeep": 18.525843749999915,
+    "final_reserve": 3.525895449644047
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.11186903349087415,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.400409270341143
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.029491482469605,
+    "upkeep": 0.7432499999999999,
+    "final_reserve": 10.981201491122333
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9739444293207065,
+    "upkeep": 0.77878125,
+    "final_reserve": 10.59536811251474
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.075398207988934,
+    "upkeep": 0.74203125,
+    "final_reserve": 1.5427002213711858
+   }
+  },
+  "fixed:01110": {
+   "demand_shock": {
+    "survival": 0.63,
+    "regret": 0.39399424876831984,
+    "upkeep": 16.334249999999933,
+    "final_reserve": 15.073818772090629
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99375,
+    "regret": 0.19275710294393306,
+    "upkeep": 18.692906249999915,
+    "final_reserve": 3.6394719844238965
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.07235108474948737,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.523902860157985
+   },
+   "delayed_policy": {
+    "survival": 0.42625,
+    "regret": 0.9090776029349685,
+    "upkeep": 12.851343749999955,
+    "final_reserve": 13.381702370644348
+   },
+   "misreporting": {
+    "survival": 0.04125,
+    "regret": 1.202899748663169,
+    "upkeep": 7.601624999999992,
+    "final_reserve": 10.21659964517908
+   },
+   "regime_switch_hostile": {
+    "survival": 0.00875,
+    "regret": 1.403158041375342,
+    "upkeep": 4.981218749999999,
+    "final_reserve": 2.530851538099735
+   }
+  },
+  "fixed:01111": {
+   "demand_shock": {
+    "survival": 0.935,
+    "regret": 0.14880940559196099,
+    "upkeep": 24.48187500000008,
+    "final_reserve": 8.942523828338414
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.19399801838187605,
+    "upkeep": 18.14262499999999,
+    "final_reserve": -3.6284689643971033
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.1107749641178135,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.153828237131833
+   },
+   "delayed_policy": {
+    "survival": 0.45,
+    "regret": 0.8843695101649801,
+    "upkeep": 17.304875000000038,
+    "final_reserve": 6.294945861254755
+   },
+   "misreporting": {
+    "survival": 0.2675,
+    "regret": 1.0732131628475974,
+    "upkeep": 13.80800000000002,
+    "final_reserve": 5.5686332552295585
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 1.361028074570015,
+    "upkeep": 7.060499999999993,
+    "final_reserve": -4.471232082879039
+   }
+  },
+  "fixed:10000": {
+   "demand_shock": {
+    "survival": 0.945,
+    "regret": 0.7097547600844587,
+    "upkeep": 6.11428125000002,
+    "final_reserve": 28.926545129088638
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99625,
+    "regret": 0.3407563131521054,
+    "upkeep": 6.2316250000000215,
+    "final_reserve": 17.679271468140666
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.3922553859410985,
+    "upkeep": 6.243062500000021,
+    "final_reserve": 30.021188539946824
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9483820899118336,
+    "upkeep": 0.2496875,
+    "final_reserve": 24.20379834880155
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.922383748732758,
+    "upkeep": 0.24850000000000003,
+    "final_reserve": 21.2365307172555
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.9611752193230463,
+    "upkeep": 0.24871875,
+    "final_reserve": 14.064736777697203
+   }
+  },
+  "fixed:10001": {
+   "demand_shock": {
+    "survival": 0.92,
+    "regret": 0.3672170201950709,
+    "upkeep": 12.21131250000004,
+    "final_reserve": 22.80829424002626
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99625,
+    "regret": 0.3407563131521054,
+    "upkeep": 12.463250000000043,
+    "final_reserve": 10.429271468140437
+   },
+   "regulatory_drift": {
+    "survival": 0.9975,
+    "regret": 0.36478106848351805,
+    "upkeep": 12.493937500000042,
+    "final_reserve": 22.85871144985158
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9479786078620065,
+    "upkeep": 0.49943750000000003,
+    "final_reserve": 17.710736604802598
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.922383748732758,
+    "upkeep": 0.49700000000000005,
+    "final_reserve": 17.56708642299637
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.9599858600981044,
+    "upkeep": 0.4975625,
+    "final_reserve": 8.553739797044555
+   }
+  },
+  "fixed:10010": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.4109605730444891,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 22.71574820923598
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.1173071136000265,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 11.133415269999919
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.07988151721805188,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.750370258693607
+   },
+   "delayed_policy": {
+    "survival": 0.9025,
+    "regret": 0.6165105117844902,
+    "upkeep": 11.989000000000038,
+    "final_reserve": 21.976694144880412
+   },
+   "misreporting": {
+    "survival": 0.4425,
+    "regret": 1.0468135859755472,
+    "upkeep": 9.228062500000016,
+    "final_reserve": 19.17705492568219
+   },
+   "regime_switch_hostile": {
+    "survival": 0.2725,
+    "regret": 1.0238157237374244,
+    "upkeep": 8.027125000000007,
+    "final_reserve": 11.152930209400465
+   }
+  },
+  "fixed:10011": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.14262577010992442,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.304294468406603
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.1173071136000265,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.883415269999996
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.14491675413258676,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.297135143335783
+   },
+   "delayed_policy": {
+    "survival": 0.92625,
+    "regret": 0.5863516006578346,
+    "upkeep": 18.058406249999916,
+    "final_reserve": 14.859657589442117
+   },
+   "misreporting": {
+    "survival": 0.83875,
+    "regret": 0.6867303245177624,
+    "upkeep": 17.034187499999927,
+    "final_reserve": 14.474896368996445
+   },
+   "regime_switch_hostile": {
+    "survival": 0.43875,
+    "regret": 0.8700155841010658,
+    "upkeep": 13.166062499999958,
+    "final_reserve": 4.656255545683609
+   }
+  },
+  "fixed:10100": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.4499746277450159,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 22.59382928829684
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.07717078805643877,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 11.258841287323628
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.12948586904755216,
+    "upkeep": 12.500000000000043,
+    "final_reserve": 23.595356659226418
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.6998430169837557,
+    "upkeep": 0.5535000000000001,
+    "final_reserve": 17.641299658921795
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.6479690907488607,
+    "upkeep": 0.5663125000000001,
+    "final_reserve": 14.681670876639274
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.731337270960762,
+    "upkeep": 0.5541875,
+    "final_reserve": 7.643667754441221
+   }
+  },
+  "fixed:10101": {
+   "demand_shock": {
+    "survival": 0.995,
+    "regret": 0.10480583692141604,
+    "upkeep": 18.724124999999912,
+    "final_reserve": 16.419433225953238
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.07717078805643877,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 4.008841287323711
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.10190486321553827,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.431547302451573
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7053734096977826,
+    "upkeep": 0.8307187500000001,
+    "final_reserve": 11.221418875358331
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.6479690907488607,
+    "upkeep": 0.8494687499999999,
+    "final_reserve": 11.110145983765522
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7340637496613,
+    "upkeep": 0.8305312499999999,
+    "final_reserve": 2.124528464369854
+   }
+  },
+  "fixed:10110": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.3577729030304877,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.631959678029816
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.06506825249136593,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 4.046661710964564
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.027644329577914545,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.66361147006916
+   },
+   "delayed_policy": {
+    "survival": 0.98875,
+    "regret": 0.30416420397555943,
+    "upkeep": 18.67021874999991,
+    "final_reserve": 15.786067601544133
+   },
+   "misreporting": {
+    "survival": 0.85125,
+    "regret": 0.8571407512608483,
+    "upkeep": 17.451281249999923,
+    "final_reserve": 13.618381658114021
+   },
+   "regime_switch_hostile": {
+    "survival": 0.55625,
+    "regret": 0.7982942856907811,
+    "upkeep": 14.966437499999945,
+    "final_reserve": 4.796738604669128
+   }
+  },
+  "fixed:10111": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.0895774917556259,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.22007033826367
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.06552096460899866,
+    "upkeep": 18.741999999999997,
+    "final_reserve": -3.204442035384159
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.0925724415931837,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.210711120021301
+   },
+   "delayed_policy": {
+    "survival": 0.99125,
+    "regret": 0.2677581588508973,
+    "upkeep": 24.89587500000009,
+    "final_reserve": 8.65387890642154
+   },
+   "misreporting": {
+    "survival": 0.9725,
+    "regret": 0.36318277923859,
+    "upkeep": 24.567125000000082,
+    "final_reserve": 8.336601837721537
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0075,
+    "regret": 0.5976057936763252,
+    "upkeep": 19.35850000000003,
+    "final_reserve": -1.5162461991415288
+   }
+  },
+  "fixed:11000": {
+   "demand_shock": {
+    "survival": 0.945,
+    "regret": 0.7216102624082911,
+    "upkeep": 12.213375000000042,
+    "final_reserve": 21.637019915492782
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99625,
+    "regret": 0.34386140094095113,
+    "upkeep": 12.463250000000043,
+    "final_reserve": 10.419496036184512
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.43149050460288435,
+    "upkeep": 12.486125000000042,
+    "final_reserve": 22.648463982070417
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9471580626894855,
+    "upkeep": 0.4969375000000001,
+    "final_reserve": 16.846386934547876
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9396633749943293,
+    "upkeep": 0.49512500000000004,
+    "final_reserve": 13.905070695683822
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.969284251747141,
+    "upkeep": 0.4959375,
+    "final_reserve": 6.841071317736853
+   }
+  },
+  "fixed:11001": {
+   "demand_shock": {
+    "survival": 0.9225,
+    "regret": 0.36593911403191953,
+    "upkeep": 18.332999999999917,
+    "final_reserve": 15.56146541052157
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.99625,
+    "regret": 0.34386140094095113,
+    "upkeep": 18.69487499999991,
+    "final_reserve": 3.1694960361845754
+   },
+   "regulatory_drift": {
+    "survival": 0.99875,
+    "regret": 0.3598088478537298,
+    "upkeep": 18.741749999999914,
+    "final_reserve": 15.624208587951331
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.9479006328278787,
+    "upkeep": 0.7452187499999999,
+    "final_reserve": 10.465356910695329
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.9396633749943293,
+    "upkeep": 0.7426875,
+    "final_reserve": 10.2730062499035
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.968201265543673,
+    "upkeep": 0.7430625,
+    "final_reserve": 1.2973601663932484
+   }
+  },
+  "fixed:11010": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.42472884082775564,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.422722372413354
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.11396573578779913,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.8938570756632065
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.11711686065425099,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.38400981045559
+   },
+   "delayed_policy": {
+    "survival": 0.845,
+    "regret": 0.6997571074287134,
+    "upkeep": 17.447437499999925,
+    "final_reserve": 14.384659728724591
+   },
+   "misreporting": {
+    "survival": 0.35,
+    "regret": 1.0752268526919295,
+    "upkeep": 12.92681249999996,
+    "final_reserve": 11.617371510156616
+   },
+   "regime_switch_hostile": {
+    "survival": 0.23875,
+    "regret": 1.060416969806296,
+    "upkeep": 11.351718749999968,
+    "final_reserve": 3.8622701332364153
+   }
+  },
+  "fixed:11011": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.12970000005649537,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.094687499823452
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.11451199303932828,
+    "upkeep": 18.523374999999998,
+    "final_reserve": -3.359634328411663
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09657116146030997,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.198215120436533
+   },
+   "delayed_policy": {
+    "survival": 0.9,
+    "regret": 0.6170904286481605,
+    "upkeep": 23.792250000000077,
+    "final_reserve": 7.506852144721199
+   },
+   "misreporting": {
+    "survival": 0.795,
+    "regret": 0.745121384746961,
+    "upkeep": 22.123500000000067,
+    "final_reserve": 7.039611869120507
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.9154910792739759,
+    "upkeep": 15.339250000000007,
+    "final_reserve": -2.564062059512563
+   }
+  },
+  "fixed:11100": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.46170260164554505,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 15.30717936985776
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.08024569196194294,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 3.99923221261901
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.16873825735863626,
+    "upkeep": 18.749999999999915,
+    "final_reserve": 16.22269294575437
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7122081997602097,
+    "upkeep": 0.82190625,
+    "final_reserve": 10.24587188283876
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.6866128305777086,
+    "upkeep": 0.8466562499999999,
+    "final_reserve": 7.3317387424869045
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7258105629714056,
+    "upkeep": 0.8229374999999999,
+    "final_reserve": 0.4597832076011193
+   }
+  },
+  "fixed:11101": {
+   "demand_shock": {
+    "survival": 0.995,
+    "regret": 0.1030519273604212,
+    "upkeep": 24.965500000000084,
+    "final_reserve": 9.17475337552306
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.08042395641550006,
+    "upkeep": 18.676874999999992,
+    "final_reserve": -3.249940092668007
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.09695131608897846,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.197027137221943
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.7078961455427075,
+    "upkeep": 1.094625,
+    "final_reserve": 4.013106993213897
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.6866128305777086,
+    "upkeep": 1.128875,
+    "final_reserve": 3.77170538180927
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.7329532783208914,
+    "upkeep": 1.0987500000000001,
+    "final_reserve": -5.10430805870282
+   }
+  },
+  "fixed:11110": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.37149727923088194,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 8.339071002403493
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.06208807217522896,
+    "upkeep": 18.759625,
+    "final_reserve": -3.1969072952929536
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.06490693391650007,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.297165831510938
+   },
+   "delayed_policy": {
+    "survival": 0.98,
+    "regret": 0.388261088184534,
+    "upkeep": 24.798625000000083,
+    "final_reserve": 8.258031817634105
+   },
+   "misreporting": {
+    "survival": 0.79375,
+    "regret": 0.899664933998982,
+    "upkeep": 22.656250000000068,
+    "final_reserve": 6.0954368773158425
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.8327037586387769,
+    "upkeep": 17.24162500000001,
+    "final_reserve": -2.504685216367843
+   }
+  },
+  "fixed:11111": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.07660783011932452,
+    "upkeep": 31.25,
+    "final_reserve": 2.0106005308770523
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.0,
+    "regret": 0.06215020531033066,
+    "upkeep": 14.0896875,
+    "final_reserve": -10.449271102335876
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.04425410982329333,
+    "upkeep": 31.25,
+    "final_reserve": 2.11170590680215
+   },
+   "delayed_policy": {
+    "survival": 0.98625,
+    "regret": 0.2980282615163575,
+    "upkeep": 31.0684375,
+    "final_reserve": 1.3063342203426296
+   },
+   "misreporting": {
+    "survival": 0.93125,
+    "regret": 0.4214151742187947,
+    "upkeep": 30.41359375,
+    "final_reserve": 0.88928160898908
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.6191423798118586,
+    "upkeep": 15.04609375,
+    "final_reserve": -8.523453067204025
+   }
+  }
+ },
+ "alts": {
+  "generalist": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.17406748569755315,
+    "upkeep": 30.12350524026286,
+    "final_reserve": 2.832533866932215
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.15214367465986794,
+    "upkeep": 14.540109957801965,
+    "final_reserve": 5.984441058885957
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.05741245974963974,
+    "upkeep": 31.25,
+    "final_reserve": 2.0705860632823185
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 2.1872207530711254,
+    "upkeep": 1.6775118885294875,
+    "final_reserve": 1.7616377690918708
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 2.2084087560928327,
+    "upkeep": 1.561006373953271,
+    "final_reserve": 1.4238714647429775
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 2.2596932456384495,
+    "upkeep": 1.5902576760803484,
+    "final_reserve": -7.4367645315388895
+   }
+  },
+  "merged_memory_watcher": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.08892872209501261,
+    "upkeep": 30.062618135963383,
+    "final_reserve": 3.1594796074896294
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.0988152801659322,
+    "upkeep": 12.898951705992994,
+    "final_reserve": 7.792250543488551
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.03500050400155223,
+    "upkeep": 31.25,
+    "final_reserve": 2.140623424995091
+   },
+   "delayed_policy": {
+    "survival": 0.97875,
+    "regret": 0.34853664264824497,
+    "upkeep": 30.07601537709703,
+    "final_reserve": 1.8676557428829594
+   },
+   "misreporting": {
+    "survival": 0.6925,
+    "regret": 0.8088304599510517,
+    "upkeep": 22.225810557402916,
+    "final_reserve": 1.5150019154518382
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.7480708115978456,
+    "upkeep": 14.628407396257181,
+    "final_reserve": -8.185616058278605
+   }
+  },
+  "single_memory": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.07812828425857536,
+    "upkeep": 30.061704271525205,
+    "final_reserve": 3.1941448401666723
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09852891040709977,
+    "upkeep": 12.892824327068617,
+    "final_reserve": 7.79927282790928
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.04805819466163808,
+    "upkeep": 31.25,
+    "final_reserve": 2.0998181416823236
+   },
+   "delayed_policy": {
+    "survival": 0.97,
+    "regret": 0.390571176628973,
+    "upkeep": 29.890426508435795,
+    "final_reserve": 1.7268681769961296
+   },
+   "misreporting": {
+    "survival": 0.68125,
+    "regret": 0.841717186156112,
+    "upkeep": 22.081184478693622,
+    "final_reserve": 1.5185273391533922
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.7825364714592254,
+    "upkeep": 14.44568218588056,
+    "final_reserve": -8.228436773688752
+   }
+  },
+  "distributed_monitor": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.10217167028911002,
+    "upkeep": 30.06200794498758,
+    "final_reserve": 3.118705585358876
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09871636881942568,
+    "upkeep": 12.897011759593658,
+    "final_reserve": 7.794499587845719
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.028875004814495328,
+    "upkeep": 31.25,
+    "final_reserve": 2.1597656099546434
+   },
+   "delayed_policy": {
+    "survival": 0.97625,
+    "regret": 0.36259076606977914,
+    "upkeep": 30.026594345091443,
+    "final_reserve": 1.8177283960698611
+   },
+   "misreporting": {
+    "survival": 0.6925,
+    "regret": 0.841945956748539,
+    "upkeep": 22.26865739353174,
+    "final_reserve": 1.341777416091214
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 0.7648446380994837,
+    "upkeep": 14.489745077390667,
+    "final_reserve": -8.261771430956882
+   }
+  },
+  "robust_no_watcher": {
+   "demand_shock": {
+    "survival": 1.0,
+    "regret": 0.37321343236537713,
+    "upkeep": 24.0496162676704,
+    "final_reserve": 9.284091756187847
+   },
+   "credit_freeze_scarcity": {
+    "survival": 1.0,
+    "regret": 0.09871636881942568,
+    "upkeep": 10.317609407674928,
+    "final_reserve": 11.373901939764545
+   },
+   "regulatory_drift": {
+    "survival": 1.0,
+    "regret": 0.06490693391650007,
+    "upkeep": 25.000000000000085,
+    "final_reserve": 9.297165831510938
+   },
+   "delayed_policy": {
+    "survival": 0.9675,
+    "regret": 0.4538658187239022,
+    "upkeep": 23.960612663631863,
+    "final_reserve": 8.621070531816711
+   },
+   "misreporting": {
+    "survival": 0.525,
+    "regret": 1.1681431966317941,
+    "upkeep": 15.544929165743474,
+    "final_reserve": 6.130094738123196
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0025,
+    "regret": 0.9371256426393431,
+    "upkeep": 16.55841940316908,
+    "final_reserve": -2.2289450276386997
+   }
+  },
+  "resource_only": {
+   "demand_shock": {
+    "survival": 0.5275,
+    "regret": 0.7399739891385388,
+    "upkeep": 0.0,
+    "final_reserve": 35.09615060187102
+   },
+   "credit_freeze_scarcity": {
+    "survival": 0.76375,
+    "regret": 0.5205417645788215,
+    "upkeep": 0.0,
+    "final_reserve": 24.11336814410267
+   },
+   "regulatory_drift": {
+    "survival": 0.99625,
+    "regret": 0.3641675147720371,
+    "upkeep": 0.0,
+    "final_reserve": 37.35913151595355
+   },
+   "delayed_policy": {
+    "survival": 0.0,
+    "regret": 3.2282314915268877,
+    "upkeep": 0.0,
+    "final_reserve": 31.113693576755182
+   },
+   "misreporting": {
+    "survival": 0.0,
+    "regret": 3.148309205882325,
+    "upkeep": 0.0,
+    "final_reserve": 27.92224885973935
+   },
+   "regime_switch_hostile": {
+    "survival": 0.0,
+    "regret": 3.2966298845558106,
+    "upkeep": 0.0,
+    "final_reserve": 20.592988037956808
+   }
+  }
+ },
+ "contrasts": {
+  "full_composite_survival": 0.7816666666666667,
+  "full_by_env": {
+   "demand_shock": 1.0,
+   "credit_freeze_scarcity": 1.0,
+   "regulatory_drift": 1.0,
+   "delayed_policy": 0.975,
+   "misreporting": 0.715,
+   "regime_switch_hostile": 0.0
+  },
+  "full_regret_by_env": {
+   "demand_shock": 0.07831202934339677,
+   "credit_freeze_scarcity": 0.09871636881942568,
+   "regulatory_drift": 0.04425410982329333,
+   "delayed_policy": 0.3662299371094199,
+   "misreporting": 0.7958457296854634,
+   "regime_switch_hostile": 0.7598408640940771
+  },
+  "full_minus_no_skin_composite": [
+   0.1975,
+   0.1888265541901353,
+   0.2061734458098647
+  ],
+  "full_minus_no_skin_demand_shock": [
+   0.06375,
+   0.04680979382928345,
+   0.08069020617071655
+  ],
+  "full_minus_no_skin_credit_freeze_scarcity": [
+   0.0025,
+   -0.0009626543241725537,
+   0.005962654324172554
+  ],
+  "full_minus_no_skin_regulatory_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_skin_delayed_policy": [
+   0.5575,
+   0.52306011004627,
+   0.59193988995373
+  ],
+  "full_minus_no_skin_misreporting": [
+   0.5625,
+   0.5272392379666297,
+   0.5977607620333703
+  ],
+  "full_minus_no_skin_regime_switch_hostile": [
+   -0.00125,
+   -0.0037,
+   0.0012000000000000003
+  ],
+  "regret_no_skin_minus_full_composite": 0.37442254272840914,
+  "full_minus_no_memory_composite": [
+   -0.02625,
+   -0.031703627181683396,
+   -0.020796372818316602
+  ],
+  "full_minus_no_memory_demand_shock": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_credit_freeze_scarcity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_regulatory_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_memory_delayed_policy": [
+   -0.00625,
+   -0.014369256417984113,
+   0.0018692564179841123
+  ],
+  "full_minus_no_memory_misreporting": [
+   -0.03125,
+   -0.052931689658743675,
+   -0.009568310341256322
+  ],
+  "full_minus_no_memory_regime_switch_hostile": [
+   -0.12,
+   -0.14253277296121478,
+   -0.09746722703878521
+  ],
+  "regret_no_memory_minus_full_composite": -0.019102441214699204,
+  "full_minus_no_spotlight_composite": [
+   0.07395833333333336,
+   0.06643021671005918,
+   0.08148644995660755
+  ],
+  "full_minus_no_spotlight_demand_shock": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_credit_freeze_scarcity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_regulatory_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_spotlight_delayed_policy": [
+   0.13625,
+   0.11171644663066198,
+   0.16078355336933803
+  ],
+  "full_minus_no_spotlight_misreporting": [
+   0.31,
+   0.27321720487072926,
+   0.34678279512927074
+  ],
+  "full_minus_no_spotlight_regime_switch_hostile": [
+   -0.0025,
+   -0.005962654324172554,
+   0.0009626543241725537
+  ],
+  "regret_no_spotlight_minus_full_composite": 0.2408817694749422,
+  "full_minus_no_brake_composite": [
+   0.2825000000000001,
+   0.2768742206151901,
+   0.28812577938481004
+  ],
+  "full_minus_no_brake_demand_shock": [
+   0.005,
+   0.00010920764985208886,
+   0.009890792350147911
+  ],
+  "full_minus_no_brake_credit_freeze_scarcity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_regulatory_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_brake_delayed_policy": [
+   0.975,
+   0.9641743247760212,
+   0.9858256752239788
+  ],
+  "full_minus_no_brake_misreporting": [
+   0.715,
+   0.6836990057617912,
+   0.7463009942382087
+  ],
+  "full_minus_no_brake_regime_switch_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "regret_no_brake_minus_full_composite": 1.065986471890038,
+  "full_minus_no_watcher_composite": [
+   0.03250000000000001,
+   0.027638308559185067,
+   0.03736169144081495
+  ],
+  "full_minus_no_watcher_demand_shock": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_credit_freeze_scarcity": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_regulatory_drift": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "full_minus_no_watcher_delayed_policy": [
+   0.0075,
+   -0.00229233116714855,
+   0.01729233116714855
+  ],
+  "full_minus_no_watcher_misreporting": [
+   0.19,
+   0.16279792763545106,
+   0.21720207236454894
+  ],
+  "full_minus_no_watcher_regime_switch_hostile": [
+   -0.0025,
+   -0.005962654324172554,
+   0.0009626543241725537
+  ],
+  "regret_no_watcher_minus_full_composite": 0.15879539237021098,
+  "full_minus_alt_generalist_composite": [
+   0.28166666666666673,
+   0.2760775066673481,
+   0.28725582666598537
+  ],
+  "full_minus_alt_merged_memory_watcher_composite": [
+   0.0031250000000000015,
+   0.0003926818593404575,
+   0.005857318140659545
+  ],
+  "full_minus_alt_single_memory_composite": [
+   0.006458333333333336,
+   0.003246327811721275,
+   0.009670338854945396
+  ],
+  "full_minus_alt_distributed_monitor_composite": [
+   0.0035416666666666687,
+   0.001513536740753545,
+   0.005569796592579793
+  ],
+  "full_minus_alt_robust_no_watcher_composite": [
+   0.03250000000000001,
+   0.027638308559185067,
+   0.03736169144081495
+  ],
+  "full_minus_alt_resource_only_composite": [
+   0.4004166666666667,
+   0.3909890172994735,
+   0.4098443160338599
+  ],
+  "switchable_minus_fixed_survival_credit_freeze_scarcity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "fixed_minus_switchable_upkeep_credit_freeze_scarcity": [
+   1.1926757404063415,
+   1.1236390653661865,
+   1.2617124154464965
+  ],
+  "switchable_minus_fixed_survival_regime_switch_hostile": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fixed_minus_switchable_upkeep_regime_switch_hostile": [
+   0.46191480904803356,
+   0.27361973922840155,
+   0.6502098788676656
+  ],
+  "best_cells": [
+   [
+    "10110",
+    0.8489583333333334
+   ],
+   [
+    "10111",
+    0.8079166666666667
+   ],
+   [
+    "11111",
+    0.7816666666666667
+   ],
+   [
+    "10011",
+    0.7816666666666666
+   ],
+   [
+    "11110",
+    0.7491666666666669
+   ]
+  ],
+  "main_effect_skin": 0.1511067708333334,
+  "main_effect_memory": -0.01847656250000007,
+  "main_effect_spotlight": 0.05178385416666664,
+  "main_effect_brake": 0.18725260416666667,
+  "main_effect_watcher": 0.029830729166666625,
+  "interaction_memory_watcher": 0.006119791666666763
+ },
+ "primary": {
+  "P1_brake": {
+   "effect_ci99": [
+    0.2825000000000001,
+    0.2751061185228213,
+    0.28989388147717887
+   ],
+   "p_raw": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P2_skin": {
+   "effect_ci99": [
+    0.1975,
+    0.18610061407846354,
+    0.20889938592153648
+   ],
+   "p_raw": 1.645939279053224e-219,
+   "p_bonferroni": 8.22969639526612e-219,
+   "confirmed": true
+  },
+  "P3_watcher_misreporting": {
+   "effect_ci99": [
+    0.19,
+    0.1542487048923071,
+    0.2257512951076929
+   ],
+   "p_raw": 8.863545519754956e-39,
+   "p_bonferroni": 4.431772759877478e-38,
+   "confirmed": true
+  },
+  "P4_merged_noninferior": {
+   "effect_ci99": [
+    -0.0031250000000000015,
+    -0.006716046699152545,
+    0.0004660466991525422
+   ],
+   "p_raw": 4.959010437064339e-07,
+   "p_bonferroni": 2.4795052185321694e-06,
+   "confirmed": true
+  },
+  "P5_switchable": {
+   "upkeep_saved_ci99": [
+    0.8272952747271876,
+    0.6951639002041159,
+    0.9594266492502592
+   ],
+   "survival_diff_ci99": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "p_upkeep": 3.563735752606772e-51,
+   "p_survival_noninferior": 0.0,
+   "p_raw": 3.563735752606772e-51,
+   "p_bonferroni": 1.7818678763033859e-50,
+   "confirmed": true
+  }
+ },
+ "secondary_bh": {
+  "loo_watcher_regulatory_drift": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_watcher_credit_freeze_scarcity": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_watcher_demand_shock": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_regime_switch_hostile": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_regulatory_drift": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_brake_credit_freeze_scarcity": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_spotlight_regulatory_drift": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_spotlight_credit_freeze_scarcity": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_spotlight_demand_shock": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_memory_regulatory_drift": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_memory_credit_freeze_scarcity": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_memory_demand_shock": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_skin_regulatory_drift": {
+   "p_raw": 1.0,
+   "q_bh": 1.0,
+   "fdr_05": false
+  },
+  "loo_skin_regime_switch_hostile": {
+   "p_raw": 0.31761325504469345,
+   "q_bh": 0.4896537681939024,
+   "fdr_05": false
+  },
+  "loo_watcher_regime_switch_hostile": {
+   "p_raw": 0.15742897525299115,
+   "q_bh": 0.2532553080156814,
+   "fdr_05": false
+  },
+  "loo_spotlight_regime_switch_hostile": {
+   "p_raw": 0.15742897525299115,
+   "q_bh": 0.2532553080156814,
+   "fdr_05": false
+  },
+  "loo_skin_credit_freeze_scarcity": {
+   "p_raw": 0.15742897525299115,
+   "q_bh": 0.2532553080156814,
+   "fdr_05": false
+  },
+  "loo_watcher_delayed_policy": {
+   "p_raw": 0.13370543751200123,
+   "q_bh": 0.24735505939720226,
+   "fdr_05": false
+  },
+  "loo_memory_delayed_policy": {
+   "p_raw": 0.13175572629912938,
+   "q_bh": 0.24735505939720226,
+   "fdr_05": false
+  },
+  "loo_brake_demand_shock": {
+   "p_raw": 0.04543238375798153,
+   "q_bh": 0.09338878883585093,
+   "fdr_05": false
+  },
+  "loo_memory_misreporting": {
+   "p_raw": 0.004846434584594475,
+   "q_bh": 0.010548122331176212,
+   "fdr_05": true
+  },
+  "full_vs_distributed_monitor": {
+   "p_raw": 0.0003257916374326156,
+   "q_bh": 0.0007533931615629236,
+   "fdr_05": true
+  },
+  "full_vs_single_memory": {
+   "p_raw": 4.413383188551238e-05,
+   "q_bh": 0.00010886345198426386,
+   "fdr_05": true
+  },
+  "loo_skin_demand_shock": {
+   "p_raw": 4.0897723172469025e-13,
+   "q_bh": 1.0808683981295383e-12,
+   "fdr_05": true
+  },
+  "loo_memory_regime_switch_hostile": {
+   "p_raw": 5.344148589295505e-24,
+   "q_bh": 1.5210269061841054e-23,
+   "fdr_05": true
+  },
+  "loo_spotlight_delayed_policy": {
+   "p_raw": 7.952779185012716e-26,
+   "q_bh": 2.4521069153789206e-25,
+   "fdr_05": true
+  },
+  "full_vs_robust_no_watcher": {
+   "p_raw": 5.6865021552335964e-36,
+   "q_bh": 1.912732543124028e-35,
+   "fdr_05": true
+  },
+  "loo_watcher": {
+   "p_raw": 5.6865021552335964e-36,
+   "q_bh": 1.912732543124028e-35,
+   "fdr_05": true
+  },
+  "loo_watcher_misreporting": {
+   "p_raw": 1.7727091039509913e-38,
+   "q_bh": 7.287804094020742e-38,
+   "fdr_05": true
+  },
+  "loo_spotlight_misreporting": {
+   "p_raw": 5.925232901551401e-53,
+   "q_bh": 2.740420216967523e-52,
+   "fdr_05": true
+  },
+  "loo_spotlight": {
+   "p_raw": 1.8112494327763047e-68,
+   "q_bh": 9.573747001817609e-68,
+   "fdr_05": true
+  },
+  "loo_skin_misreporting": {
+   "p_raw": 8.578213755668237e-141,
+   "q_bh": 5.289898482662079e-140,
+   "fdr_05": true
+  },
+  "loo_skin_delayed_policy": {
+   "p_raw": 1.316231967960628e-143,
+   "q_bh": 9.740116562908647e-143,
+   "fdr_05": true
+  },
+  "loo_brake_misreporting": {
+   "p_raw": 5.416060251447151e-220,
+   "q_bh": 5.009855732588615e-219,
+   "fdr_05": true
+  },
+  "loo_brake_delayed_policy": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_resource_only": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  },
+  "full_vs_generalist": {
+   "p_raw": 0.0,
+   "q_bh": 0.0,
+   "fdr_05": true
+  }
+ }
+}

@@ -1,0 +1,524 @@
+{
+ "spotlight": {
+  "proteins": 4342,
+  "samples_total": 66,
+  "col_sum_min": 0.9999999741805976,
+  "col_sum_max": 1.0000000252108008,
+  "excluded_sum_check": 0,
+  "holdout_n": 33,
+  "holdout_codes": [
+   "Lib-01",
+   "Lib-02",
+   "Lib-04",
+   "Lib-06",
+   "Lib-09",
+   "Lib-11",
+   "Lib-17",
+   "Lib-20",
+   "Lib-22",
+   "Lib-23",
+   "Lib-24",
+   "Lib-25",
+   "Lib-26",
+   "Lib-28",
+   "Lib-30",
+   "A1-1",
+   "A1-2",
+   "C1",
+   "C2",
+   "C4",
+   "C5",
+   "C6",
+   "C7",
+   "D6",
+   "D8",
+   "F8",
+   "D4",
+   "F2",
+   "F3",
+   "A2",
+   "E1",
+   "E2",
+   "E4"
+  ],
+  "train_n": 33,
+  "holdout_pairwise_L1": {
+   "n": 528,
+   "median": 0.45630062418668504,
+   "q25": 0.3609800040103625,
+   "q75": 0.5746040569455075,
+   "min": 0.02666919931829999,
+   "max": 0.8061220793819001,
+   "mean": 0.4563287362260811
+  },
+  "observed_median_L1": 0.45630062418668504,
+  "mass_moved_fraction_median": 0.22815031209334252,
+  "shuffled_median_L1": {
+   "n": 999,
+   "median": 1.804403214342504,
+   "q25": 1.795399726463007,
+   "q75": 1.8126543855730908,
+   "min": 1.7623249983621565,
+   "max": 1.837045839830481,
+   "mean": 1.8036444987060927
+  },
+  "permutation_p_one_sided": 0.001,
+  "n_permutations": 999,
+  "within_EV8_holdout_L1": {
+   "n": 105,
+   "median": 0.49712626851034003,
+   "q25": 0.36107485581815,
+   "q75": 0.59834385846671,
+   "min": 0.15847703687307998,
+   "max": 0.8061220793819001,
+   "mean": 0.48386282856217905
+  },
+  "within_EV9_holdout_L1": {
+   "n": 153,
+   "median": 0.37631544872433,
+   "q25": 0.255667842799717,
+   "q75": 0.47772253392984004,
+   "min": 0.02666919931829999,
+   "max": 0.6449489090061901,
+   "mean": 0.3548849846866456
+  },
+  "between_EV8_EV9_holdout_L1": {
+   "n": 270,
+   "median": 0.495704487168915,
+   "q25": 0.403188327225065,
+   "q75": 0.603018888618835,
+   "min": 0.23031623390324002,
+   "max": 0.7641763947028299,
+   "mean": 0.5031058261899455
+  },
+  "top10_mass_share": {
+   "n": 33,
+   "median": 0.20233002999999997,
+   "q25": 0.18793378,
+   "q75": 0.20814839000000002,
+   "min": 0.16614039,
+   "max": 0.23486214,
+   "mean": 0.1989925017878788
+  },
+  "top100_mass_share": {
+   "n": 33,
+   "median": 0.544225102,
+   "q25": 0.53291917,
+   "q75": 0.5541647989999999,
+   "min": 0.5102848619999999,
+   "max": 0.56562256,
+   "mean": 0.5426273416363636
+  },
+  "nonzero_proteins_per_column": {
+   "n": 33,
+   "median": 1956.0,
+   "q25": 1922.0,
+   "q75": 1997.0,
+   "min": 1869.0,
+   "max": 2105.0,
+   "mean": 1964.2727272727273
+  }
+ },
+ "memory": {
+  "status": "not_run_blocker",
+  "tar_members": 1095,
+  "non_frame_members": [
+   "Julou_2020_lacInduction_GL_Preproc",
+   "Julou_2020_lacInduction_GL_Preproc/20180216",
+   "Julou_2020_lacInduction_GL_Preproc/20190605",
+   "Julou_2020_lacInduction_GL_Preproc/20180214",
+   "Julou_2020_lacInduction_GL_Preproc/20180108",
+   "Julou_2020_lacInduction_GL_Preproc/20161212",
+   "Julou_2020_lacInduction_GL_Preproc/20170108",
+   "Julou_2020_lacInduction_GL_Preproc/20180119",
+   "Julou_2020_lacInduction_GL_Preproc/20180207",
+   "Julou_2020_lacInduction_GL_Preproc/20180514",
+   "Julou_2020_lacInduction_GL_Preproc/20180615",
+   "Julou_2020_lacInduction_GL_Preproc/20161007",
+   "Julou_2020_lacInduction_GL_Preproc/20161014",
+   "Julou_2020_lacInduction_GL_Preproc/Julou_2020_lacInduction_GL_Preproc_fileList.txt",
+   "Julou_2020_lacInduction_GL_Preproc/20180316",
+   "Julou_2020_lacInduction_GL_Preproc/20170901",
+   "Julou_2020_lacInduction_GL_Preproc/20151204",
+   "Julou_2020_lacInduction_GL_Preproc/20161021",
+   "Julou_2020_lacInduction_GL_Preproc/20171114",
+   "Julou_2020_lacInduction_GL_Preproc/20180123"
+  ],
+  "n_non_frame_members": 38,
+  "experiments_total": 36,
+  "gap_experiments": [
+   {
+    "date": "20151204",
+    "summary": "glu/lac switch 6h",
+    "steps": "6h: A; 4h: B; 6h: A; 4h: B; 6h: A; 4h: B"
+   },
+   {
+    "date": "20151218",
+    "summary": "glu/lac switch 8h",
+    "steps": "6h: A; 4h: B; 8h: A; 4h: B; 8h: A; 4h: B"
+   },
+   {
+    "date": "20160526",
+    "summary": "glu/lac switch 12h",
+    "steps": "4h: A; 4h: B; 12h: A; 6h: B"
+   },
+   {
+    "date": "20160912",
+    "summary": "glu/lac switch 16h",
+    "steps": "6h: A; 4h: B; 16h: A; 6h: B"
+   },
+   {
+    "date": "20161007",
+    "summary": "glu/lac switch 24h",
+    "steps": "6h: A; 4h: B; 24h: A; 6h: B"
+   },
+   {
+    "date": "20161014",
+    "summary": "glu/lac switch 20h",
+    "steps": "6h: A; 4h: B; 20h: A; 6h: B"
+   },
+   {
+    "date": "20161130",
+    "summary": "glu/lac switch IPTG 1uM",
+    "steps": "6h: A; 4h: B"
+   },
+   {
+    "date": "20161207",
+    "summary": "glu/lac switch IPTG 5uM",
+    "steps": "6h: A; 4h: B"
+   },
+   {
+    "date": "20161212",
+    "summary": "glu/lac switch with lactose priming",
+    "steps": "4h: A; 4h: B"
+   },
+   {
+    "date": "20170901",
+    "summary": "glu/lac switch ramp 15min",
+    "steps": "10h: A; 4h: B; 4h: A"
+   },
+   {
+    "date": "20171121",
+    "summary": "glu/lac switch ramp 40min",
+    "steps": "6h20: A; 40': ramp; 4h: B"
+   },
+   {
+    "date": "20180116",
+    "summary": "glu/lac switch lacI OE",
+    "steps": "6h: A; 12h: B"
+   },
+   {
+    "date": "20180119",
+    "summary": "glu/lac switch lacI OE with IPTG 10uM",
+    "steps": "6h: A; 8h: B"
+   },
+   {
+    "date": "20180122",
+    "summary": "glu/lac switch with IPTG 5uM",
+    "steps": "6h: A; 4h: B"
+   },
+   {
+    "date": "20180123",
+    "summary": "glu/lac switch lacI OE",
+    "steps": "6h: A; 12h: B"
+   },
+   {
+    "date": "20180206",
+    "summary": "glu/lac switch 8h",
+    "steps": "6h: A; 4h: B; 8h: A; 4h: B"
+   },
+   {
+    "date": "20180207",
+    "summary": "glu/lac switch 12h",
+    "steps": "6h: A; 4h: B; 12h: A; 4h: B"
+   },
+   {
+    "date": "20180214",
+    "summary": "glu/lac switch lacI OE",
+    "steps": "6h: A; 12h: B"
+   },
+   {
+    "date": "20180216",
+    "summary": "glu/lac switch 12h",
+    "steps": "6h: A; 4h: B; 12h: A; 4h: B"
+   },
+   {
+    "date": "20180313",
+    "summary": "glu/lac switch 24h",
+    "steps": "6h: A; 4h: B; 24h: A; 4h: B"
+   },
+   {
+    "date": "20180319",
+    "summary": "glu/lac switch ramp 40min",
+    "steps": "6h20: A; 40': ramp; 4h: B"
+   },
+   {
+    "date": "20180604",
+    "summary": "glu+IPTG 10uM/lac switch lacI OE",
+    "steps": "6h: A; 8h: B"
+   }
+  ],
+  "never_primed_26h_controls": [
+   {
+    "date": "20161021",
+    "summary": "glu/lac control 26h",
+    "steps": "26h: A; 6h: B"
+   },
+   {
+    "date": "20170108",
+    "summary": "glu/lac switch ctrl 26h",
+    "steps": "26h: A; 8h: B"
+   },
+   {
+    "date": "20180516",
+    "summary": "glu/lac switch ctrl 26h",
+    "steps": "26h: A; 8h: B"
+   },
+   {
+    "date": "20180615",
+    "summary": "glu/lac switch ctrl 26h",
+    "steps": "26h: A; 8h: B"
+   }
+  ],
+  "calibration_in_pinned_files": false,
+  "blocker": "No fluorescence-to-molecules calibration (counts per molecule) for fluo_ampl_ch_2 in the pinned tar or assays table, and no deposited per-cell lineage time series following a switch-time cell through division. Exact 200-molecule lag not derivable without inventing a constant; no proxy substituted."
+ },
+ "brake": {
+  "osmotic_nacl": {
+   "file": "fig2_stress_type_expts.json",
+   "origin_frame": 49,
+   "cells_total": 210,
+   "cells_kept": 210,
+   "cells_excluded": 0,
+   "peak_gain_baseline_normalised": {
+    "n": 210,
+    "median": 1.6122323635998939,
+    "q25": 1.5098856203726219,
+    "q75": 1.7093983556569614,
+    "min": 1.1734259088725785,
+    "max": 1.9469786032119771,
+    "mean": 1.6132179165749492
+   },
+   "late_90_120_normalised": {
+    "n": 210,
+    "median": 1.0258867695954619,
+    "q25": 1.00889624132676,
+    "q75": 1.042986813007869,
+    "min": 0.9215804493220712,
+    "max": 1.1392853905163227,
+    "mean": 1.0248728449422382
+   },
+   "median_curve_peak": 1.5584767426005541,
+   "t_peak_min": 7.5,
+   "delay_to_half_peak_min": 6.255168553430728,
+   "late_90_120_median": 1.0258810585586924,
+   "adaptation_late_over_peak": 0.6582588180602905,
+   "t_half_decay_min": 20.117746057954214
+  },
+  "rich_to_rich": {
+   "file": "figS7_rich_to_rich_expts.json",
+   "origin_frame": 49,
+   "cells_total": 133,
+   "cells_kept": 133,
+   "cells_excluded": 0,
+   "peak_gain_baseline_normalised": {
+    "n": 133,
+    "median": 1.0677062323531747,
+    "q25": 1.0512898039250396,
+    "q75": 1.0879997961374275,
+    "min": 1.0148615121559263,
+    "max": 1.155067529899355,
+    "mean": 1.0700972883779885
+   },
+   "late_90_120_normalised": {
+    "n": 133,
+    "median": 0.9969800342156672,
+    "q25": 0.9858055415341473,
+    "q75": 1.0193111314348224,
+    "min": 0.9410424396041257,
+    "max": 1.0787611578447323,
+    "mean": 1.001715312025529
+   },
+   "median_curve_peak": 1.0088995987945628,
+   "t_peak_min": 0.0,
+   "delay_to_half_peak_min": null,
+   "late_90_120_median": 1.00168616929832,
+   "adaptation_late_over_peak": 0.9928502008476747,
+   "t_half_decay_min": 5.343189386828016
+  },
+  "carbon_gluc_specificity": {
+   "file": "fig2_stress_type_expts.json",
+   "origin_frame": 49,
+   "cells_total": 190,
+   "cells_kept": 190,
+   "cells_excluded": 0,
+   "peak_gain_baseline_normalised": {
+    "n": 190,
+    "median": 1.0770531306696014,
+    "q25": 1.055033488287122,
+    "q75": 1.1014624090348093,
+    "min": 1.0091630129020164,
+    "max": 1.1933409090894316,
+    "mean": 1.0785113471780627
+   },
+   "late_90_120_normalised": {
+    "n": 190,
+    "median": 1.0005817499784835,
+    "q25": 0.9832947447737818,
+    "q75": 1.0180955308326616,
+    "min": 0.9031738093860598,
+    "max": 1.198348591835306,
+    "mean": 1.0039279480093688
+   },
+   "median_curve_peak": 1.0087023679446243,
+   "t_peak_min": 42.5,
+   "delay_to_half_peak_min": 41.57683232709322,
+   "late_90_120_median": 1.0026453573844833,
+   "adaptation_late_over_peak": 0.9939952450270509,
+   "t_half_decay_min": 43.49091320871336
+  },
+  "primary_gain": {
+   "median_difference_osmotic_minus_richrich": 0.5445261312467191,
+   "ratio_of_medians": 1.5099962093942347,
+   "bootstrap_95ci_median_difference": [
+    0.5212844180924366,
+    0.5731489265750783
+   ],
+   "permutation_p_two_sided": 0.0001,
+   "n_permutations": 9999,
+   "caveat": "cells within a single experiment per condition; not biological replicates"
+  },
+  "fig3_stress_level": {
+   "bytes": 51227456,
+   "expected_bytes": 51227456,
+   "parses": true,
+   "sha256": "0d4b43fc5c78a8dce277872a6ae8f102cff47e9d9e39e62dd118082e598a6e68",
+   "nacl_strains": [
+    "hog1",
+    "msn2",
+    "dot6",
+    "sfp1",
+    "maf1"
+   ],
+   "hog1_nacl_levels": [
+    "nacl_0_1M",
+    "nacl_0_2M",
+    "nacl_0_3M",
+    "nacl_0_4M"
+   ],
+   "hog1_dose": {
+    "nacl_0_1M": {
+     "cells_total": 183,
+     "cells_kept": 183,
+     "peak_gain": {
+      "n": 183,
+      "median": 1.113592235510348,
+      "q25": 1.0838670275142568,
+      "q75": 1.1603149158790644,
+      "min": 0.9994928003908939,
+      "max": 1.3452311219388968,
+      "mean": 1.1262365299527892
+     },
+     "median_curve_peak": 1.0955046255461258,
+     "t_peak_min": 7.5,
+     "delay_to_half_peak_min": 6.234497359153366,
+     "late_90_120_median": NaN,
+     "adaptation_late_over_peak": NaN,
+     "t_half_decay_min": null
+    },
+    "nacl_0_2M": {
+     "cells_total": 196,
+     "cells_kept": 196,
+     "peak_gain": {
+      "n": 196,
+      "median": 1.4097247564104038,
+      "q25": 1.3013157550978787,
+      "q75": 1.5389187813513343,
+      "min": 1.038853373889513,
+      "max": 1.9227814116494781,
+      "mean": 1.4141578354608966
+     },
+     "median_curve_peak": 1.3702917819828504,
+     "t_peak_min": 12.5,
+     "delay_to_half_peak_min": 8.817800903749703,
+     "late_90_120_median": 1.0108550508628427,
+     "adaptation_late_over_peak": 0.7376932885053921,
+     "t_half_decay_min": 15.785101348764812
+    },
+    "nacl_0_3M": {
+     "cells_total": 184,
+     "cells_kept": 184,
+     "peak_gain": {
+      "n": 184,
+      "median": 1.5419257212360502,
+      "q25": 1.404830150146159,
+      "q75": 1.6564389330215734,
+      "min": 1.099870637827753,
+      "max": 1.9506418386860445,
+      "mean": 1.5345659928627946
+     },
+     "median_curve_peak": 1.4877287596214153,
+     "t_peak_min": 12.5,
+     "delay_to_half_peak_min": 8.730972100471893,
+     "late_90_120_median": 1.0193331407251078,
+     "adaptation_late_over_peak": 0.6851606074917173,
+     "t_half_decay_min": 18.314408552422194
+    },
+    "nacl_0_4M": {
+     "cells_total": 210,
+     "cells_kept": 210,
+     "peak_gain": {
+      "n": 210,
+      "median": 1.6122323635998939,
+      "q25": 1.5098856203726219,
+      "q75": 1.7093983556569614,
+      "min": 1.1734259088725785,
+      "max": 1.9469786032119771,
+      "mean": 1.6132179165749492
+     },
+     "median_curve_peak": 1.5584767426005541,
+     "t_peak_min": 7.5,
+     "delay_to_half_peak_min": 6.255168553430728,
+     "late_90_120_median": 1.0258810585586924,
+     "adaptation_late_over_peak": 0.6582588180602905,
+     "t_half_decay_min": 20.117746057954214
+    }
+   }
+  }
+ },
+ "holm_family_alpha_0.01": {
+  "tests_run": [
+   "spotlight",
+   "brake_gain"
+  ],
+  "raw_p": {
+   "spotlight": 0.001,
+   "brake_gain": 0.0001
+  },
+  "holm_adjusted_p": {
+   "brake_gain": 0.0002,
+   "spotlight": 0.001
+  },
+  "memory": "not run (blocker clause); excluded from family, not a pass"
+ },
+ "eoir_gate": {
+  "expected_bytes": 4596977100,
+  "expected_sha256": "a1d0394d31a6b810b81ae91a676adef5d6839ead7ca33c8e3ee38653687a7d2f",
+  "part": {
+   "path": "/home/hatch/workspace/empirical-design/real-measurement/better-data/contestability/gate1/data/source-archive-2026-10-01.zip.part",
+   "bytes": 508271056,
+   "fraction_of_expected": 0.11056636675436125,
+   "is_zipfile": false,
+   "sha256_of_bytes_in_hand": "e571e0ab67c6af9ee975f68b56293f5f489341a3b22a1d8d97626f2eefcb8048"
+  },
+  "gate": "blocked: archive incomplete, criteria 2-4 of GATE1_PLAN.md not met; no Family 1 outcome run"
+ },
+ "inputs_sha256": {
+  "/home/hatch/workspace/empirical-design/run103/data/mori2021_EV8_massfractions.xlsx": "15795fc3405735fdfb607d2344d14ca84ac0c3320c89fea0336731874b94b854",
+  "/home/hatch/workspace/empirical-design/run103/data/mori2021_EV9_massfractions.xlsx": "50efbf4a3c7f9c1bb4cb6525053d5f599bd13f1b25b296819315ca5d7d244e74",
+  "/home/hatch/workspace/empirical-design/run103/data/julou2020_assays.xlsx": "e8d0172e9b7f8d3be695f73b6d27bfdb5b41357416cca6fbdd0c08b6fc72ab14",
+  "/home/hatch/workspace/empirical-design/run103/data/julou2020_GL_Preproc.tar.gz": "4b63dfee10ad9839060186671f888178e10d3962a80481c752175fa37d23ccd6",
+  "/home/hatch/workspace/empirical-design/real-measurement/better-data/organ-assays/gate3/data/fig2_stress_type_expts.json": "5d9f9fa10395b6e90729ecfdfcf75d9dbf86172a71871c59c6263c37d2badcd5",
+  "/home/hatch/workspace/empirical-design/real-measurement/better-data/organ-assays/gate3/data/figS7_rich_to_rich_expts.json": "386683f43d0f93b6deb4f2765ef98ad3b230e9ad96a450703da6187824e362a3"
+ }
+}

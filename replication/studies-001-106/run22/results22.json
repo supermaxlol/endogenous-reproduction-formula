@@ -1,0 +1,172 @@
+{
+ "n": 600,
+ "horizon": 400,
+ "radcad_version": "0.14.0",
+ "summary": {
+  "stack": {
+   "error": 0.4320968180422572,
+   "recovery_error": 0.5058235092080939
+  },
+  "hybrid": {
+   "error": 0.5312755754887135,
+   "recovery_error": 0.619834843938117
+  },
+  "flat_strong": {
+   "error": 0.7437204228685418,
+   "recovery_error": 0.7945432965286944
+  },
+  "shuffled": {
+   "error": 0.581619885447188,
+   "recovery_error": 0.6373179313161242
+  },
+  "no_colony": {
+   "error": 0.5420635685469838,
+   "recovery_error": 0.6322838019401323
+  },
+  "no_body": {
+   "error": 0.4784930750847413,
+   "recovery_error": 0.560920454536175
+  },
+  "no_market": {
+   "error": 0.4539046755085638,
+   "recovery_error": 0.5309153046064675
+  },
+  "colony_only_strong": {
+   "error": 0.4688416620623396,
+   "recovery_error": 0.5350124976556792
+  },
+  "hybrid_full": {
+   "error": 0.5086349485978011,
+   "recovery_error": 0.5980007692923736
+  },
+  "isolated": {
+   "error": 0.7795319373321677,
+   "recovery_error": 0.8068685662634234
+  },
+  "stack_turn": {
+   "error": 0.4297268114728386,
+   "recovery_error": 0.4781737858272143
+  },
+  "flat_strong_turn": {
+   "error": 0.73708668789057,
+   "recovery_error": 0.7448493893928853
+  },
+  "shuffled_turn": {
+   "error": 0.5790546893985724,
+   "recovery_error": 0.6073915259425727
+  }
+ },
+ "primary": {
+  "P1_stack_vs_flat_isolated": {
+   "flat_strong": {
+    "mean_diff": 0.3116236048262845,
+    "ci95": [
+     0.30689131338921105,
+     0.3163558962633579
+    ],
+    "p": 0.0
+   },
+   "isolated": {
+    "mean_diff": 0.3474351192899105,
+    "ci95": [
+     0.34151480796314343,
+     0.35335543061667757
+    ],
+    "p": 0.0
+   },
+   "mean_diff": 0.3116236048262845,
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P2_hybrid_vs_flat": {
+   "mean_diff": 0.21244484737982816,
+   "ci95": [
+    0.20821233193225253,
+    0.2166773628274038
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P3_locality": {
+   "mean_diff": 0.14952306740493077,
+   "ci95": [
+    0.1479454122032384,
+    0.15110072260662313
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P4_ablation": {
+   "no_colony": {
+    "mean_diff": 0.10996675050472654,
+    "ci95": [
+     0.10744533048508047,
+     0.11248817052437261
+    ],
+    "p": 0.0
+   },
+   "no_body": {
+    "mean_diff": 0.046396257042484186,
+    "ci95": [
+     0.045646871721567825,
+     0.04714564236340055
+    ],
+    "p": 0.0
+   },
+   "no_market": {
+    "mean_diff": 0.021807857466306587,
+    "ci95": [
+     0.021451166972236833,
+     0.02216454796037634
+    ],
+    "p": 0.0
+   },
+   "mean_diff": 0.021807857466306587,
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  },
+  "P5_stack_vs_colony_only": {
+   "mean_diff": 0.03674484402008249,
+   "ci95": [
+    0.035992509177860454,
+    0.037497178862304525
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  }
+ },
+ "secondary": {
+  "n": 47,
+  "bh_pass": 23,
+  "passed": [
+   "hybrid vs no_body error",
+   "hybrid vs no_market error",
+   "hybrid vs colony_only_strong error",
+   "hybrid vs hybrid_full error",
+   "flat_strong vs shuffled error",
+   "flat_strong vs no_colony error",
+   "flat_strong vs no_body error",
+   "flat_strong vs no_market error",
+   "flat_strong vs colony_only_strong error",
+   "flat_strong vs hybrid_full error",
+   "shuffled vs no_colony error",
+   "shuffled vs no_body error",
+   "shuffled vs no_market error",
+   "shuffled vs colony_only_strong error",
+   "shuffled vs hybrid_full error",
+   "no_colony vs no_body error",
+   "no_colony vs no_market error",
+   "no_colony vs colony_only_strong error",
+   "no_colony vs hybrid_full error",
+   "no_body vs no_market error",
+   "no_body vs colony_only_strong error",
+   "stack_turn vs flat_strong_turn recovery",
+   "stack_turn vs shuffled_turn recovery"
+  ]
+ }
+}

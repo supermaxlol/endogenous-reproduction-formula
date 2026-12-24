@@ -1,0 +1,328 @@
+{
+ "seed": 20270701,
+ "n": 600,
+ "units": 64,
+ "horizon": 200,
+ "cells": {
+  "isolated:benign": {
+   "survival": 1.0,
+   "error": 0.17521239000542715,
+   "capture": 90.73975508485644,
+   "reserve": 118.09587031709685
+  },
+  "isolated:hostile": {
+   "survival": 1.0,
+   "error": 0.22214909042756428,
+   "capture": 85.75588621740417,
+   "reserve": 112.81533584698819
+  },
+  "colony:benign": {
+   "survival": 1.0,
+   "error": 0.14772014082552642,
+   "capture": 93.76389968736072,
+   "reserve": 101.67947991517171
+  },
+  "colony:hostile": {
+   "survival": 1.0,
+   "error": 0.19826836003740142,
+   "capture": 88.3826993233511,
+   "reserve": 96.01733133848307
+  },
+  "body:benign": {
+   "survival": 1.0,
+   "error": 0.1658358951107781,
+   "capture": 91.79708250584915,
+   "reserve": 73.38830933916039
+  },
+  "body:hostile": {
+   "survival": 1.0,
+   "error": 0.26138670336695036,
+   "capture": 81.80635660645999,
+   "reserve": 63.09862283417531
+  },
+  "shuffled:benign": {
+   "survival": 1.0,
+   "error": 0.19721345784634398,
+   "capture": 88.3196348150708,
+   "reserve": 96.35281805295766
+  },
+  "shuffled:hostile": {
+   "survival": 1.0,
+   "error": 0.2394502186537803,
+   "capture": 83.85272128327907,
+   "reserve": 91.59742953489416
+  }
+ },
+ "primary": {
+  "P1_colony_gt_isolated_hostile": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P2_body_gt_colony_hostile": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P3_colony_gt_shuffled_hostile": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P4_body_advantage_smaller_benign": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "p_bonferroni": 1.0,
+   "confirmed": false
+  },
+  "P5_colony_error_lt_isolated_hostile": {
+   "diff": 0.023880730390162867,
+   "ci95": [
+    0.02375922973847542,
+    0.024002231041850314
+   ],
+   "p": 0.0,
+   "p_bonferroni": 0.0,
+   "confirmed": true
+  }
+ },
+ "secondary": {
+  "isolated_vs_colony:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_colony:benign:error": {
+   "diff": 0.027492249179900743,
+   "ci95": [
+    0.027408147092558427,
+    0.02757635126724306
+   ],
+   "p": 0.0,
+   "bh_pass": true
+  },
+  "isolated_vs_body:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_body:benign:error": {
+   "diff": 0.00937649489464907,
+   "ci95": [
+    0.008760681521198674,
+    0.009992308268099465
+   ],
+   "p": 1.3397537455517973e-120,
+   "bh_pass": true
+  },
+  "isolated_vs_shuffled:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_shuffled:benign:error": {
+   "diff": -0.022001067840916794,
+   "ci95": [
+    -0.024186932765822938,
+    -0.01981520291601065
+   ],
+   "p": 3.980337554789594e-67,
+   "bh_pass": true
+  },
+  "colony_vs_body:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "colony_vs_body:benign:error": {
+   "diff": -0.018115754285251674,
+   "ci95": [
+    -0.01868920928690319,
+    -0.017542299283600158
+   ],
+   "p": 1.6014235214587268e-262,
+   "bh_pass": true
+  },
+  "colony_vs_shuffled:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "colony_vs_shuffled:benign:error": {
+   "diff": -0.04949331702081754,
+   "ci95": [
+    -0.05166798056478406,
+    -0.04731865347685101
+   ],
+   "p": 1.5262047314593763e-192,
+   "bh_pass": true
+  },
+  "body_vs_shuffled:benign:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "body_vs_shuffled:benign:error": {
+   "diff": -0.03137756273556586,
+   "ci95": [
+    -0.0335316873026136,
+    -0.02922343816851813
+   ],
+   "p": 7.99883723433942e-114,
+   "bh_pass": true
+  },
+  "isolated_vs_colony:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_colony:hostile:error": {
+   "diff": 0.023880730390162867,
+   "ci95": [
+    0.02375922973847542,
+    0.024002231041850314
+   ],
+   "p": 0.0,
+   "bh_pass": true
+  },
+  "isolated_vs_body:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_body:hostile:error": {
+   "diff": -0.03923761293938602,
+   "ci95": [
+    -0.04067243694797086,
+    -0.037802788930801176
+   ],
+   "p": 9.853523163595882e-231,
+   "bh_pass": true
+  },
+  "isolated_vs_shuffled:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "isolated_vs_shuffled:hostile:error": {
+   "diff": -0.01730112822621601,
+   "ci95": [
+    -0.01917914512189908,
+    -0.015423111330532941
+   ],
+   "p": 1.634454375824274e-58,
+   "bh_pass": true
+  },
+  "colony_vs_body:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "colony_vs_body:hostile:error": {
+   "diff": -0.06311834332954888,
+   "ci95": [
+    -0.06446860041831069,
+    -0.06176808624078707
+   ],
+   "p": 0.0,
+   "bh_pass": true
+  },
+  "colony_vs_shuffled:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "colony_vs_shuffled:hostile:error": {
+   "diff": -0.04118185861637888,
+   "ci95": [
+    -0.04305744323046271,
+    -0.03930627400229505
+   ],
+   "p": 2.0066561148275958e-185,
+   "bh_pass": true
+  },
+  "body_vs_shuffled:hostile:survival": {
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "bh_pass": false
+  },
+  "body_vs_shuffled:hostile:error": {
+   "diff": 0.021936484713170012,
+   "ci95": [
+    0.01954978335361551,
+    0.024323186072724514
+   ],
+   "p": 2.6673685321843302e-58,
+   "bh_pass": true
+  }
+ },
+ "secondary_pass": 12,
+ "secondary_total": 24
+}
