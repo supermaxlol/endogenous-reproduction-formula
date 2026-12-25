@@ -1,106 +1,20 @@
 # Status: Proved, Partial, Open
 
-Honest accounting as of 15 December 2026, evening Dhaka. Architecture mapped;
-derivation incomplete; evidence thin. Read this before citing
-anything else in the repository. Empirical section updated
-16 December 2026 (Gate 1 holdout, Memory, completions — see
-“Empirical update: 16 December 2026” below; the formal-programme
-CI snapshot in this file is the 15 December evening state and the
-`closure-1060` branch has continued to move since).
+Architecture mapped. Derivation incomplete. Evidence thin. Read this before citing anything else in the repository. Dated empirical sections below keep their dates. Formal programme counts and build state live in the linked repository README files.
 
 ## Formal programme
 
-- Main Lean programme (interest-free productive-ownership economies,
-  extending into ESC finance, stochastic and governance extensions,
-  compute ownership): **1,136 modules pushed** on the development
-  branch, stages to 1290. The published main line is an earlier
-  release (v2.30, 961 modules, stages to 1119).
-- Labelling across 680 labelled stages, taken from the formal work
-  itself: **505 PROVED, 153 PARTIAL, 22 NEGATIVE**, zero
-  undetermined. PARTIAL means theorems are proved but a key object
-  is supplied or restricted rather than derived. Upgrading PARTIAL
-  stages means deriving the supplied objects; much of the historical
-  PARTIAL count is expected to close by citation of later stages,
-  the rest is live mathematics.
-- Companion library (open-world recursive viability): **2,039
-  audited theorems**, continuous integration green at its current
-  head, five-capacity architecture framed as testable, not axiomatic.
-  Its pre-registered real-system predictions were mostly falsified;
-  the falsifications are kept on record, and one replication claim
-  was withdrawn. A long stochastic run is excluded from its routine
-  integration checks.
-- Drafts held separate, **not integrated**: stages 1291–1316
-  (ownership versus debt, lock-in, calibration), audited and ready
-  to integrate once the base is green. Stages **1317–1416 are now
-  all drafted at full depth**, held separate and labelled PARTIAL
-  (1391–1416 completed 15 December); **none of 1317 onwards is
-  integrated**. Drafted is not verified, and verified is not
-  integrated.
-- **Continuous integration on the main development branch
-  (`closure-1060`) is not yet green.** The error surface keeps
-  rotating downstream as upstream files clear: head `c3b171c`
-  failed with 53 errors across 4 files, head `16e3b1e` with 54
-  across 5, and head `d754b78` (run 49526647366, 15 December)
-  with 31 formal error lines across 4 files —
-  MarkovGovernance (23), EndogenousIncomeExpenditureSaving (5),
-  FiniteHorizonComputeEquilibriumExistence (2),
-  ConstitutionalSafeguards (1). All four files were then fixed,
-  including the MarkovGovernance application mismatch, audit
-  passed with 0 hard failures, and the round was pushed as head
-  `179a140` with 14 test lanes resynced. Rotation is not
-  regression: each round's blockers are downstream modules the
-  previous failures were hiding. Statements found false as
-  stated during these rounds were restated and recorded for
-  the release notes, including an iff-precedence leg in
-  ComputeBudgetWalrasConsistency, a retained-distribution
-  split needing a non-negativity hypothesis, and a
-  MarkovGovernance boundary leg needing its probability pinned
-  to the unit interval. Visible errors are a floor, not a
-  total: modules downstream of failing files cannot be counted
-  until those files compile.
-  The integration verdict on `179a140` is pending; it is not
-  counted as green here, and modules downstream of the four
-  fixed files remain unmeasured until they compile.
-- **Stage compile snapshot** (STAGE_COMPILE_STATUS.md, all 270
-  stages 1147-1416, evidence from fetched lane logs 15 December
-  with lane, head and time named per row): **139 verified
-  clean, 14 failing with own-module errors, 62 blocked behind
-  a failing dependency, 2 blocked by an import duplicate
-  (1325, 1371), 51 with no lane verdict, 1 whose current file
-  changed after its clean verdict (1369), 1 documentation-only
-  (1315).** By range: 1147-1290 integrated = 108 clean,
-  4 failing (1244, 1249, 1269, 1287 — the four fixed in
-  `179a140`, verdict pending), 32 blocked; 1291-1316 = 25
-  unknown plus 1 documentation-only, audited on paper, no
-  dedicated lane yet; 1317-1366 closure drafts = 15 clean,
-  4 failing, 31 blocked; 1367-1416 = 17 clean, 6 failing,
-  1 blocked, 26 unknown (1391-1416 have no lane yet).
-  Blocked means a dependency failed first and the stage's own
-  code was never reached: it is evidence neither for nor
-  against that stage. No stage is called clean without an
-  explicit clean verdict at a named head.
-- **Draft-CI lanes a–h are catching draft errors before
-  integration.** Round 1 fixed 413 of the drafts' own errors.
-  In the latest fetched lane logs, 60 draft modules were
-  reported: 5 clean, 36 dependency-blocked by landed-base
-  failures, 19 failing with audited declarations; 38
-  deduplicated own-draft errors were logged, 33 of which have
-  candidate fixes in the draft tree that no fetched log
-  verifies yet, and the remaining 5 (stage 1369) were fixed
-  after that check. Stages 1371–1376, 1383–1386 and
-  1387–1416 have no lane verdict yet; lanes for 1397–1416 do
-  not exist yet. Draft completeness, stages 1291–1416: 126
-  notes, 125 modules (1315 doc-only), every module carrying
-  NEGATIVE material and a witness, 3,665 qualified axiom-audit
-  lines, no sorry or admit outside audit prose. A
-  SetValuedGND duplicate deduplication is prepared at
-  `9325a70` but **not pushed**, and it also carries the
-  KnifeGeneral fix.
-- **Nothing new has been published as a release.** Publication gate:
-  green full build, axiom audit, release check, manifest and
-  documentation synchronisation — then publish. Milestones are not
-  called closed before independent review returns and a release is
-  out; review is currently paused.
+This file no longer carries counts for the formal programmes. Counts change as work lands. Stale counts mislead.
+
+For current counts and build state, read the linked repository README files. The economics programme is [Lean-verified-equilibrium-existence-for-interest-free-ownership-economies](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/main/README.md). The viability programme is [cybernetics](https://github.com/supermaxlol/cybernetics/blob/main/README.md).
+
+The economics repository proves its results within the stated model class. It does not prove that every real economy fits that class. Read each theorem with its hypotheses. A result outside its stated class is not claimed.
+
+[Formula.lean](Formula.lean) takes Gamma and T as given. It does not derive them jointly on one shared economic state. Its status is PARTIAL.
+
+Labels keep their meaning here. PROVED means proved as stated. PARTIAL means a key object is supplied or restricted. OPEN means not established. NEGATIVE means a counterexample is the result.
+
+Empirical corrections stand. The memory benefit claim is withdrawn. The reflexive positive feedback benefit claim is withdrawn. The registered dwell by memory prediction failed as registered. The claim that five separate capacities are necessary also failed. See [EMPIRICAL_SYNTHESIS.md](EMPIRICAL_SYNTHESIS.md) and [REAL_DATA_RESULTS.md](REAL_DATA_RESULTS.md).
 
 ## What is established, in restricted forms
 
@@ -568,7 +482,7 @@ Step by step, as of 15 December 2026. No step is closed.
    false and the kernel is a strict subset of the domain, with an
    explicit counterexample (stage 1324). Non-emptiness for the
    joint system, with boundary characterised in full, is open.
-   Stage 1331 is drafted separate, not integrated, not released.
+   Current integration state lives in the economics repository README.
 5. **Regime kernel comparison — PARTIAL.** An economic
    instantiation draft, compiled clean standalone, proves a
    kernel regime-inclusion comparison and a contestability
@@ -603,20 +517,7 @@ Step by step, as of 15 December 2026. No step is closed.
    status: Gate 1 holdout run once and falsified in domain;
    Memory bridge measured incl. dwell; Brake/Skin/Watcher
    prediction gates remain blocked as recorded there.)*
-8. **Publication gates — NOT PASSED.** Continuous integration on
-   `closure-1060` is not yet green (head `179a140` fixing the
-   four downstream files 1244, 1249, 1269, 1287; verdict
-   pending; 139 of 270 stages verified clean in the stage
-   compile snapshot).
-   Stages 1291–1316 are drafted, audited, and ready but not
-   integrated. Stages 1317–1416 are all drafted full-depth,
-   separate, PARTIAL, none integrated. Draft-CI lanes a–h are
-   still catching errors (413 own errors fixed in round 1,
-   residual round 2 fixed, several lanes still failing or
-   base-blocked). Nothing new has been published as a release;
-   the published main line remains v2.30. Citation metadata
-   (CITATION DOI choice) remains pending the author's
-   confirmation; none is invented here.
+8. **Publication gates.** Current build and release state lives in the linked repository README files. The economics programme is [Lean-verified-equilibrium-existence-for-interest-free-ownership-economies](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/main/README.md). The viability programme is [cybernetics](https://github.com/supermaxlol/cybernetics/blob/main/README.md). No milestone is called closed before review and release. Citation metadata is not invented here.
 
 ## Coordination: single-owner working
 
