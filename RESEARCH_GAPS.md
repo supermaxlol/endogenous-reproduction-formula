@@ -225,6 +225,10 @@ present substrate.
 
 ### Nested reporting and audit lag: supported, bounded
 
+(Added 25 December 2026: with whole lenders and counties redrawn,
+Study 104 keeps its crossover but only two of its five terms pass.
+See `replication/mortgage-grouped-check/RESULTS.md`.)
+
 Study 104 supports nested-wins-global and flat-wins-local
 reporting geometry in Maine and Montana mortgage records, with
 all five registered terms passing. Study 105 supports filing lag

@@ -66,7 +66,7 @@ explicit non-claims.
 | Reflexive positive-feedback benefit | **Withdrawn** (0/6; harm grows with feedback) | Studies 38, 50, 62, 74, 86, 98 |
 | Audit, contestability, ownership form, nested-global reporting, switchable upkeep, Skin, Spotlight, upstream redesign, sparse architecture | Each **6/6 in simulation** (ordering/sign under registered contrasts) | Studies 28–100 summary |
 | Brake benefit | Conditional (3/6; pays at higher mismatch cost) | Studies 35, 47, 59, 71, 83, 95 |
-| Nested reporting crossover (flat local / nested global) | Supported in the tested task family; later replicated on real data (§2.2) | Studies 1–27; Study 104 |
+| Nested reporting crossover (flat local / nested global) | Supported in the tested task family; later replicated on real data, though less firmly once lenders are grouped (§2.2) | Studies 1–27; Study 104 |
 
 Significance in §2.1 is simulation-internal only (registered
 contrasts with multiplicity control). No simulation result is
@@ -199,7 +199,9 @@ the owner-decided relaxed tier (2026-12-16): reproduction of
 named adjacent quantities on partial deposits only; original
 full-checklist gates remain closed. F8's attenuation carries the
 declared reconstruction caveat (it was written before the original
-Study 104 code was recovered on 2026-12-24). Details: `EMPIRICAL_RESULTS_HMDA_F8.md`,
+Study 104 code was recovered on 2026-12-24). With whole lenders and
+counties redrawn, that attenuation cannot be told from chance (25
+December). Details: `EMPIRICAL_RESULTS_HMDA_F8.md`,
 `EMPIRICAL_RESULTS_F9.md`, `EMPIRICAL_RESULTS_TIER_R.md`,
 `REAL_MEASUREMENT_POSTREMAND_BRIDGE.md`.
 

@@ -474,6 +474,8 @@ Supersedes the “next” items above where they conflict. Full records:
   +0.0082 (Holm 0.025, below 0.01 floor), calibration ≈0 (fail),
   local + shuffled-grouping pass. Direction replicates at ~¼ size;
   reconstruction caveat declared. `EMPIRICAL_RESULTS_HMDA_F8.md`.
+  Added 25 December 2026: with whole lenders and counties redrawn,
+  the drop from 104 cannot be told from chance. `replication/mortgage-grouped-check/RESULTS.md`.
 - **Blocked gates reopened at Tier-R (owner decision 2026-12-16,
   option 3 = relax):** original checklists unchanged for
   confirmatory claims; new registrations measure named adjacent

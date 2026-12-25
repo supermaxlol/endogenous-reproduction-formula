@@ -151,6 +151,9 @@ permutation count was not sized to the family threshold ex ante.
 The verdict stands as registered (partial); the claim was later
 supported on a fresh holdout with all terms passable (Study 104) —
 the correct remedy was a new registration, not a post-hoc recount.
+(Added 25 December 2026: once whole lenders and counties are
+redrawn, none of the Study 102 terms pass, and Study 104 keeps two
+of its five. See `replication/mortgage-grouped-check/RESULTS.md`.)
 
 ### F9. Source-switch term (Study 103) — B/A boundary (magnitude floor)
 
