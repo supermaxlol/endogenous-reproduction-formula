@@ -1,0 +1,72 @@
+[
+ {
+  "quarter": "2011q3",
+  "status": 200,
+  "bytes": 57941919
+ },
+ {
+  "quarter": "2011q4",
+  "status": 200,
+  "bytes": 64306658
+ },
+ {
+  "quarter": "2012q1",
+  "status": 200,
+  "bytes": 85474601
+ },
+ {
+  "quarter": "2012q2",
+  "status": 200,
+  "bytes": 80075771
+ },
+ {
+  "quarter": "2012q3",
+  "status": 200,
+  "bytes": 89608234
+ },
+ {
+  "quarter": "2012q4",
+  "status": 200,
+  "bytes": 95805256
+ },
+ {
+  "quarter": "2013q1",
+  "status": 200,
+  "bytes": 99173442
+ },
+ {
+  "quarter": "2013q2",
+  "status": 200,
+  "bytes": 96917655
+ },
+ {
+  "quarter": "2013q3",
+  "status": 200,
+  "bytes": 98355005
+ },
+ {
+  "quarter": "2013q4",
+  "status": 200,
+  "bytes": 92335773
+ },
+ {
+  "quarter": "2014q1",
+  "status": 200,
+  "bytes": 102843522
+ },
+ {
+  "quarter": "2014q2",
+  "status": 200,
+  "bytes": 85032839
+ },
+ {
+  "quarter": "2014q3",
+  "status": 200,
+  "bytes": 87408142
+ },
+ {
+  "quarter": "2014q4",
+  "status": 200,
+  "bytes": 87639973
+ }
+]

@@ -1,0 +1,7 @@
+# SEC source members and filtered rows: re-fetchable from the URLs and byte
+# sizes in extraction_log.json, num_extraction_log.json and archive_sizes*.json.
+data/
+# large derived tables, reproducible from the code and the logs
+cohort113*.csv
+amendments113*.csv
+results/pairs113.csv
