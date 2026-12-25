@@ -186,9 +186,11 @@ controls beside primaries; bridges are not benefits.
   reread-at-every-compaction instruction, also wired into
   `~/CLAUDE.md` and the five-organ README).
 
-## T11 — Decisive prospective win: EOIR post-remand confirmatory — DRAFT CODING NOW, RUN ON NEXT EDITION
+## T11 — Decisive prospective win: EOIR post-remand confirmatory — ON HOLD (2026-12-23)
 
-- **Status:** plan set 2026-12-16 (`ADDRESS_ALL_PLAN.md` W1);
+- **On hold since 2026-12-23.** No run is planned. The text below is the
+  plan as it stood before the hold.
+- **Status (2026-12-16):** plan set 2026-12-16 (`ADDRESS_ALL_PLAN.md` W1);
   coding draft written (`REAL_MEASUREMENT_POSTREMAND_CONFIRMATORY_DRAFT.md`),
   hash/run gated on next edition.
   Coding frozen-draft from successor dictionary sets (decided-only
@@ -223,7 +225,8 @@ controls beside primaries; bridges are not benefits.
   2026-12-24 and added in `replication/studies-001-106/` (RC-001 is a
   different study, packaged separately; F8 is still described as a
   reconstruction). Permanent DOI published 2026-12-24:
-  `10.5281/zenodo.25603800`. Open:
+  `10.5281/zenodo.25603800`. Version 1.1.0 published 2026-12-25:
+  `10.5281/zenodo.25619455`. Open:
   OWRV counts 2,039 committed vs 3,473 working-copy — build/audit
   then commit or revert; STAGE_COMPILE_STATUS recount owner-side.
 
@@ -236,9 +239,10 @@ controls beside primaries; bridges are not benefits.
   (completed programme cannot be a Registered Report). Needs
   positioning vs Lambert–Kussell/George/Moens prior art.
 
-## T16 — Paper B: specificity-falsification synthesis — READY TO DRAFT
+## T16 — Paper B: specificity-falsification synthesis — DRAFT WRITTEN, AUTHOR REVIEW
 
-- **Status:** plan set 2026-12-16 (W5). EOIR×2/HMDA/SEC/payment/
+- **Status:** first full draft written 2026-12-24, second draft
+  2026-12-25. Not submitted. Plan set 2026-12-16 (W5). EOIR×2/HMDA/SEC/payment/
   source-switch synthesis for *PLOS Biology* Meta-Research Articles.
   Conditioned on T14 only, which is done (DOI
   `10.5281/zenodo.25603800`). No longer waits for T11 (changed
@@ -278,7 +282,7 @@ controls beside primaries; bridges are not benefits.
 - [ ] T13: Skin protocol costed + partner search (owner go/no-go)
 - [ ] T13: Watcher subset lineage-recovery feasibility test
 - [ ] T13: Brake design only until lab partner exists
-- [x] T14: DOI minted for replication package, `10.5281/zenodo.25603800` (original code for Studies 1 to 106 recovered 2026-12-24)
+- [x] T14: DOI minted for replication package, `10.5281/zenodo.25603800`; version 1.1.0 is `10.5281/zenodo.25619455` (original code for Studies 1 to 106 recovered 2026-12-24)
 - [ ] T15: Paper A (memory) draft → PLOS Comput Biol / eLife
 - [ ] T16: Paper B (meta-research): first full draft written 2026-12-24; author review, then submission
 - [ ] T17: LLMSimulate keys revoked + history filtered (owner); consciousness re-copy on remount

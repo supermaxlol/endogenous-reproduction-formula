@@ -1,6 +1,8 @@
 # Public replication package (added 2026-12-16)
 
-**Permanent copy:** version 1.0.0 is on Zenodo,
+**Permanent copy:** version 1.1.0 is on Zenodo,
+[10.5281/zenodo.25619455](https://doi.org/10.5281/zenodo.25619455).
+Version 1.0.0 is still there,
 [10.5281/zenodo.25603800](https://doi.org/10.5281/zenodo.25603800).
 
 Purpose: close the Q1-reproducibility gap identified in the
@@ -27,14 +29,15 @@ the frozen registrations and results docs in this repo.
   for each. Its own README says what was checked and how to rerun.
 - `fund-price-test/` (added 2026-12-24): the detailed plan,
   amendment, script and result behind `REAL_DATA_RESULTS.md`.
-  Not in the Zenodo version 1.0.0.
+  In the Zenodo version 1.1.0, not in 1.0.0.
 - `mortgage-grouped-check/` (added 2026-12-25): the plan and script
   for redoing the error ranges of the three mortgage tests by whole
   lender and county, and the result. The plan was saved here (commit
-  `d19e12f`) before any result. Not in the Zenodo version 1.0.0.
+  `d19e12f`) before any result. In the Zenodo version
+  1.1.0, not in 1.0.0.
 - `farm-tenancy-test/` (added 2026-12-24): the script and result
-  behind `REAL_MEASUREMENT_GATE2_PAYMENT.md`. Not in the Zenodo
-  version 1.0.0.
+  behind `REAL_MEASUREMENT_GATE2_PAYMENT.md`. In the Zenodo
+  version 1.1.0, not in 1.0.0.
 - `radcad-rc001/` — the RC-001 radCAD study harness located
   locally (2026-11-16): `src_rc_study001/`
   (model/analysis/sweeps), `tests/`, `scripts/`, README,
