@@ -36,6 +36,33 @@ Results
   kernel in general; the kernel can be a proper subset.
 - Non-vacuity witness: an explicit identity system where kernel,
   buffer, path and Vstar hypotheses all hold at once.
+- Joint correspondence (M2, 2026-12-25): Gamma assembled from four
+  actors on one shared state. A household budget that must cover the
+  worst-case maintenance bill and the cost of enforcement, a firm
+  feasibility bound, supplier participation (maintain only where the
+  claim is recognised), and a government constraint. Admissible means
+  every actor's constraint holds at the same state.
+- T2b: doing nothing is always admissible, so non-emptiness alone is
+  cheap; the correspondence contains a MAINTAINING action exactly when
+  3 <= K + F and 1 <= K (both directions proved). Settlement is exact:
+  funds after, plus consumption, maintenance and enforcement, equal
+  funds before plus output.
+- Endogenous rules: R' = R or recognise, proved to persist once in
+  force and to be adopted by recognition. Claims accumulate one per
+  period. Unmaintained capital falls by one unit a period.
+- T3: the two-owner sprint (K = 3, two holders of the withdrawal
+  right, recognition and rule in force) lies in the robust kernel
+  against every disturbance; and a boundary state with K = 1 lies in
+  Vstar but outside the kernel, because no admissible action can
+  cover the worst draw. The kernel is a proper subset here too.
+- T4: an open-world recursive-viability interface in core Lean, with
+  any correspondence system as an instance; a recursively safe set is
+  inside the robust kernel, and the joint invariant is such a set.
+  One-step unfolding of the robust kernel holds in the sufficient
+  direction, and in both directions where the correspondence admits
+  at most one action per state.
+- Ownership as a rights bundle: each owner holds every right except
+  alienation, and that bundle is consistent.
 
 Emergence note. Nothing in step mentions the path, the kernel, or any
 higher-level pattern. Iterating one local transition generates the
@@ -50,18 +77,29 @@ Built on
   EMERGENCE.md, MEANING.md, AGENCY.md, ECONOMY.md,
   FAILURE_AND_REMEDY.md, STATUS.md.
 
-Status: PARTIAL. This is the abstract formula with its kernel theory,
-one counterexample and one witness. It is not the joint economic
-model: Gamma and T are parameters here, not derived from household,
-firm, supplier and governance optimisation on one shared state; rules
-do not yet evolve endogenously; ownership is a component, not yet a
-rights bundle; no empirical claim is made.
+Status: PARTIAL. The abstract formula, its kernel theory, one
+counterexample and one witness, and now a joint correspondence built
+from four actors on one shared state, with endogenous rules, a rights
+bundle, a kernel witness and a kernel boundary.
+
+What is still not done, stated plainly. The actors satisfy
+constraints; they do not maximise objectives, so this is feasibility
+and participation, not equilibrium. The numbers in the joint model are
+small integers chosen to make the arithmetic exact, not calibrated
+quantities. The coordinational leg asks for two holders of the
+withdrawal right, which is a modelling choice written down as such and
+not a derived fact. The general converse of one-step kernel unfolding
+needs a compactness argument and is not claimed. No empirical claim is
+made here: the empirical record is in the EMPIRICAL files, and the
+test that would discriminate the recognition leg (T11) is on hold.
 
 Not claimed
 - That the kernel is non-empty for any real economy.
 - That any particular Gamma or T is the right one.
 - Consciousness, five-organ necessity, or broad ownership emerging
   without design.
+- That the joint actors optimise, or that the joint kernel witness
+  describes any real economy.
 -/
 namespace EndogenousReproduction
 
@@ -775,6 +813,441 @@ theorem corrWitness_kernel (s : Nat) :
   | succ n ih =>
     refine ⟨ih s, () , trivial, fun _ => ih s⟩
 
+/-- M2 step 6 (2026-12-25): the actor-indexed joint correspondence.
+Until here Gamma was a parameter. Here it is assembled from four
+actors moving on one shared state: a household that consumes, a
+firm that produces, a supplier that decides whether to maintain,
+and a government that decides whether to recognise claims. An
+action is admissible exactly when every actor's own constraint
+holds at the same state, so Gamma is derived from the state and
+not supplied to it.
+
+What is derived: feasibility, the budget, supplier participation
+and the cost of enforcement. What is NOT derived: optimisation.
+The actors satisfy constraints; they do not maximise objectives.
+That step, and any welfare claim, remains open. -/
+inductive Actor where
+  | household
+  | firm
+  | supplier
+  | government
+  deriving DecidableEq
+
+/-- One joint action, one component per actor. -/
+structure JointAction where
+  consume : Nat
+  produce : Nat
+  maintain : Bool
+  recognise : Bool
+
+/-- The shared state the four actors move on: capital, financial
+stock, outstanding claims, the number of agents holding the
+withdrawal right, whether claims are recognised, and the rule in
+force. -/
+structure JointState where
+  capital : Nat
+  funds : Nat
+  claims : Nat
+  owners : Nat
+  recognised : Bool
+  rules : Bool
+
+/-- The maintenance bill actually paid: 1 in a good draw, 2 in a
+bad one. The disturbance is the draw. -/
+def maintenanceCost (a : JointAction) (xi : Bool) : Nat :=
+  if a.maintain then (if xi then 2 else 1) else 0
+
+/-- The bill the plan must cover: the worst draw, not the average
+one. This is what makes the kernel robust rather than hopeful. -/
+def worstMaintenance (a : JointAction) : Nat :=
+  if a.maintain then 2 else 0
+
+/-- Recognition is not free: enforcing a recognised claim costs
+one unit. An institution that records nothing costs nothing and
+also maintains nothing. -/
+def enforcementCost (a : JointAction) : Nat :=
+  if a.recognise then 1 else 0
+
+theorem maintenanceCost_le_worst (a : JointAction) (xi : Bool) :
+    maintenanceCost a xi <= worstMaintenance a := by
+  unfold maintenanceCost worstMaintenance
+  cases a.maintain <;> cases xi <;> simp
+
+/-- Each actor's own constraint at a shared state. -/
+def actorConstraint (s : JointState) (a : JointAction) : Actor -> Prop
+  | Actor.household =>
+      a.consume + worstMaintenance a + enforcementCost a <= s.capital + s.funds
+  | Actor.firm => a.produce <= s.capital
+  | Actor.supplier => a.maintain = true -> a.recognise = true
+  | Actor.government => a.recognise = true -> 1 <= s.capital
+
+/-- The joint correspondence: admissible iff every actor's
+constraint holds at the same state. -/
+def jointGamma (s : JointState) (a : JointAction) : Prop :=
+  ∀ i : Actor, actorConstraint s a i
+
+/-- Stage 1, produce: output equals capital and is added to the
+financial stock; unmaintained capital falls by one unit. -/
+def produceStage (s : JointState) (a : JointAction) : JointState :=
+  { s with funds := s.funds + s.capital,
+           capital := if a.maintain then s.capital else s.capital - 1 }
+
+/-- Stage 2, recognise: the government's decision is recorded. -/
+def recogniseStage (s : JointState) (a : JointAction) : JointState :=
+  { s with recognised := a.recognise }
+
+/-- Stage 3, rights: a claim is created each period and the
+withdrawal right is not alienated. -/
+def rightsStage (s : JointState) : JointState :=
+  { s with claims := s.claims + 1 }
+
+/-- Stage 4, finance: consumption, maintenance and enforcement are
+paid out of the financial stock. -/
+def financeStage (s : JointState) (a : JointAction) (xi : Bool) : JointState :=
+  { s with funds := s.funds - a.consume - maintenanceCost a xi - enforcementCost a }
+
+/-- Stage 5, settle: the rule update Psi. A rule in force stays in
+force, and recognition adopts it. Rules are not a parameter of the
+system; they are a component of the state the system writes to. -/
+def settleStage (s : JointState) (a : JointAction) : JointState :=
+  { s with rules := s.rules || a.recognise }
+
+/-- T = settle . finance . rights . recognise . produce. -/
+def jointTransition (s : JointState) (a : JointAction) (xi : Bool) : JointState :=
+  settleStage (financeStage (rightsStage (recogniseStage (produceStage s a) a)) a xi) a
+
+def jointSystem : CorrSystem JointState JointAction Bool where
+  actions := jointGamma
+  transition := jointTransition
+
+/-- T2b, feasibility: from any state with at least three units of
+capital the joint correspondence is non-empty. The witness pays
+the worst-case maintenance bill and the enforcement cost, and
+consumes the rest. -/
+def jointWitnessAction (s : JointState) : JointAction where
+  consume := s.capital - 3
+  produce := s.capital
+  maintain := true
+  recognise := true
+
+theorem jointGamma_nonempty (s : JointState) (h : 3 <= s.capital) :
+    jointGamma s (jointWitnessAction s) := by
+  intro i
+  cases i <;>
+    simp [actorConstraint, jointWitnessAction, worstMaintenance,
+      enforcementCost] <;> omega
+
+/-- Nonemptiness on its own is cheap: doing nothing is admissible
+at every state. The content of T2b is therefore not that Gamma is
+non-empty but which actions it contains. -/
+def idleAction : JointAction where
+  consume := 0
+  produce := 0
+  maintain := false
+  recognise := false
+
+theorem jointGamma_idle (s : JointState) : jointGamma s idleAction := by
+  intro i
+  cases i <;>
+    simp [actorConstraint, idleAction, worstMaintenance, enforcementCost]
+
+/-- The leanest maintaining action: consume nothing, maintain, and
+recognise. -/
+def maintainingAction : JointAction where
+  consume := 0
+  produce := 0
+  maintain := true
+  recognise := true
+
+/-- T2b, both directions: the joint correspondence contains a
+maintaining action exactly when the state can cover the worst-case
+maintenance bill and the enforcement cost together, and has
+something to enforce a claim over. Budget, participation and
+recognition are jointly satisfiable precisely under that
+condition. -/
+theorem joint_maintaining_iff (s : JointState) :
+    (∃ a, jointGamma s a ∧ a.maintain = true) <->
+      (3 <= s.capital + s.funds ∧ 1 <= s.capital) := by
+  constructor
+  · rintro ⟨a, ha, hm⟩
+    have hr := ha Actor.supplier hm
+    have hg := ha Actor.government hr
+    have hb := ha Actor.household
+    simp only [actorConstraint, worstMaintenance, enforcementCost, hm, hr,
+      ite_true] at hb
+    exact ⟨by omega, hg⟩
+  · rintro ⟨hc, hk⟩
+    refine ⟨maintainingAction, ?_, rfl⟩
+    intro i
+    cases i <;>
+      simp [actorConstraint, maintainingAction, worstMaintenance,
+        enforcementCost] <;> omega
+
+/-- T2b, conservation: for an admissible action nothing is settled
+out of nothing. What the financial stock holds afterwards, plus
+consumption, maintenance and enforcement, is exactly what it held
+before plus this period's output. -/
+theorem joint_settlement_exact (s : JointState) (a : JointAction)
+    (h : jointGamma s a) (xi : Bool) :
+    (jointTransition s a xi).funds + a.consume + maintenanceCost a xi
+        + enforcementCost a
+      = s.funds + s.capital := by
+  have hb := h Actor.household
+  have hm := maintenanceCost_le_worst a xi
+  simp only [actorConstraint] at hb
+  simp only [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, produceStage]
+  omega
+
+/-- T2b, participation: the supplier maintains only where the
+claim is recognised, so maintenance and recognition cannot come
+apart. -/
+theorem joint_participation (s : JointState) (a : JointAction)
+    (h : jointGamma s a) (hm : a.maintain = true) (xi : Bool) :
+    a.recognise = true ∧ (jointTransition s a xi).recognised = true := by
+  have hr := h Actor.supplier hm
+  refine ⟨hr, ?_⟩
+  simp [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, hr]
+
+/-- Endogenous rule update: a rule in force stays in force. -/
+theorem joint_rules_persist (s : JointState) (a : JointAction) (xi : Bool)
+    (h : s.rules = true) : (jointTransition s a xi).rules = true := by
+  simp [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, produceStage, h]
+
+/-- Endogenous rule update: recognition adopts the rule, whatever
+was in force before. -/
+theorem joint_rules_adopt (s : JointState) (a : JointAction) (xi : Bool)
+    (h : a.recognise = true) : (jointTransition s a xi).rules = true := by
+  simp [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, produceStage, h]
+
+/-- Claims accumulate one per period, whatever else happens. -/
+theorem joint_claims_accumulate (s : JointState) (a : JointAction) (xi : Bool) :
+    (jointTransition s a xi).claims = s.claims + 1 := by
+  simp [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, produceStage]
+
+/-- Without maintenance, capital falls. -/
+theorem joint_unmaintained_decays (s : JointState) (a : JointAction) (xi : Bool)
+    (h : a.maintain = false) :
+    (jointTransition s a xi).capital = s.capital - 1 := by
+  simp [jointTransition, settleStage, financeStage, rightsStage,
+    recogniseStage, produceStage, h]
+
+/-- Viability for the joint state. The physical leg needs capital,
+the financial leg needs something to pay with, the institutional
+leg needs a rule in force, and the coordinational leg needs more
+than one agent holding the withdrawal right. The last is a
+modelling choice, written down as such: it encodes the claim that
+reproduction cannot depend on a single agent's consent. It is not
+derived here. -/
+def jointViability : Viability JointState where
+  physical := fun s => 1 <= s.capital
+  financial := fun s => 1 <= s.funds + s.capital
+  institutional := fun s => s.rules = true
+  coordinational := fun s => 2 <= s.owners
+
+/-- The candidate invariant: enough capital to pay the worst draw
+and the enforcement cost, recognition in force, the rule in force,
+and at least two owners. -/
+def jointInvariant (s : JointState) : Prop :=
+  3 <= s.capital ∧ s.recognised = true ∧ s.rules = true ∧ 2 <= s.owners
+
+theorem jointInvariant_vstar (s : JointState) (h : jointInvariant s) :
+    vstar jointViability s := by
+  obtain ⟨hk, -, hr, ho⟩ := h
+  refine ⟨?_, ?_, hr, ho⟩
+  · show 1 <= s.capital
+    omega
+  · show 1 <= s.funds + s.capital
+    omega
+
+/-- The invariant is robust: the witness action keeps every
+disturbance inside it. -/
+theorem jointInvariant_robustPre (s : JointState) (h : jointInvariant s) :
+    robustPre jointSystem jointInvariant s := by
+  obtain ⟨hk, -, hr, ho⟩ := h
+  refine ⟨jointWitnessAction s, jointGamma_nonempty s hk, fun xi => ?_⟩
+  show jointInvariant (jointTransition s (jointWitnessAction s) xi)
+  have hc : (jointTransition s (jointWitnessAction s) xi).capital = s.capital := by
+    simp [jointTransition, settleStage, financeStage, rightsStage,
+      recogniseStage, produceStage, jointWitnessAction]
+  have hw : (jointTransition s (jointWitnessAction s) xi).owners = s.owners := by
+    simp [jointTransition, settleStage, financeStage, rightsStage,
+      recogniseStage, produceStage, jointWitnessAction]
+  have hrec : (jointTransition s (jointWitnessAction s) xi).recognised = true := by
+    simp [jointTransition, settleStage, financeStage, rightsStage,
+      recogniseStage, produceStage, jointWitnessAction]
+  have hru : (jointTransition s (jointWitnessAction s) xi).rules = true := by
+    simp [jointTransition, settleStage, financeStage, rightsStage,
+      recogniseStage, produceStage, jointWitnessAction]
+  exact ⟨by rw [hc]; exact hk, hrec, hru, by rw [hw]; exact ho⟩
+
+/-- T3, the two-owner witness: any state with three units of
+capital, recognition and the rule in force, and two owners, lies
+in the robust viability kernel of the joint system. The economy
+reproduces itself against every disturbance, period after period,
+with no agent outside the model supplying anything. -/
+theorem joint_two_owner_kernel (s : JointState) (h : jointInvariant s) :
+    kernelR jointSystem jointViability s :=
+  kernelR_greatest jointSystem jointViability jointInvariant
+    jointInvariant_vstar jointInvariant_robustPre s h
+
+/-- A concrete sprint: capital 3, no financial stock, one claim,
+two owners, recognised, rule in force. -/
+def twoOwnerState : JointState where
+  capital := 3
+  funds := 0
+  claims := 1
+  owners := 2
+  recognised := true
+  rules := true
+
+theorem twoOwnerState_kernel :
+    kernelR jointSystem jointViability twoOwnerState :=
+  joint_two_owner_kernel twoOwnerState ⟨by decide, rfl, rfl, by decide⟩
+
+/-- T3, the boundary: viable today, outside the kernel. With one
+unit of capital and nothing in the financial stock, every
+admissible action must skip maintenance, because the worst-case
+bill plus enforcement cannot be covered. Capital then falls to
+zero and the physical leg fails. The state satisfies Vstar and is
+not in the kernel, so here too the kernel is a proper subset. -/
+def boundaryState : JointState where
+  capital := 1
+  funds := 0
+  claims := 0
+  owners := 2
+  recognised := true
+  rules := true
+
+theorem joint_boundary_not_kernel :
+    vstar jointViability boundaryState ∧
+      ¬ kernelR jointSystem jointViability boundaryState := by
+  constructor
+  · exact ⟨Nat.le_refl 1, Nat.le_refl 1, rfl, Nat.le_refl 2⟩
+  · intro h
+    obtain ⟨a, ha, hall⟩ := (h 1).2
+    have hb := ha Actor.household
+    simp only [actorConstraint, boundaryState] at hb
+    have hnext := (hall true).1
+    cases hm : a.maintain with
+    | true =>
+        simp only [worstMaintenance, hm, ite_true] at hb
+        omega
+    | false =>
+        simp [jointSystem, jointTransition, settleStage, financeStage,
+          rightsStage, recogniseStage, produceStage, boundaryState, hm,
+          jointViability] at hnext
+
+/-- A single-owner economy is outside Vstar by the coordinational
+leg, so it is outside the kernel whatever its capital. -/
+theorem joint_single_owner_not_vstar (s : JointState) (h : s.owners <= 1) :
+    ¬ vstar jointViability s := by
+  intro hv
+  have := hv.2.2.2
+  simp [jointViability] at this
+  omega
+
+/-- Ownership as a bundle: each of the first `n` agents holds every
+right over the asset except alienation. Nobody can sell the
+economy out from under its owners, which is what the
+coordinational leg asks for. -/
+def ownerBundle (n : Nat) : RightsBundle Nat Unit :=
+  fun _ agent r => agent < n ∧ r ≠ BundleRight.alienation
+
+theorem ownerBundle_consistent (n : Nat) : BundleConsistent (ownerBundle n) :=
+  fun _ _ h => absurd rfl h.2
+
+theorem ownerBundle_two_withdraw :
+    ownerBundle 2 () 0 BundleRight.withdrawal ∧
+      ownerBundle 2 () 1 BundleRight.withdrawal := by
+  constructor <;> exact ⟨by decide, by decide⟩
+
+/-- M3 / T4 (2026-12-25): the open-world recursive-viability
+interface, stated here in core Lean so the joint system can be
+read in its terms. A set is recursively safe when every state in
+it is safe now and has an admissible action keeping every
+disturbance inside the set. -/
+structure OwrvSystem (S A Xi : Type) where
+  safe : S -> Prop
+  admissible : S -> A -> Prop
+  next : S -> A -> Xi -> S
+
+def OwrvRecursive {S A Xi : Type} (o : OwrvSystem S A Xi)
+    (B : S -> Prop) : Prop :=
+  ∀ s, B s -> o.safe s ∧ ∃ a, o.admissible s a ∧ ∀ xi, B (o.next s a xi)
+
+/-- Any correspondence system with a viability requirement is such
+an interface. -/
+def ofCorr {S A Xi : Type} (sys : CorrSystem S A Xi) (v : Viability S) :
+    OwrvSystem S A Xi where
+  safe := vstar v
+  admissible := sys.actions
+  next := sys.transition
+
+/-- T4: recursive safety instantiates to the robust kernel. Every
+recursively safe set of the interface built from a correspondence
+system lies inside that system's kernel, which is the greatest
+such set. -/
+theorem owrvRecursive_subset_kernelR {S A Xi : Type}
+    (sys : CorrSystem S A Xi) (v : Viability S) (B : S -> Prop)
+    (h : OwrvRecursive (ofCorr sys v) B) (s : S) (hs : B s) :
+    kernelR sys v s :=
+  kernelR_greatest sys v B (fun t ht => (h t ht).1)
+    (fun t ht => (h t ht).2) s hs
+
+/-- The joint invariant read as recursive safety. -/
+theorem joint_invariant_recursive :
+    OwrvRecursive (ofCorr jointSystem jointViability) jointInvariant :=
+  fun s hs => ⟨jointInvariant_vstar s hs, jointInvariant_robustPre s hs⟩
+
+/-- The two-owner witness again, this time through the interface,
+which is what makes the instantiation more than a definition. -/
+theorem joint_two_owner_kernel_via_owrv (s : JointState)
+    (h : jointInvariant s) : kernelR jointSystem jointViability s :=
+  owrvRecursive_subset_kernelR jointSystem jointViability jointInvariant
+    joint_invariant_recursive s h
+
+/-- One-step unfolding for the robust kernel, sufficient direction:
+viable now, plus one admissible action whose every disturbance
+lands in the kernel, puts the state in the kernel. -/
+theorem kernelR_unfold_sufficient {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) (s : S) (hv : vstar v s)
+    (h : ∃ a, sys.actions s a ∧
+      ∀ xi, kernelR sys v (sys.transition s a xi)) :
+    kernelR sys v s := by
+  intro n
+  induction n with
+  | zero => exact hv
+  | succ n ih =>
+    obtain ⟨a, ha, hall⟩ := h
+    exact ⟨ih, a, ha, fun xi => hall xi n⟩
+
+/-- The converse needs one action to work at every horizon at
+once, which in general requires a compactness argument. Where the
+correspondence admits at most one action per state it is
+immediate, and that covers the embedded deterministic system. -/
+theorem kernelR_unfold_of_unique {S A Xi : Type} (sys : CorrSystem S A Xi)
+    (v : Viability S) (pick : S -> A)
+    (huniq : ∀ (s : S) (a : A), sys.actions s a -> a = pick s)
+    (s : S) (h : kernelR sys v s) :
+    vstar v s ∧ sys.actions s (pick s) ∧
+      ∀ xi, kernelR sys v (sys.transition s (pick s) xi) := by
+  refine ⟨h 0, ?_, ?_⟩
+  · obtain ⟨a, ha, -⟩ := (h 1).2
+    have hp := huniq s a ha
+    rw [← hp]
+    exact ha
+  · intro xi n
+    obtain ⟨a, ha, hall⟩ := (h (n + 1)).2
+    have hp := huniq s a ha
+    rw [← hp]
+    exact hall xi
+
+
 end EndogenousReproduction
 
 #print axioms EndogenousReproduction.EconomicState
@@ -866,3 +1339,52 @@ end EndogenousReproduction
 #print axioms EndogenousReproduction.corrWitness
 #print axioms EndogenousReproduction.trivialViability
 #print axioms EndogenousReproduction.corrWitness_kernel
+#print axioms EndogenousReproduction.Actor
+#print axioms EndogenousReproduction.JointAction
+#print axioms EndogenousReproduction.JointState
+#print axioms EndogenousReproduction.maintenanceCost
+#print axioms EndogenousReproduction.worstMaintenance
+#print axioms EndogenousReproduction.enforcementCost
+#print axioms EndogenousReproduction.maintenanceCost_le_worst
+#print axioms EndogenousReproduction.actorConstraint
+#print axioms EndogenousReproduction.jointGamma
+#print axioms EndogenousReproduction.produceStage
+#print axioms EndogenousReproduction.recogniseStage
+#print axioms EndogenousReproduction.rightsStage
+#print axioms EndogenousReproduction.financeStage
+#print axioms EndogenousReproduction.settleStage
+#print axioms EndogenousReproduction.jointTransition
+#print axioms EndogenousReproduction.jointSystem
+#print axioms EndogenousReproduction.jointWitnessAction
+#print axioms EndogenousReproduction.jointGamma_nonempty
+#print axioms EndogenousReproduction.idleAction
+#print axioms EndogenousReproduction.maintainingAction
+#print axioms EndogenousReproduction.jointGamma_idle
+#print axioms EndogenousReproduction.joint_maintaining_iff
+#print axioms EndogenousReproduction.joint_settlement_exact
+#print axioms EndogenousReproduction.joint_participation
+#print axioms EndogenousReproduction.joint_rules_persist
+#print axioms EndogenousReproduction.joint_rules_adopt
+#print axioms EndogenousReproduction.joint_claims_accumulate
+#print axioms EndogenousReproduction.joint_unmaintained_decays
+#print axioms EndogenousReproduction.jointViability
+#print axioms EndogenousReproduction.jointInvariant
+#print axioms EndogenousReproduction.jointInvariant_vstar
+#print axioms EndogenousReproduction.jointInvariant_robustPre
+#print axioms EndogenousReproduction.joint_two_owner_kernel
+#print axioms EndogenousReproduction.twoOwnerState
+#print axioms EndogenousReproduction.twoOwnerState_kernel
+#print axioms EndogenousReproduction.boundaryState
+#print axioms EndogenousReproduction.joint_boundary_not_kernel
+#print axioms EndogenousReproduction.joint_single_owner_not_vstar
+#print axioms EndogenousReproduction.ownerBundle
+#print axioms EndogenousReproduction.ownerBundle_consistent
+#print axioms EndogenousReproduction.ownerBundle_two_withdraw
+#print axioms EndogenousReproduction.OwrvSystem
+#print axioms EndogenousReproduction.OwrvRecursive
+#print axioms EndogenousReproduction.ofCorr
+#print axioms EndogenousReproduction.owrvRecursive_subset_kernelR
+#print axioms EndogenousReproduction.joint_invariant_recursive
+#print axioms EndogenousReproduction.joint_two_owner_kernel_via_owrv
+#print axioms EndogenousReproduction.kernelR_unfold_sufficient
+#print axioms EndogenousReproduction.kernelR_unfold_of_unique

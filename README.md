@@ -102,11 +102,11 @@ For current counts and build state, read the linked repository README files. The
 
 The economics repository proves its results within the stated model class. It does not prove that every real economy fits that class. Read each theorem with its hypotheses. A result outside its stated class is not claimed.
 
-[Formula.lean](Formula.lean) takes Gamma and T as given. It does not derive them jointly on one shared economic state. Its status is PARTIAL. The abstract recursion is formalised. The joint economic derivation remains open.
+[Formula.lean](Formula.lean) now derives Gamma jointly: four actors (household, firm, supplier, government) constrain one shared state, rules update inside the transition, ownership appears as a rights bundle, and the robust kernel has both a two-owner witness and a boundary state outside it. Its status is still PARTIAL. The actors satisfy constraints; they do not maximise objectives, and nothing is calibrated. Equilibrium from optimisation remains open.
 
 Empirical testing has corrected the programme. The memory benefit claim is withdrawn. The reflexive positive feedback benefit claim is withdrawn. The registered dwell by memory prediction failed as registered. The claim that five separate capacities are necessary also failed. See [EMPIRICAL_SYNTHESIS.md](EMPIRICAL_SYNTHESIS.md) and [REAL_DATA_RESULTS.md](REAL_DATA_RESULTS.md). See [STATUS.md](STATUS.md) for the full accounting.
 
-Open pieces remain. Rules are not yet fully endogenous. Ownership is not yet a full rights bundle in the joint model. One joint derived action map on one shared state is not yet closed. Real measurement remains the longest pole. Nothing in this repository should be read as claiming more than that.
+Open pieces remain. The joint action map, endogenous rules and the rights bundle are now in the Lean file; what is open there is optimisation, calibration and the Mathlib port. Real measurement remains the longest pole. Nothing in this repository should be read as claiming more than that.
 
 ## Method
 
@@ -129,5 +129,10 @@ characterisation, buffer, upstream agency, relational meaning, the
 two-economies counterexample (K = 100 maintained against decay
 100 * (9/10)^t), a NEGATIVE showing whole-domain closure is false, and
 a non-vacuity witness. It compiles with `lean Formula.lean` and its
-axiom audit uses only standard axioms. Status PARTIAL: Gamma and T are
-parameters there, not yet derived jointly on one shared economic state.
+axiom audit uses only standard axioms (138 audited declarations, no
+sorryAx, no choice). It also holds the joint correspondence: actors,
+per-actor constraints, the five-stage transition with its endogenous
+rule update, the two-owner kernel witness, the kernel boundary, and
+the recursive-viability interface. Status PARTIAL: the actors satisfy
+constraints rather than maximise objectives, and nothing is
+calibrated.

@@ -72,16 +72,36 @@ deterministic one.
 - **T2a (supplier derivation):** in the two-owner example,
   maintenance choice from the participation inequality
   reproduces maintain/decay divergence (replaces constant γ).
-- **T2b (joint feasibility):** Γ(s) nonempty iff budget +
-  participation + recognition constraints mutually satisfiable
-  (state the condition; prove both directions where possible).
-- **T3 (kernel):** explicit non-trivial reproducing trajectory
-  (two-sector/two-owner sprint with numbers) in kernelR;
-  boundary: exhibit a V* state outside kernelR (proper subset,
-  generalising `negative_vstar_not_subset_kernel`).
-- **T4 (OWRV instantiation):** map (state→OWRV agent state,
-  Γ→policy correspondence, upkeep→capability cost) and prove
-  OWRV kernel lemmas apply — shared theorems, not vocabulary.
+- **T2b (joint feasibility): DONE 2026-12-25.** `jointGamma_idle`
+  shows non-emptiness alone is cheap (doing nothing is always
+  admissible), so the content is which actions Γ holds.
+  `joint_maintaining_iff` proves both directions: Γ(s) contains a
+  maintaining action iff `3 ≤ K + F` and `1 ≤ K`, that is iff the
+  budget covers the worst-case maintenance bill plus enforcement and
+  there is something to enforce a claim over. `joint_settlement_exact`
+  proves settlement is exact: funds after, plus consumption,
+  maintenance and enforcement, equal funds before plus output.
+- **T3 (kernel): DONE 2026-12-25.** `twoOwnerState_kernel` puts the
+  sprint (K = 3, F = 0, two holders of the withdrawal right,
+  recognition and rule in force) in `kernelR jointSystem
+  jointViability`, through `joint_two_owner_kernel` and
+  `kernelR_greatest`. `joint_boundary_not_kernel` exhibits K = 1,
+  F = 0 inside V* and outside the kernel, because no admissible action
+  covers the worst draw. `joint_single_owner_not_vstar` records that a
+  single-owner economy fails the coordinational leg by construction,
+  which is a modelling choice, not a derived fact.
+- **T4 (OWRV instantiation): DONE in core 2026-12-25.**
+  `OwrvSystem` / `OwrvRecursive` state the recursive-viability
+  interface in core Lean; `ofCorr` makes any correspondence system an
+  instance; `owrvRecursive_subset_kernelR` proves a recursively safe
+  set lies inside the robust kernel, and `joint_invariant_recursive`
+  plus `joint_two_owner_kernel_via_owrv` reach the same witness
+  through the interface, so the link is a shared theorem rather than
+  shared vocabulary. `kernelR_unfold_sufficient` and
+  `kernelR_unfold_of_unique` give the unfolding law that OWRV's
+  `recursive_iff` has in the Mathlib library; the general converse
+  needs compactness and is not claimed. The Mathlib port into
+  `cybernetics` is still to do, by owner-lane rules.
 - **T5 (empirical link):** T11 post-remand test is the
   discriminating prediction for the recognition/contestability
   leg; failure stays failure.
@@ -97,3 +117,12 @@ deterministic one.
 5. Sprint witness (T3) with arithmetic trajectory; boundary
    counterexample. Each step compiles core-only first;
    Mathlib port only after core proofs close.
+
+**Implementation status 2026-12-25.** Steps 1-5 are in
+`Formula.lean`, core Lean 4.35.0, no Mathlib: `lean Formula.lean`
+exits 0 with 138 audited declarations, no `sorryAx` and no choice.
+What this does NOT give: the actors satisfy constraints and do not
+maximise objectives, so there is no equilibrium or welfare claim; the
+integers are chosen for exact arithmetic, not calibrated; the two-owner
+requirement in the coordinational leg is a modelling choice; and T5
+(the empirical link) stays on hold with T11.

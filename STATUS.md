@@ -10,7 +10,7 @@ For current counts and build state, read the linked repository README files. The
 
 The economics repository proves its results within the stated model class. It does not prove that every real economy fits that class. Read each theorem with its hypotheses. A result outside its stated class is not claimed.
 
-[Formula.lean](Formula.lean) takes Gamma and T as given. It does not derive them jointly on one shared economic state. Its status is PARTIAL.
+[Formula.lean](Formula.lean) now derives Gamma jointly: four actors (household, firm, supplier, government) constrain one shared state, rules update inside the transition, ownership appears as a rights bundle, and the robust kernel has both a two-owner witness and a boundary state outside it. Its status is still PARTIAL. The actors satisfy constraints; they do not maximise objectives, and nothing is calibrated.
 
 Labels keep their meaning here. PROVED means proved as stated. PARTIAL means a key object is supplied or restricted. OPEN means not established. NEGATIVE means a counterexample is the result.
 
@@ -548,5 +548,8 @@ of what remains.
 [Formula.lean](Formula.lean) in this repository formalises the
 Shehzad Equation — the whole formula together as one standalone core-Lean file: kernel theory,
 counterexample, NEGATIVE and witness included, compiled and
-axiom-audited. It is the abstract formula, PARTIAL as labelled in its
-header; it does not close the joint economic model listed above.
+axiom-audited. As of 2026-12-25 it also holds the joint
+correspondence (M2) and the recursive-viability instantiation (T4):
+138 audited declarations, no sorryAx, no choice. It stays PARTIAL as
+labelled in its header, because the actors satisfy constraints instead
+of maximising objectives and nothing in it is calibrated.

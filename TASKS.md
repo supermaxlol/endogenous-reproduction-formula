@@ -199,13 +199,21 @@ controls beside primaries; bridges are not benefits.
   when the next EOIR edition lands (fileshare 520 on 2026-12-16).
   Bridge feasibility done (91%/85% linked). No tuning to bridge shares.
 
-## T12 — Join OWRV ↔ economy Lean empires — M1 DONE (owner-lane rules for port)
+## T12 — Join OWRV ↔ economy Lean empires — M1–M4 DONE in core Lean (Mathlib port open)
 
-- **Status:** plan set 2026-12-16 (W2). Work in `~/Desktop/cybernetics`
-  (OWRV) first: Nayebi↔OWRV average-case/pathwise bridge theorem
-  candidate; joint Γ + endogenous R + Schlager–Ostrom Ω bundle +
-  kernel nonempty/boundary on integrated state. Port to
-  `closure-1060` only when idle, by owner rules. No theorem claimed yet.
+- **Status:** core join CLOSED 2026-12-25 in `Formula.lean`. M1
+  correspondence Γ and robust Pre (2026-12-16); M2 joint actor-indexed
+  Γ with per-actor constraints, five-stage T, endogenous rule update
+  and exact settlement; T2b both directions (`joint_maintaining_iff`);
+  T3 two-owner kernel witness and V* boundary outside the kernel; T4
+  recursive-viability interface with the witness reached through it.
+  `lean Formula.lean` exits 0: 138 audited declarations, 0 sorryAx, 0
+  choice. See `M2_JOINT_GAMMA_SPEC.md` for the per-theorem map.
+- **Not claimed:** optimisation (actors satisfy constraints, they do
+  not maximise), calibration, the general converse of kernel
+  unfolding, and anything empirical. T5 stays on hold with T11.
+- **Open:** Mathlib port into `~/Desktop/cybernetics` (`closure-1060`
+  only when idle, owner-lane rules) and the Nayebi↔OWRV bridge.
 
 ## T13 — Gate data acquisition (Skin first) — PROTOCOL STAGE
 
@@ -277,7 +285,7 @@ controls beside primaries; bridges are not benefits.
 - [ ] T12: OWRV build verdict → freeze commit/tag/push (baseline-2039 already tagged)
 - [ ] T12: central theorems + foundational paper published with freeze
 - [ ] T12: independent review commissioned; generality list executed in order
-- [ ] T12: M1–M5 join (correspondence Γ, robust Pre, endogenous economy, kernel, OWRV-in-economy)
+- [x] T12: M1–M5 join (correspondence Γ, robust Pre, endogenous economy, kernel, OWRV-in-economy) — core Lean done 2026-12-25 in `Formula.lean` (138 audited, 0 sorryAx, 0 choice); Mathlib port into `cybernetics` still open
 - [ ] T11: post-remand coding draft frozen; run on next EOIR edition is ON HOLD (2026-12-23)
 - [ ] T13: Skin protocol costed + partner search (owner go/no-go)
 - [ ] T13: Watcher subset lineage-recovery feasibility test
