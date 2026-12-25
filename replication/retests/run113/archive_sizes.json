@@ -1,0 +1,162 @@
+[
+ {
+  "quarter": "2015q1",
+  "status": 200,
+  "bytes": 98944359
+ },
+ {
+  "quarter": "2015q2",
+  "status": 200,
+  "bytes": 78908272
+ },
+ {
+  "quarter": "2015q3",
+  "status": 200,
+  "bytes": 82751989
+ },
+ {
+  "quarter": "2015q4",
+  "status": 200,
+  "bytes": 83007568
+ },
+ {
+  "quarter": "2016q1",
+  "status": 200,
+  "bytes": 95470843
+ },
+ {
+  "quarter": "2016q2",
+  "status": 200,
+  "bytes": 73848835
+ },
+ {
+  "quarter": "2016q3",
+  "status": 200,
+  "bytes": 71116399
+ },
+ {
+  "quarter": "2016q4",
+  "status": 200,
+  "bytes": 79400707
+ },
+ {
+  "quarter": "2017q1",
+  "status": 200,
+  "bytes": 92433981
+ },
+ {
+  "quarter": "2017q2",
+  "status": 200,
+  "bytes": 71429748
+ },
+ {
+  "quarter": "2017q3",
+  "status": 200,
+  "bytes": 74356472
+ },
+ {
+  "quarter": "2017q4",
+  "status": 200,
+  "bytes": 76051784
+ },
+ {
+  "quarter": "2018q1",
+  "status": 200,
+  "bytes": 93176693
+ },
+ {
+  "quarter": "2018q2",
+  "status": 200,
+  "bytes": 91972487
+ },
+ {
+  "quarter": "2018q3",
+  "status": 200,
+  "bytes": 87202498
+ },
+ {
+  "quarter": "2018q4",
+  "status": 200,
+  "bytes": 62895777
+ },
+ {
+  "quarter": "2019q1",
+  "status": 200,
+  "bytes": 95895180
+ },
+ {
+  "quarter": "2019q2",
+  "status": 200,
+  "bytes": 90155728
+ },
+ {
+  "quarter": "2019q3",
+  "status": 200,
+  "bytes": 89829588
+ },
+ {
+  "quarter": "2019q4",
+  "status": 200,
+  "bytes": 98753299
+ },
+ {
+  "quarter": "2020q1",
+  "status": 200,
+  "bytes": 96584608
+ },
+ {
+  "quarter": "2020q2",
+  "status": 200,
+  "bytes": 82008710
+ },
+ {
+  "quarter": "2020q3",
+  "status": 200,
+  "bytes": 87582976
+ },
+ {
+  "quarter": "2020q4",
+  "status": 200,
+  "bytes": 89811373
+ },
+ {
+  "quarter": "2021q1",
+  "status": 200,
+  "bytes": 97900752
+ },
+ {
+  "quarter": "2021q2",
+  "status": 200,
+  "bytes": 90864175
+ },
+ {
+  "quarter": "2021q3",
+  "status": 200,
+  "bytes": 97252395
+ },
+ {
+  "quarter": "2021q4",
+  "status": 200,
+  "bytes": 102642081
+ },
+ {
+  "quarter": "2022q1",
+  "status": 200,
+  "bytes": 103669919
+ },
+ {
+  "quarter": "2022q2",
+  "status": 200,
+  "bytes": 97089251
+ },
+ {
+  "quarter": "2022q3",
+  "status": 200,
+  "bytes": 97589396
+ },
+ {
+  "quarter": "2022q4",
+  "status": 200,
+  "bytes": 111091525
+ }
+]
