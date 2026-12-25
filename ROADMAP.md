@@ -4,36 +4,17 @@ Sequence matters. No automatic extension: each block starts when the
 previous gate passes, not when drafting gets ahead of verification.
 Drafting ahead is allowed; integration and publication are gated.
 
-## Now: stabilise and publish
+## Now
 
-1. Continuous integration to green on the development branch:
-   fetch verdict, fix per file in parallel, audit before every push,
-   resync parallel test lanes, repeat. Verify lane verdicts are real
-   code errors, not infrastructure, before trusting them. As of
-   15 December 2026, evening Dhaka: `closure-1060` head
-   `179a140` fixes the four failing integrated stages 1244,
-   1249, 1269 and 1287 (31 error lines at the previous head
-   `d754b78`); its verdict is pending and it is not counted as
-   green. Stage compile snapshot (STAGE_COMPILE_STATUS.md, 270
-   stages 1147-1416): 139 verified clean, 14 failing with
-   own-module errors, 62 blocked behind a dependency, 2 blocked
-   by an import duplicate, 51 with no lane verdict, 1 changed
-   after its clean verdict, 1 documentation-only. Fixing the
-   four integrated stages is the highest-leverage step: it
-   unblocks 32 integrated stages behind them. Draft-CI lanes
-   a–h are catching draft errors before integration: 413 own
-   errors fixed in round 1, residual round-2 errors fixed, lanes
-   resynced across 19 heads, several lanes still failing or
-   base-blocked (SetValuedGND duplicate deduplication prepared at
-   `9325a70`, not pushed, carrying the KnifeGeneral fix). The
-   batch-d / test-4 main lane has been green at times; that
-   verdict covers only its batch.
-2. Integrate stages 1291–1316 in order once the base is green
-   (one stage is documentation only), compile, fix to error-free.
-3. Publish: manifest and axiom-log synchronisation from a full build
-   log, documentation refresh, release notes with every strengthened
-   hypothesis and restated statement listed, release checks passing,
-   then release. Tell readers only when it is actually out.
+This file does not carry current counts. It does not carry current build state. Both change as work lands.
+
+For current counts and build state, read the linked repository README files. The economics programme is [Lean-verified-equilibrium-existence-for-interest-free-ownership-economies](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/main/README.md). The viability programme is [cybernetics](https://github.com/supermaxlol/cybernetics/blob/main/README.md).
+
+The economics repository proves its results within the stated model class. It does not prove that every real economy fits that class.
+
+[Formula.lean](Formula.lean) takes Gamma and T as given. Its status is PARTIAL. Joint derivation on one shared economic state remains open.
+
+Publish only after the gates pass. Tell readers only when a release is actually out.
 
 ## Shehzad Equation completion plan
 
@@ -86,18 +67,11 @@ earlier ones.
    arrangements and compared with simpler models. Gate: the
    prediction is pre-registered in the repository, the test is
    reproducible, and failures are kept on record.
-8. **Publication gates.** Continuous integration green on the
-   development branch; stages 1291–1316 integrated in order and
-   error-free; closure programme integrated in milestone order to
-   1331 and beyond; manifest and axiom-log synchronisation from a
-   full build log; release checks passing; then publish. Gate:
-   nothing is announced as published before it is out, and no
-   milestone is called closed before review and release.
+8. **Publication gates.** Build green. Manifest and axiom log in sync. Release checks passing. Then publish. Current state lives in the linked repository README files. Nothing is announced as published before it is out. No milestone is called closed before review and release.
 
 ## Closure programme 1317–1366
 
-Drafted separate; integration only on the author's word, in
-milestone order:
+Historical milestone order. Current integration state lives in the economics repository README.
 
 - 1317–1321 deterministic endogenous core: canonical state,
   household and firm optimality binding, factor-price clearing,
@@ -119,8 +93,7 @@ milestone order:
 
 ## Two-sector two-owner sprint
 
-After stabilisation and the 1291–1316 publication: a small complete
-model — two sectors, two owners — where state, derived actions,
+A small complete model. Two sectors. Two owners. State, derived actions,
 transition, kernel, and capture can all be exhibited jointly with
 numbers. The sprint is the discriminating test of whether the pieces
 compose. Design exists; construction has not started.
@@ -136,20 +109,7 @@ rebuilding; supplied-versus-derived tables; preserve negatives;
 separate formal proof, simulation, and empirical work; every
 milestone independently publishable.
 
-Intermediate recorded roadmaps — general production, human economy,
-monetary system, ownership finance, decentralised coordination,
-macro and crises, public and ecological, international, empirical,
-implementation (1367–1416); post-wage branch with primary stopping
-point at its transition milestone (1417–1466) — are planning
-baseline in the same sense. Drafting ahead of the sequence was
-authorised on 15 December 2026, and as of 16:30 Dhaka that day
-stages **1317–1416 are all drafted at full depth**, held separate
-and labelled PARTIAL (1391–1416 completed that day), run through
-draft-CI lanes a–h to catch errors; **none of 1317 onwards is
-integrated**, and stages 1291–1316 remain audited, ready, and
-separate until the base is green. Nothing new has been published;
-the CITATION DOI choice remains pending. Drafting ahead changes
-nothing about integration or publication gates.
+Intermediate recorded roadmaps are planning baseline. They are not current status. Current status lives in the linked repository README files and in [STATUS.md](STATUS.md).
 
 ## Empirical track, in parallel
 

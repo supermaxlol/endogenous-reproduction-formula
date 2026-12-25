@@ -77,20 +77,36 @@ not handed to it from outside.
 | [STATUS.md](STATUS.md) | Honest status: proved, partial, open |
 | [ROADMAP.md](ROADMAP.md) | Closure, two-sector model, TEER gates |
 | [GLOSSARY.md](GLOSSARY.md) | Terms defined once |
+| [INTEGRATED_MODEL.md](INTEGRATED_MODEL.md) | Integrated model and retained mechanisms |
+| [EMPIRICAL_SYNTHESIS.md](EMPIRICAL_SYNTHESIS.md) | Registered empirical results. Failures and withdrawals included |
+| [REAL_DATA_RESULTS.md](REAL_DATA_RESULTS.md) | Dwell by memory test on real fund data |
+| [REAL_MEASUREMENT_VALIDATION.md](REAL_MEASUREMENT_VALIDATION.md) | Real measurement design after the simulation studies |
+| [STUDIES_28_100_SUMMARY.md](STUDIES_28_100_SUMMARY.md) | Integrated model variations. Simulation only |
+| [RESEARCH_GAPS.md](RESEARCH_GAPS.md) | Open gaps and next discriminating tests |
+| [FALSIFICATION_AND_LITREVIEW_MAP.md](FALSIFICATION_AND_LITREVIEW_MAP.md) | Falsification studies and literature reviews |
+| [PRIOR_ART_GAPS.md](PRIOR_ART_GAPS.md) | Prior art check on the identified gaps |
+| [M2_JOINT_GAMMA_SPEC.md](M2_JOINT_GAMMA_SPEC.md) | Specification for joint Gamma derivation |
+| [MASTER_PLAN.md](MASTER_PLAN.md) | Plan for closing the identified gaps |
+| [PROGRAMME_SYSTEM.md](PROGRAMME_SYSTEM.md) | Programme control system |
+| [TASKS.md](TASKS.md) | Empirical task queue and blocked gates |
+| [PAPER_A_DRAFT.md](PAPER_A_DRAFT.md) | Working manuscript draft. Not for submission |
+| [replication/README.md](replication/README.md) | Public replication package |
 
-## Honest status in one paragraph
+## Honest status
 
-The architecture is mapped. The derivation is incomplete and the
-evidence is thin. Formal work: 1,136 Lean modules pushed in the main
-programme (stages to 1290), labelled 505 PROVED / 153 PARTIAL /
-22 NEGATIVE across 680 labelled stages; a companion library with
-2,039 audited theorems; drafts for stages 1291–1366 held separate and
-not integrated. Continuous integration is not yet green on the main
-branch and nothing new has been published as a release. Open pieces:
-endogenous rules, ownership as rights bundles, a joint derived action
-map on one shared state, ablation evidence, and empirical contact.
-See [STATUS.md](STATUS.md). Nothing in this repository should be read
-as claiming more than that.
+The architecture is mapped. The derivation is incomplete. The evidence is thin.
+
+This repository states the formula. It also records the tests and the corrections. It does not carry current counts for the formal programmes. Counts change as work lands. Stale counts mislead.
+
+For current counts and build state, read the linked repository README files. The economics programme is [Lean-verified-equilibrium-existence-for-interest-free-ownership-economies](https://github.com/supermaxlol/Lean-verified-equilibrium-existence-for-interest-free-ownership-economies/blob/main/README.md). The viability programme is [cybernetics](https://github.com/supermaxlol/cybernetics/blob/main/README.md).
+
+The economics repository proves its results within the stated model class. It does not prove that every real economy fits that class. Read each theorem with its hypotheses. A result outside its stated class is not claimed.
+
+[Formula.lean](Formula.lean) takes Gamma and T as given. It does not derive them jointly on one shared economic state. Its status is PARTIAL. The abstract recursion is formalised. The joint economic derivation remains open.
+
+Empirical testing has corrected the programme. The memory benefit claim is withdrawn. The reflexive positive feedback benefit claim is withdrawn. The registered dwell by memory prediction failed as registered. The claim that five separate capacities are necessary also failed. See [EMPIRICAL_SYNTHESIS.md](EMPIRICAL_SYNTHESIS.md) and [REAL_DATA_RESULTS.md](REAL_DATA_RESULTS.md). See [STATUS.md](STATUS.md) for the full accounting.
+
+Open pieces remain. Rules are not yet fully endogenous. Ownership is not yet a full rights bundle in the joint model. One joint derived action map on one shared state is not yet closed. Real measurement remains the longest pole. Nothing in this repository should be read as claiming more than that.
 
 ## Method
 
