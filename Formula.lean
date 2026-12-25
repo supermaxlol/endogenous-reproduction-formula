@@ -1248,6 +1248,151 @@ theorem kernelR_unfold_of_unique {S A Xi : Type} (sys : CorrSystem S A Xi)
     exact hall xi
 
 
+/-! Maximising over the joint correspondence itself (shared-state
+remainder). The abstract finite-list maximiser
+(`JointGammaMaximising.lean`, branch
+`closure-next47-maximising-gamma`) does not apply to `jointGamma`:
+its admissible list is supplied, not proved equal to the
+correspondence. This section closes that identification for one
+stated objective, consumption, over the whole correspondence at a
+shared state, and prices maintenance exactly.
+
+Headline: a consumption-maximising admissible action exists at
+every shared state, and every such maximiser skips maintenance and
+recognition, so capital falls by one unit under every disturbance
+(`joint_unmaintained_decays`, reused). Maximising consumption over
+`jointGamma` alone therefore does not reproduce the economy: the
+objective, not feasibility, is what must change. Among maintaining
+admissible actions the best consumption is exactly three units
+less -- the worst-case maintenance bill plus the enforcement cost
+-- and that bound is attained whenever a maintaining action is
+admissible at all (`joint_maintaining_iff`, reused for the
+condition).
+
+NEGATIVE: no consumption maximiser maintains, at any state; the
+maintaining optimum is strictly below the unconstrained optimum
+whenever both exist. Dropping the maintenance requirement is
+exactly what buys the extra three units.
+
+Non-vacuity: at `twoOwnerState` the maximiser consumes 3, does not
+maintain, and capital falls to 2; the maintaining optimum consumes
+0 there.
+
+Status: PARTIAL. The objective (consumption) is supplied, not
+derived from preferences or welfare; the other actors' objectives,
+a maximiser for an arbitrary objective over `jointGamma`, any
+equilibrium or clearing claim, and M5 remain open. -/
+
+/-- Admissibility bounds consumption by the shared state's
+resources: the household leg of `jointGamma`. -/
+theorem consume_le_of_jointGamma (s : JointState) (a : JointAction)
+    (h : jointGamma s a) : a.consume <= s.capital + s.funds := by
+  have hb := h Actor.household
+  simp only [actorConstraint] at hb
+  omega
+
+/-- The consumption-maximising action: consume everything, produce
+at capacity, maintain nothing, recognise nothing. -/
+def consumptionMaximiser (s : JointState) : JointAction where
+  consume := s.capital + s.funds
+  produce := s.capital
+  maintain := false
+  recognise := false
+
+theorem consumptionMaximiser_admissible (s : JointState) :
+    jointGamma s (consumptionMaximiser s) := by
+  intro i
+  cases i <;>
+    simp [actorConstraint, consumptionMaximiser, worstMaintenance,
+      enforcementCost]
+
+/-- A consumption maximiser over the whole joint correspondence
+exists at every shared state -- no supplied finite list. -/
+theorem exists_consumption_maximiser (s : JointState) :
+    ∃ a, jointGamma s a ∧
+      ∀ b, jointGamma s b -> b.consume <= a.consume :=
+  ⟨consumptionMaximiser s, consumptionMaximiser_admissible s,
+    fun b hb => consume_le_of_jointGamma s b hb⟩
+
+/-- NEGATIVE / conflict: every consumption-maximising admissible
+action skips maintenance and recognition, and capital falls by one
+unit under every disturbance. Consumption maximisation over
+`jointGamma` alone does not reproduce the economy. -/
+theorem consumption_maximiser_no_maintenance_NEGATIVE
+    (s : JointState) (a : JointAction) (h : jointGamma s a)
+    (hmax : ∀ b, jointGamma s b -> b.consume <= a.consume) :
+    a.maintain = false ∧ a.recognise = false ∧
+      ∀ xi, (jointTransition s a xi).capital = s.capital - 1 := by
+  have hge := hmax (consumptionMaximiser s)
+    (consumptionMaximiser_admissible s)
+  have hle := consume_le_of_jointGamma s a h
+  have hb := h Actor.household
+  simp only [actorConstraint, consumptionMaximiser] at hb hge
+  have hm : a.maintain = false := by
+    cases hmv : a.maintain with
+    | false => rfl
+    | true =>
+        simp [worstMaintenance, hmv] at hb
+        omega
+  have hr : a.recognise = false := by
+    cases hrv : a.recognise with
+    | false => rfl
+    | true =>
+        simp [enforcementCost, hrv] at hb
+        omega
+  exact ⟨hm, hr, fun xi => joint_unmaintained_decays s a xi hm⟩
+
+/-- The maintaining optimum: consume everything left after the
+worst-case maintenance bill and the enforcement cost. -/
+def maintainingMaximiser (s : JointState) : JointAction where
+  consume := s.capital + s.funds - 3
+  produce := s.capital
+  maintain := true
+  recognise := true
+
+/-- Maintenance costs exactly three units of consumption: whenever
+a maintaining action is admissible at all, the maintaining optimum
+is admissible, no maintaining admissible action consumes more, and
+it consumes exactly three less than the unconstrained maximiser. -/
+theorem maintaining_optimum_costs_three (s : JointState)
+    (hc : 3 <= s.capital + s.funds) (hk : 1 <= s.capital) :
+    jointGamma s (maintainingMaximiser s) ∧
+    (∀ b, jointGamma s b -> b.maintain = true ->
+      b.consume <= (maintainingMaximiser s).consume) ∧
+    (consumptionMaximiser s).consume =
+      (maintainingMaximiser s).consume + 3 := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro i
+    cases i <;>
+      simp [actorConstraint, maintainingMaximiser, worstMaintenance,
+        enforcementCost] <;> omega
+  · intro b hb hbm
+    have hbb := hb Actor.household
+    have hr := hb Actor.supplier hbm
+    simp only [actorConstraint, maintainingMaximiser, worstMaintenance,
+      enforcementCost, hbm, hr, ite_true] at hbb ⊢
+    omega
+  · simp [consumptionMaximiser, maintainingMaximiser]
+    omega
+
+/-- Non-vacuity at the landed two-owner witness state: the
+consumption maximiser consumes 3 and capital falls to 2, while the
+maintaining optimum consumes 0 -- the three-unit price, concretely. -/
+theorem maximiser_witness_twoOwnerState :
+    (consumptionMaximiser twoOwnerState).consume = 3 ∧
+    (maintainingMaximiser twoOwnerState).consume = 0 ∧
+    ∀ xi, (jointTransition twoOwnerState
+      (consumptionMaximiser twoOwnerState) xi).capital = 2 := by
+  obtain ⟨-, -, hdecay⟩ :=
+    consumption_maximiser_no_maintenance_NEGATIVE twoOwnerState
+      (consumptionMaximiser twoOwnerState)
+      (consumptionMaximiser_admissible twoOwnerState)
+      (fun b hb => consume_le_of_jointGamma twoOwnerState b hb)
+  refine ⟨rfl, rfl, fun xi => ?_⟩
+  rw [hdecay xi]
+  rfl
+
+
 end EndogenousReproduction
 
 #print axioms EndogenousReproduction.EconomicState
@@ -1388,3 +1533,11 @@ end EndogenousReproduction
 #print axioms EndogenousReproduction.joint_two_owner_kernel_via_owrv
 #print axioms EndogenousReproduction.kernelR_unfold_sufficient
 #print axioms EndogenousReproduction.kernelR_unfold_of_unique
+#print axioms EndogenousReproduction.consume_le_of_jointGamma
+#print axioms EndogenousReproduction.consumptionMaximiser
+#print axioms EndogenousReproduction.consumptionMaximiser_admissible
+#print axioms EndogenousReproduction.exists_consumption_maximiser
+#print axioms EndogenousReproduction.consumption_maximiser_no_maintenance_NEGATIVE
+#print axioms EndogenousReproduction.maintainingMaximiser
+#print axioms EndogenousReproduction.maintaining_optimum_costs_three
+#print axioms EndogenousReproduction.maximiser_witness_twoOwnerState
