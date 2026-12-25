@@ -215,6 +215,21 @@ controls beside primaries; bridges are not benefits.
 - **Open:** Mathlib port into `~/Desktop/cybernetics` (`closure-1060`
   only when idle, owner-lane rules) and the Nayebi↔OWRV bridge.
 
+## T14 — Retest plan for the case-series claims — PLAN WRITTEN 2026-12-25
+
+- **Status:** `RETEST_PLAN_2026-12-25.md` written before any new download.
+  Runnable retests: filings 105 on unused quarters (about 900 numeric-change
+  events, 12x the information, companies held out); the mortgage crossover
+  nationwide with whole lenders held out (SE 0.0173 to 0.0052, about 280
+  equal-sized lenders against 25); stress genes 103 in other species with the
+  species as the held-out unit. Blocked: a memory design that separates
+  dilution from elapsed time (needs lab access, margin to be stated).
+  Closed: the court question as designed (about 800x the government group) and
+  the farm claim (about 130 villages against 8). Nothing downloaded, nothing
+  run, no new outcome seen.
+- **Next:** report file names, sources and byte sizes, get the download
+  approved, then register each retest with thresholds and grouping fixed.
+
 ## T13 — Gate data acquisition (Skin first) — PROTOCOL STAGE
 
 - **Status:** Skin protocol **FROZEN 2026-12-17** by owner approval,
