@@ -713,6 +713,44 @@ def run_final(n_boot=2000, n_perm=999):
         shuffled_max=float(shuf_diffs.max()),
         empirical_p=float((1 + (shuf_diffs >= delta).sum()) / (n_perm + 1)))
 
+    # A stricter form of the same control, added before any value was matched
+    # (see ADDENDUM_1_113.md). The registered control scrambles the lag column
+    # in the holdout only and keeps the coefficients fitted on the real lag, so
+    # its null expectation drifts away from zero when the competitor's AUC sits
+    # away from 0.5. Here the lag is permuted within the same cells in both
+    # halves and the full model is refitted, so no coefficient fitted on the
+    # real lag survives. The registered control stays the one the stop rule
+    # reads; this one is reported beside it.
+    tr_cell = pd.Series(list(zip(train["form"].values, train["afs_cat"].values)))
+    tr_pos = [np.asarray(v) for v in tr_cell.groupby(tr_cell).indices.values()]
+    y_tr = train["y_num"].values
+    z_tr = Xtr_f[:, lag_idx].copy()
+    rng2 = np.random.default_rng(SEED + 1)
+    n_refit = min(n_perm, 200)
+    refit_diffs = []
+    for _ in range(n_refit):
+        ztr, zte = z_tr.copy(), z_te.copy()
+        for pos in tr_pos:
+            if len(pos) > 1:
+                ztr[pos] = rng2.permutation(z_tr[pos])
+        for pos in cell_pos:
+            if len(pos) > 1:
+                zte[pos] = rng2.permutation(z_te[pos])
+        Xtr_p, Xte_p = Xtr_f.copy(), Xte_f.copy()
+        Xtr_p[:, lag_idx] = ztr
+        Xte_p[:, lag_idx] = zte
+        bp, _ = fit_logistic(Xtr_p, y_tr)
+        refit_diffs.append(auc(y_te, Xte_p @ bp) - base_auc_s)
+    refit_diffs = np.array(refit_diffs)
+    R["shuffled_lag_control_refit"] = dict(
+        permutations=int(n_refit), level="form by filer-status cell",
+        permuted_in="both halves, model refitted", true_auc_diff=float(delta),
+        shuffled_mean=float(refit_diffs.mean()),
+        shuffled_sd=float(refit_diffs.std(ddof=1)),
+        shuffled_p95=float(np.percentile(refit_diffs, 95)),
+        shuffled_max=float(refit_diffs.max()),
+        empirical_p=float((1 + (refit_diffs >= delta).sum()) / (n_refit + 1)))
+
     # shuffled linkage control
     amend = pd.read_csv(os.path.join(HERE, "amendments113.csv"),
                         dtype={"cik": str, "period": str})

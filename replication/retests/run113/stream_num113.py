@@ -8,9 +8,12 @@ import hashlib, json, os, sys, time, zlib
 from concurrent.futures import ThreadPoolExecutor
 import pandas as pd
 import requests
-from extract_members import HEADERS, member_range, range_get
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
+from extract_members import HEADERS, member_range, range_get
+
 CHUNK = 8 * 1024 * 1024
 WORKERS = 8
 KEPT_COLS = ["adsh", "tag", "version", "ddate", "qtrs", "uom",
