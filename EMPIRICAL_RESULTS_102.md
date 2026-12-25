@@ -2,6 +2,12 @@
 
 Author: Shehzad Ahmed, Dhaka, 15 December 2026.
 
+**Added 25 December 2026.** The error ranges below redraw single
+applications. When whole lenders and counties are redrawn instead, neither
+of the two terms that passed still passes, and both ranges include zero.
+See `replication/mortgage-grouped-check/RESULTS.md`. The registered
+outcome is not relabelled.
+
 ## Verdict: partial — crossover confirmed, strong form not established
 
 This study is the concrete run of prediction B-P2 from the

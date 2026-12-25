@@ -4,6 +4,9 @@ Corrected 24 December 2026: the mortgage row in 2.2 (it gave Study 102's
 crossover as its global gain), the reading of the court tests in 2.3, and
 item 1 of section 3. No result changed.
 
+Added 25 December 2026: the mortgage rows now note a later check that
+redraws whole lenders and counties. Registered outcomes are unchanged.
+
 **Status: synthesis draft.** This document consolidates completed,
 registered empirical work only. It introduces no new analysis and no
 new claims. Every number below appears in the cited results document;
@@ -74,7 +77,7 @@ evidence about any real system.
 | Domain | Finding | Verdict / status |
 |---|---|---|
 | SEC filings (101, 105) | Correction linkage beats shuffled (2.82% vs 1.662%); audit-lag AUC gain +0.0221 (101, coefficient fails multiplicity) and **+0.0492 on fresh cohort (105, Holm passes)**; latency↔value-change ρ = +0.363 | **Supported** (fresh-cohort replication; 75 events caveat in 105) |
-| HMDA reporting (102, 104) | Crossover +0.0326 (102) / +0.0528 (104) AUC; nested gain in global +0.0175 (102, fails correction) / +0.0357 (104); flat gain in local +0.0151 / +0.0171; all five registered terms pass on fresh holdout (104) | 102 partial, 104 **supported** (ranking/crossover only, that substrate); a third test (F8) was partial. Intervals treat applications as independent, with no grouping by lender or county, so they are probably too narrow |
+| HMDA reporting (102, 104) | Crossover +0.0326 (102) / +0.0528 (104) AUC; nested gain in global +0.0175 (102, fails correction) / +0.0357 (104); flat gain in local +0.0151 / +0.0171; all five registered terms pass on fresh holdout (104) | 102 partial, 104 **supported** (ranking/crossover only, that substrate); a third test (F8) was partial. These intervals treat applications as independent. Redrawing whole lenders and counties (25 Dec, not registered in advance of the tests) makes them 2 to 5 times wider: 104 keeps its crossover (corrected p 0.0064) but loses three other terms; 102 keeps none of its passes (`replication/mortgage-grouped-check/RESULTS.md`) |
 | Stress/source-switch (103) | Stress selective impairment +0.303 pass; source-switch +0.034 vs 0.05 floor fail | Mixed, as registered |
 | Spotlight allocation (106 + Mori completion) | Reallocation L1 0.456 vs 1.804 shuffled (p = 0.001); named classes within-L1 0.177 vs between 0.418 (permutation p = 0/2000) | **Measured** (bridge; batch caveat, no cross-file claim) |
 | Brake gain (106 + Granados completion) | Hog1 peak 1.61× vs 1.07× control (Holm p = 0.0002); replicates 14.68 vs 15.08 (publisher scale); derived 1.6122 reproduced exactly | **Measured** (n = 2 replicates; prediction gate blocked, §4) |
@@ -182,7 +185,7 @@ external-record), not filter improvements.
 
 | Study | Verdict | Key numbers |
 |---|---|---|
-| F8 HMDA durability replication, NH/ID 2024→2025 (fresh states) | **PARTIAL — strong form not supported** | Crossover +0.0129 (Holm 0.0013, below 0.02 floor; Study 104 was +0.0528); global +0.0082 (below floor); calibration ≈0; shuffled-grouping passes at 5,000 perms |
+| F8 HMDA durability replication, NH/ID 2024→2025 (fresh states) | **PARTIAL — strong form not supported** | Crossover +0.0129 (Holm 0.0013, below 0.02 floor; Study 104 was +0.0528); global +0.0082 (below floor); calibration ≈0; shuffled-grouping passes at 5,000 perms. With whole lenders and counties redrawn, only the shuffle term still passes, and the drop from 104 is 1.7 standard errors, so it cannot be told from chance (`replication/mortgage-grouped-check/RESULTS.md`) |
 | F9 proteome source-switch replication (Schmidt 2016) | **FAIL at registered size** | Delta +0.0020 [0.0009, 0.0030] vs 0.034 floor (Study 103 observed); permutation p=0.0005 (floor); competitor r≈0.97 ceiling |
 | W-R Watcher Tier-R (author-tracked SOS matrices) | **Reproduction PASS** | α Gluaa 0.0300 > Glu 0.0209 > Gly 0.0145 /h, CI-separated; WT ~10× lower |
 | S-R Skin Tier-R (Holden Fig. S2) | Bridge failure | Red double-extraction disagreement 0.82–1.51 vs ±0.02 |

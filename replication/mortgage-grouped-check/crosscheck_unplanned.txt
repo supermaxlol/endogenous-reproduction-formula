@@ -1,0 +1,4 @@
+104 crossover row/lender/county [0.0056, 0.0173, 0.0076]
+104 global_auc row/lender/county [0.0052, 0.0158, 0.0075]
+104 local_auc row/lender/county [0.0021, 0.0063, 0.0024]
+104 crossover 0.052799

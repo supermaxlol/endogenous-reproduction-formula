@@ -1,5 +1,12 @@
 # Empirical Results — F8 HMDA durability replication of Study 104
 
+**Added 25 December 2026.** The error ranges below redraw single
+applications. When whole lenders and counties are redrawn instead, only
+the shuffled-label term still passes, and the drop from Study 104 cannot
+be told apart from chance.
+See `replication/mortgage-grouped-check/RESULTS.md`. The registered
+outcome is not relabelled.
+
 Author: Shehzad Ahmed, Dhaka, 16 December 2026. Registered before
 analysis: `PREREGISTRATION_HMDA_F8.md` (formula repo, commit
 `cd761d3`). Script `eoir-data/scripts/hmda104_replication.py`

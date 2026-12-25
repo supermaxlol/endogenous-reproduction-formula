@@ -1,0 +1,573 @@
+{
+ "numpy": "1.26.3",
+ "pandas": "2.2.2",
+ "tests": {
+  "102": {
+   "data_hashes": {
+    "hmda_vt_wy_2022.csv": "2ad7a03696c5a7fc98cc15a854f165360b051727cf529f811758dbed8578d24e",
+    "hmda_vt_wy_2023.csv": "62fffbfb3ca879e8c6aa5962df5d756b82a894364f8a845ea18452f8cc3b1073"
+   },
+   "hashes_match": true,
+   "reproduction": {
+    "global": {
+     "recorded": [
+      5572,
+      880,
+      0.6814477495543672,
+      0.6989820681236921
+     ],
+     "rebuilt": [
+      5572,
+      880,
+      0.6814477495543672,
+      0.6989820681236921
+     ]
+    },
+    "local": {
+     "recorded": [
+      7070,
+      1666,
+      0.7977342491400705,
+      0.7826687114520123
+     ],
+     "rebuilt": [
+      7070,
+      1666,
+      0.7977342491400705,
+      0.7826687114520123
+     ]
+    },
+    "exact": true,
+    "close": true
+   },
+   "went_ahead": true,
+   "n_boot": 5000,
+   "dropped_draws": {
+    "lender": 0,
+    "county": 0,
+    "lender_by_county": 0
+   },
+   "df": 36,
+   "terms": {
+    "crossover": {
+     "estimate": 0.03259985625738315,
+     "row_se_recorded": 0.0102788675784625,
+     "se_lender": 0.02344005529377994,
+     "se_county": 0.014907509210144125,
+     "se_two_way": 0.023520536115035847,
+     "se_used": 0.023520536115035847,
+     "ratio_to_row_se": 2.2882419620152374,
+     "ci95_used": [
+      -0.015102001937365071,
+      0.08030171445213138
+     ],
+     "percentile95_lender": [
+      -0.016588636476302702,
+      0.07542145840821121
+     ],
+     "percentile95_county": [
+      0.0033858967563842224,
+      0.06161239435778912
+     ],
+     "p_one_sided": 0.08713388076771078,
+     "p_holm": 0.186123265742102,
+     "passes": false,
+     "passed_before": true
+    },
+    "global_auc": {
+     "estimate": 0.01753431856932497,
+     "row_se_recorded": 0.009805446457683942,
+     "se_lender": 0.024091590852775634,
+     "se_county": 0.012225567989351462,
+     "se_two_way": 0.02336599216387258,
+     "se_used": 0.024091590852775634,
+     "ratio_to_row_se": 2.4569601146408275,
+     "ci95_used": [
+      -0.031325692313264784,
+      0.06639432945191473
+     ],
+     "percentile95_lender": [
+      -0.03271227035479057,
+      0.06173937692313447
+     ],
+     "percentile95_county": [
+      -0.006726994610556289,
+      0.04167774154216162
+     ],
+     "p_one_sided": 0.23571594966580717,
+     "p_holm": 0.23571594966580717,
+     "passes": false,
+     "passed_before": false
+    },
+    "local_auc": {
+     "estimate": 0.015065537688058184,
+     "row_se_recorded": 0.0034604759478734427,
+     "se_lender": 0.00956745456942748,
+     "se_county": 0.005444368557946786,
+     "se_two_way": 0.009043605989176348,
+     "se_used": 0.00956745456942748,
+     "ratio_to_row_se": 2.7647799648215856,
+     "ci95_used": [
+      -0.004338159528850687,
+      0.034469234904967054
+     ],
+     "percentile95_lender": [
+      -0.00113618287606195,
+      0.03518339901219215
+     ],
+     "percentile95_county": [
+      0.0035106131523681334,
+      0.024788040867483523
+     ],
+     "p_one_sided": 0.06204108858070067,
+     "p_holm": 0.186123265742102,
+     "passes": false,
+     "passed_before": true
+    }
+   },
+   "shuffle_p_recorded": 0.0196078431372549,
+   "shuffle_p_holm": 0.0784313725490196,
+   "groups": {
+    "global": {
+     "lender": {
+      "groups": 165,
+      "largest_share": 0.05976310122038765,
+      "effective_groups": 47.86932724004058
+     },
+     "county": {
+      "groups": 37,
+      "largest_share": 0.14824120603015076,
+      "effective_groups": 16.12148968806112
+     }
+    },
+    "local": {
+     "lender": {
+      "groups": 318,
+      "largest_share": 0.16294200848656296,
+      "effective_groups": 19.551012266099256
+     },
+     "county": {
+      "groups": 36,
+      "largest_share": 0.20777934936350778,
+      "effective_groups": 11.618877732946354
+     }
+    }
+   },
+   "crossover_leaving_out_one": {
+    "lender": [
+     0.020923433932981017,
+     0.04287365794010356
+    ],
+    "county": [
+     0.021804170595696504,
+     0.037246506771243304
+    ]
+   },
+   "reading": {
+    "summary": "the crossover does not survive grouping",
+    "lost": {
+     "crossover": "interval includes zero: cannot tell",
+     "local_auc": "interval includes zero: cannot tell"
+    },
+    "full_pass": false
+   }
+  },
+  "104": {
+   "data_hashes": {
+    "hmda_me_mt_2023.csv": "653326b032aba9df5060f73275b56caacf8402b8444dc653a248fe79f8d747ae",
+    "hmda_me_mt_2024.csv": "cba22a8b1117700fc5317c4bd43f2537cee8dad3f05f2dd402b563a52996b4a8"
+   },
+   "hashes_match": true,
+   "reproduction": {
+    "global": {
+     "recorded": [
+      16621,
+      2363,
+      0.6887970534186301,
+      0.7244713928262471
+     ],
+     "rebuilt": [
+      16621,
+      2363,
+      0.6887970534186301,
+      0.7244713928262471
+     ]
+    },
+    "local": {
+     "recorded": [
+      16302,
+      4304,
+      0.7893009371605305,
+      0.7721760260074325
+     ],
+     "rebuilt": [
+      16302,
+      4304,
+      0.7893009371605305,
+      0.7721760260074325
+     ]
+    },
+    "exact": true,
+    "close": true
+   },
+   "went_ahead": true,
+   "n_boot": 5000,
+   "dropped_draws": {
+    "lender": 0,
+    "county": 0,
+    "lender_by_county": 0
+   },
+   "df": 71,
+   "terms": {
+    "crossover": {
+     "estimate": 0.052799250560714994,
+     "row_se_recorded": 0.0054806099072235055,
+     "se_lender": 0.017299692286959347,
+     "se_county": 0.007702448666303357,
+     "se_two_way": 0.016756453162299026,
+     "se_used": 0.017299692286959347,
+     "ratio_to_row_se": 3.156526842780428,
+     "ci95_used": [
+      0.018304643859362292,
+      0.0872938572620677
+     ],
+     "percentile95_lender": [
+      0.014974474743335636,
+      0.0823194247408519
+     ],
+     "percentile95_county": [
+      0.03732479736199906,
+      0.06724013506434846
+     ],
+     "p_one_sided": 0.001598250794580662,
+     "p_holm": 0.006393003178322648,
+     "passes": true,
+     "passed_before": true
+    },
+    "global_auc": {
+     "estimate": 0.035674339407616995,
+     "row_se_recorded": 0.00511312437444787,
+     "se_lender": 0.016093484310679845,
+     "se_county": 0.007534866513203404,
+     "se_two_way": 0.01571604602507368,
+     "se_used": 0.016093484310679845,
+     "ratio_to_row_se": 3.1474853987719915,
+     "ci95_used": [
+      0.0035848431008092957,
+      0.0677638357144247
+     ],
+     "percentile95_lender": [
+      0.0003027742228402994,
+      0.06337987275398192
+     ],
+     "percentile95_county": [
+      0.021187005171119277,
+      0.050590625510327246
+     ],
+     "p_one_sided": 0.014924162855055392,
+     "p_holm": 0.029848325710110785,
+     "passes": false,
+     "passed_before": true
+    },
+    "local_auc": {
+     "estimate": 0.017124911153098,
+     "row_se_recorded": 0.0020875120754043647,
+     "se_lender": 0.006143856549057474,
+     "se_county": 0.002612678960116394,
+     "se_two_way": 0.005984464466073667,
+     "se_used": 0.006143856549057474,
+     "ratio_to_row_se": 2.9431477889139246,
+     "ci95_used": [
+      0.00487440913410994,
+      0.029375413172086057
+     ],
+     "percentile95_lender": [
+      0.004109438609396515,
+      0.027956781023320994
+     ],
+     "percentile95_county": [
+      0.011567181384753666,
+      0.02216123852057389
+     ],
+     "p_one_sided": 0.0034067668697555353,
+     "p_holm": 0.010220300609266606,
+     "passes": false,
+     "passed_before": true
+    },
+    "calibration": {
+     "estimate": 0.010229541650720514,
+     "row_se_recorded": 0.0019784590997571462,
+     "se_lender": 0.007957235714692595,
+     "se_county": 0.002690344917956369,
+     "se_two_way": 0.0075746235067760195,
+     "se_used": 0.007957235714692595,
+     "ratio_to_row_se": 4.0219359175377125,
+     "ci95_used": [
+      -0.005636735728975127,
+      0.026095819030416155
+     ],
+     "percentile95_lender": [
+      -0.007192271376672377,
+      0.024090987567537036
+     ],
+     "percentile95_county": [
+      0.005218111453859301,
+      0.015637640049926887
+     ],
+     "p_one_sided": 0.10138618212571834,
+     "p_holm": 0.10138618212571834,
+     "passes": false,
+     "passed_before": true
+    }
+   },
+   "shuffle_p_recorded": 0.000999000999000999,
+   "shuffle_p_holm": 0.004995004995004995,
+   "groups": {
+    "global": {
+     "lender": {
+      "groups": 248,
+      "largest_share": 0.09542145478611395,
+      "effective_groups": 37.597987307814954
+     },
+     "county": {
+      "groups": 67,
+      "largest_share": 0.1397027856326334,
+      "effective_groups": 15.051527157897512
+     }
+    },
+    "local": {
+     "lender": {
+      "groups": 544,
+      "largest_share": 0.12661023187338977,
+      "effective_groups": 25.054369415318362
+     },
+     "county": {
+      "groups": 69,
+      "largest_share": 0.11875843454790823,
+      "effective_groups": 17.065051279555192
+     }
+    }
+   },
+   "crossover_leaving_out_one": {
+    "lender": [
+     0.04504302559547979,
+     0.05922080812135766
+    ],
+    "county": [
+     0.04738080962037505,
+     0.05496882369651801
+    ]
+   },
+   "reading": {
+    "summary": "the crossover survives; other terms are lost",
+    "lost": {
+     "global_auc": "above zero, but short of the registered threshold",
+     "local_auc": "above zero, but short of the registered threshold",
+     "calibration": "interval includes zero: cannot tell"
+    },
+    "full_pass": false
+   }
+  },
+  "F8": {
+   "data_hashes": {
+    "hmda_nh_id_2024.csv": "044fdcd98e148c1abc166befee8185380b94219f91cb6d502ece71eb000fb1fa",
+    "hmda_nh_id_2025.csv": "358a49f47d8dbea54f6ac105af3ab6f1a0fe560ceceeb39bda0dde905392c874"
+   },
+   "hashes_match": true,
+   "reproduction": {
+    "global": {
+     "recorded": [
+      27563,
+      3894,
+      0.6781605854393618,
+      0.6863338882168847
+     ],
+     "rebuilt": [
+      27563,
+      3894,
+      0.6781605854393618,
+      0.6863338882168847
+     ]
+    },
+    "local": {
+     "recorded": [
+      28821,
+      6728,
+      0.7715278950246696,
+      0.7668182309051031
+     ],
+     "rebuilt": [
+      28821,
+      6728,
+      0.7715278950246696,
+      0.7668182309051031
+     ]
+    },
+    "exact": true,
+    "close": true
+   },
+   "went_ahead": true,
+   "n_boot": 5000,
+   "dropped_draws": {
+    "lender": 0,
+    "county": 0,
+    "lender_by_county": 0
+   },
+   "df": 55,
+   "terms": {
+    "crossover": {
+     "estimate": 0.012882966897089343,
+     "row_se_recorded": 0.0038625068236018694,
+     "se_lender": 0.015963078005882387,
+     "se_county": 0.00611959703698271,
+     "se_two_way": 0.015471215712999023,
+     "se_used": 0.015963078005882387,
+     "ratio_to_row_se": 4.132828428506563,
+     "ci95_used": [
+      -0.019107756305836957,
+      0.04487369010001564
+     ],
+     "percentile95_lender": [
+      -0.02190775071265535,
+      0.040420040789531216
+     ],
+     "percentile95_county": [
+      0.0010489024576880311,
+      0.025009311171824426
+     ],
+     "p_one_sided": 0.21155766812531707,
+     "p_holm": 0.7331340132807633,
+     "passes": false,
+     "passed_before": true
+    },
+    "global_auc": {
+     "estimate": 0.008173302777522928,
+     "row_se_recorded": 0.003635500715487766,
+     "se_lender": 0.016212789820352232,
+     "se_county": 0.007184698652688434,
+     "se_two_way": 0.016369771234517157,
+     "se_used": 0.016369771234517157,
+     "ratio_to_row_se": 4.502755607990815,
+     "ci95_used": [
+      -0.024632451868647903,
+      0.04097905742369376
+     ],
+     "percentile95_lender": [
+      -0.027599796064645448,
+      0.03562556163610496
+     ],
+     "percentile95_county": [
+      -0.0056604800474456115,
+      0.02238377697103285
+     ],
+     "p_one_sided": 0.30978240533478785,
+     "p_holm": 0.7331340132807633,
+     "passes": false,
+     "passed_before": false
+    },
+    "local_auc": {
+     "estimate": 0.004709664119566415,
+     "row_se_recorded": 0.0013776378928409081,
+     "se_lender": 0.005172992738221209,
+     "se_county": 0.002478640300106988,
+     "se_two_way": 0.005108738065360884,
+     "se_used": 0.005172992738221209,
+     "ratio_to_row_se": 3.7549727436385165,
+     "ci95_used": [
+      -0.005657244991458435,
+      0.015076573230591264
+     ],
+     "percentile95_lender": [
+      -0.005503552245077167,
+      0.015075788107883641
+     ],
+     "percentile95_county": [
+      -1.572191900665034e-05,
+      0.009848222966724886
+     ],
+     "p_one_sided": 0.18328350332019083,
+     "p_holm": 0.7331340132807633,
+     "passes": false,
+     "passed_before": true
+    },
+    "calibration": {
+     "estimate": 0.0012176403335654173,
+     "row_se_recorded": 0.0013833923278398093,
+     "se_lender": 0.007132051799672954,
+     "se_county": 0.002994231683236216,
+     "se_two_way": 0.007144766802591894,
+     "se_used": 0.007144766802591894,
+     "ratio_to_row_se": 5.16467140868749,
+     "ci95_used": [
+      -0.01310079230498634,
+      0.015536072972117175
+     ],
+     "percentile95_lender": [
+      -0.012968624124156895,
+      0.014852260464904867
+     ],
+     "percentile95_county": [
+      -0.00550609085883093,
+      0.006480907066654112
+     ],
+     "p_one_sided": 0.43265100744159396,
+     "p_holm": 0.7331340132807633,
+     "passes": false,
+     "passed_before": false
+    }
+   },
+   "shuffle_p_recorded": 0.0001999600079984003,
+   "shuffle_p_holm": 0.0009998000399920016,
+   "groups": {
+    "global": {
+     "lender": {
+      "groups": 354,
+      "largest_share": 0.10387113158944962,
+      "effective_groups": 35.899276102107905
+     },
+     "county": {
+      "groups": 56,
+      "largest_share": 0.20074012262816093,
+      "effective_groups": 13.544352457147511
+     }
+    },
+    "local": {
+     "lender": {
+      "groups": 557,
+      "largest_share": 0.10353561639082613,
+      "effective_groups": 29.900226909108607
+     },
+     "county": {
+      "groups": 51,
+      "largest_share": 0.14204920023593906,
+      "effective_groups": 12.293823036890126
+     }
+    }
+   },
+   "crossover_leaving_out_one": {
+    "lender": [
+     0.0054783257678825414,
+     0.01753463026332558
+    ],
+    "county": [
+     0.009782746950098509,
+     0.01509974930698832
+    ]
+   },
+   "reading": {
+    "summary": "the crossover does not survive grouping",
+    "lost": {
+     "crossover": "interval includes zero: cannot tell",
+     "local_auc": "interval includes zero: cannot tell"
+    },
+    "full_pass": false
+   }
+  }
+ },
+ "drop_104_to_F8": {
+  "difference": 0.03991628366362565,
+  "se": 0.023539312068226775,
+  "z": 1.695728556039852,
+  "reading": "cannot tell"
+ }
+}

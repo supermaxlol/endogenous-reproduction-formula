@@ -30,7 +30,8 @@ the frozen registrations and results docs in this repo.
   Not in the Zenodo version 1.0.0.
 - `mortgage-grouped-check/` (added 2026-12-25): the plan and script
   for redoing the error ranges of the three mortgage tests by whole
-  lender and county. The plan was saved here before any result.
+  lender and county, and the result. The plan was saved here (commit
+  `d19e12f`) before any result. Not in the Zenodo version 1.0.0.
 - `farm-tenancy-test/` (added 2026-12-24): the script and result
   behind `REAL_MEASUREMENT_GATE2_PAYMENT.md`. Not in the Zenodo
   version 1.0.0.
